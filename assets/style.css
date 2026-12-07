@@ -539,3 +539,5 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 /* Celina closing: the whole photo beside the closing line, nothing cropped */
 .chapter-text.has-side > .side figure.nat{aspect-ratio:2328/750}
 .closing .chapter-text.has-side{align-items:center}
+/* only the content got wider margins: header, vertical labels, hero text and the contact/next row keep the original edge */
+.site-header,.vlabel,footer.contact,.hero-red,.wrap:has(> .next){--pad:clamp(20px,4vw,56px)}
