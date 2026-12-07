@@ -231,7 +231,8 @@ h += statement("Light", 'Soft ambience around the lamp, <span class="mute">usefu
 
 h += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, together with Reijmyre's glass.</p>""",
-    media("c2", fig("cel-vernissage-3.jpg", "Celina lit above a set round dinner table with tulips at the vernissage", "r34"), fig("cel-vernissage-4.jpg", "Close view of Celina glowing blue above the dinner table at the vernissage", "r34")))
+    media("c2", fig("cel-vernissage-3.jpg", "Celina lit above a set round dinner table with tulips at the vernissage", "r34"), fig("cel-vernissage-4.jpg", "Close view of Celina glowing blue above the dinner table at the vernissage", "r34")),
+    side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
 h += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
     side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
 write("celina.html", h + foot("modulix.html", "Modulix"))
