@@ -96,7 +96,7 @@ def intro(eyebrow, title, lead, meta):
     m = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in meta)
     return f"""  <section class="case-intro wrap">
     <div class="case-head">
-      <div class="reveal"><p class="eyebrow">{eyebrow}</p><h1 class="display">{title}</h1><p class="lead">{lead}</p></div>
+      <div class="reveal"><h1 class="display">{title}</h1><p class="lead">{lead}</p></div>
       <dl class="meta reveal">{m}</dl>
     </div>
   </section>
