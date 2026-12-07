@@ -36,10 +36,14 @@
     var words=el.dataset.words.split(','),i=0;
     if(reduce) return;
     setInterval(function(){
+      // one word at a time: the old word fades out fully before the new one fades in (no overlap)
       var old=el.firstElementChild; i=(i+1)%words.length;
-      var nw=document.createElement('span'); nw.textContent=words[i]; nw.className='in';
-      old.className='out'; el.appendChild(nw);
-      setTimeout(function(){ if(old.parentNode) old.parentNode.removeChild(old); nw.className=''; },600);
+      old.className='out';
+      setTimeout(function(){
+        var nw=document.createElement('span'); nw.textContent=words[i]; nw.className='in';
+        el.innerHTML=''; el.appendChild(nw);
+        setTimeout(function(){ nw.className=''; },450);
+      },280);
     },2200);
   });
 

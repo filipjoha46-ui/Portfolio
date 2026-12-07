@@ -102,10 +102,10 @@ main > .case-intro:first-child{padding-top:clamp(120px,14vw,200px)}
 .chapter-text h2.statement{max-width:23ch;margin-bottom:clamp(24px,3vw,40px)}
 .statement .mute{color:var(--muted)}
 .rotate{position:relative;display:inline-grid;vertical-align:bottom;overflow:hidden;color:var(--ink)}
-.rotate > span{grid-area:1/1;display:inline-block;transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .55s}
-.rotate > span.in{animation:rot-in .55s cubic-bezier(.2,.7,.2,1)}
-.rotate > span.out{transform:translateY(-100%);opacity:0}
-@keyframes rot-in{from{transform:translateY(100%);opacity:0}to{transform:none;opacity:1}}
+.rotate > span{grid-area:1/1;display:inline-block;transition:transform .28s ease,opacity .28s ease}
+.rotate > span.in{animation:rot-in .45s cubic-bezier(.2,.7,.2,1)}
+.rotate > span.out{transform:translateY(-.12em);opacity:0}
+@keyframes rot-in{from{transform:translateY(.12em);opacity:0}to{transform:none;opacity:1}}
 .st-body{max-width:44ch;color:var(--muted)}
 .quote .mute{color:var(--muted)}
 .wrap:has(> .quote) + .bleed{margin-top:clamp(32px,4.5vw,64px)}
@@ -443,3 +443,10 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 .vlabel{position:absolute;left:calc(var(--pad) / 2);top:0;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:13px;color:var(--muted);letter-spacing:.02em;white-space:nowrap;margin:0}
 .contact .display{margin-top:0!important}
 @media (max-width:720px){.vlabel{font-size:10px}}
+
+/* section labels as vertical text in the left margin on every page (like the Work page) */
+.chapter,.mat,.calc-band > .wrap,.case-intro{position:relative}
+.chapter-text > .label,.mat > .label,.calc-band .label{position:absolute;left:calc(var(--pad) / 2);top:clamp(4px,1vw,22px);transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:13px;color:var(--muted);white-space:nowrap;margin:0;padding:0;width:auto;max-width:none}
+.chapter-text > div{grid-column:2}
+@media (max-width:900px){.chapter-text > div{grid-column:1}}
+@media (max-width:720px){.chapter-text > .label,.mat > .label,.calc-band .label{font-size:10px}}
