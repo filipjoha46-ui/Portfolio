@@ -558,3 +558,21 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 /* About: text starts a little below the top of the portrait */
 .about-lead{margin-top:clamp(40px,6vw,96px)!important}
 @media (max-width:900px){.about-lead{margin-top:0!important}}
+/* previous / next project: one full-width band, two pictures side by side, name over each */
+.prevnext{display:grid;grid-template-columns:1fr 1fr;width:100%;height:clamp(260px,38vw,560px);margin-top:clamp(64px,9vw,128px)}
+.pn-half{position:relative;overflow:hidden;display:block;color:#fff;text-decoration:none}
+.pn-half img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.pn-half::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28);transition:background .4s}
+.pn-half:hover img{transform:scale(1.04)}
+.pn-half:hover::after{background:rgba(0,0,0,.4)}
+.pn-text{position:absolute;top:50%;transform:translateY(-50%);z-index:1;display:flex;flex-direction:column;gap:6px}
+.pn-next .pn-text{right:clamp(24px,5vw,80px);text-align:right;align-items:flex-end}
+.pn-prev .pn-text{left:clamp(24px,5vw,80px)}
+.pn-word{font-size:clamp(13px,1.1vw,16px);letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.pn-name{font-size:clamp(30px,3.8vw,60px);font-weight:600;letter-spacing:-.035em;line-height:1}
+@media (max-width:720px){.prevnext{grid-template-columns:1fr;height:auto}.pn-half{height:42vw;min-height:200px}}
+main:has(.prevnext) ~ footer.contact{padding-top:clamp(24px,3vw,40px);padding-bottom:28px;margin-top:0}
+main:has(.prevnext) ~ footer.contact .foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:0}
+main:has(.prevnext) ~ footer.contact .contact-cta{font-size:clamp(22px,2.4vw,36px);letter-spacing:-.02em;color:var(--muted);text-decoration:none}
+main:has(.prevnext) ~ footer.contact .contact-cta:hover{color:var(--ink);opacity:1}
+.fp-band ~ .prevnext{background:#141414}

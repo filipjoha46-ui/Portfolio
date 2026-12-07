@@ -38,18 +38,31 @@ def head(title, desc, og):
 """
 
 
+ORDER = [("celina.html", "Celina", "cel-header-wide.jpg", "50% 30%"),
+         ("modulix.html", "Modulix", "mod-hero-wide.jpg", "47% 70%"),
+         ("oris.html", "ORIS", "oris-hero.jpg", "60% 50%"),
+         ("abacka.html", "Åbacka", "aba-hero-wide.jpg", "50% 60%")]
+
+
 def foot(next_href, next_name):
+    # a full-width band split in two: the previous project on the left, the next one on the right
+    i = [o[0] for o in ORDER].index(next_href)
+    nxt, prv = ORDER[i], ORDER[(i - 2) % len(ORDER)]
+
+    def half(o, side, word):
+        return f"""    <a class="pn-half pn-{side}" href="{o[0]}" aria-label="{word} project: {o[1]}">
+      <img src="../assets/img/{o[2]}" alt="" loading="lazy" style="object-position:{o[3]}">
+      <span class="pn-text"><span class="pn-word">{word}</span><span class="pn-name">{o[1]}</span></span>
+    </a>"""
     return f"""
-  <div class="wrap">
-    <div class="next">
-      <a class="display contact-cta" href="mailto:filip.joha46@gmail.com">contact</a>
-      <a class="display" href="{next_href}">{next_name} <span class="nudge" aria-hidden="true">→</span></a>
-    </div>
-  </div>
+  <nav class="prevnext" aria-label="More projects">
+{half(prv, "prev", "previous")}
+{half(nxt, "next", "next")}
+  </nav>
 </main>
 <footer class="contact" id="contact">
   <div class="wrap">
-    <div class="foot"><span>© <span id="year">2026</span> Filip Johansson</span></div>
+    <div class="foot"><a class="contact-cta" href="mailto:filip.joha46@gmail.com">contact</a><span>© <span id="year">2026</span> Filip Johansson</span></div>
   </div>
 </footer>
 <script src="../assets/main.js"></script>
