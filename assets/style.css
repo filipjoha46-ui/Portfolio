@@ -395,3 +395,15 @@ body.leaving{opacity:0}
 /* lowercase for navigation, labels and small headings across the site */
 .nav a,.label,.eyebrow,.meta dt,.fp-title,.bars-title,.g-name,.g-sub,.next .label,.calc-keys,.cfg-tabs button,.credit-logo span{text-transform:lowercase;letter-spacing:0}
 .g-name{font-size:14px;opacity:.85}
+
+/* areas I can help with: an even row of squares, calmer than the gallery above */
+.areas-sec{padding-top:clamp(96px,12vw,180px)}
+.areas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap);margin-top:clamp(20px,2.5vw,32px)}
+.area{margin:0}
+.area-img{aspect-ratio:1/1;overflow:hidden;background:var(--tile)}
+.area-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.area:hover .area-img img{transform:scale(1.03)}
+.area figcaption{padding-top:14px}
+.area-t{display:block;font-size:clamp(17px,1.4vw,20px);letter-spacing:-.01em;text-transform:lowercase}
+.area-s{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+@media (max-width:900px){.areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}}
