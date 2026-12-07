@@ -17,7 +17,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
 - Header: fixed, transparent, `mix-blend-mode: difference`. Nav shows only "Work" and "About". Logo text is just "Filip Johansson".
 - Images line up evenly: **two images per row, same aspect ratio**, or one full-width image. No three-image rows that don't line up.
 - Project texts describe **what the project was about**. No "My role", "Team" or "I did / we did" framing, and don't name other team members or the other lamps (Nikolina, Paulina) on the Celina page.
-- Privacy: no phone number, birthdate or references anywhere. CV "on request".
+- Privacy: phone number (+46 72 235 02 56) is shown on the About page only, at Filip's request. No birthdate or references anywhere.
 - Placeholders (`ph(...)`) mark where Filip will add his own sketches or CAD views.
 
 ## Projects

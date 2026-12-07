@@ -30,7 +30,6 @@ def head(title, desc, og):
     <nav class="nav">
       <a href="../#work" aria-current="page">Work</a>
       <a href="../about.html">About</a>
-      <a href="../contact.html">Contact</a>
     </nav>
   </div>
 </header>
