@@ -541,3 +541,5 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 .closing .chapter-text.has-side{align-items:center}
 /* only the content got wider margins: header, vertical labels, hero text and the contact/next row keep the original edge */
 .site-header,footer.contact,.hero-red,.wrap:has(> .next){--pad:clamp(20px,4vw,56px)}
+/* vertical labels sit close to the pictures */
+.vlabel{left:max(calc(var(--pad) / 2), calc(var(--pad) - 22px))}
