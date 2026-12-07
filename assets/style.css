@@ -413,3 +413,7 @@ body.leaving{opacity:0}
 .hero-red .hr-lead{color:var(--muted)}
 body.home .site-header.on-hero{mix-blend-mode:difference}
 body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color:#fff}
+
+/* areas: 2x2 squares spanning the same width and gap as the gallery above */
+.areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gap);row-gap:clamp(32px,4vw,56px)}
+.area-t{font-size:clamp(20px,1.8vw,26px)}
