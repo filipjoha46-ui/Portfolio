@@ -561,3 +561,6 @@ body[class^="p-"]{--muted:rgba(20,20,20,.62);--line:rgba(20,20,20,.18);--tile:rg
 .about-links{display:flex;gap:clamp(20px,2.4vw,36px);margin-top:clamp(32px,4vw,56px);font-size:clamp(20px,1.75vw,26px)}
 .about-links a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
 .about-links a:hover{border-color:var(--ink)}
+/* About: text starts a little below the top of the portrait */
+.about-lead{margin-top:clamp(40px,6vw,96px)!important}
+@media (max-width:900px){.about-lead{margin-top:0!important}}
