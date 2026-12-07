@@ -231,10 +231,9 @@ h += statement("Light", 'Soft ambience around the lamp, <span class="mute">usefu
 
 h += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, together with Reijmyre's glass.</p>""",
-    media("", fig("cel-vernissage-1.jpg", "Celina at the vernissage", "r169")),
-    side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
-h += quote('Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>')
-h += bleed("cel-closing.jpg", "Celina hanging by a large window over the sea in a timber room", crop=True, pos="50% 50%")
+    media("c2", fig("cel-vernissage-3.jpg", "Celina lit above a set round dinner table with tulips at the vernissage", "r34"), fig("cel-vernissage-4.jpg", "Close view of Celina glowing blue above the dinner table at the vernissage", "r34")))
+h += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
+    side=fig("cel-closing.jpg", "Celina hanging by a large window over the sea in a timber room", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
 write("celina.html", h + foot("modulix.html", "Modulix"))
 
 # ======================================================== MODULIX
