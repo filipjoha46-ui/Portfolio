@@ -38,20 +38,20 @@ def head(title, desc, og):
 """
 
 
-NEXT_IMG = {"celina.html": ("cel-header-wide.jpg", "50% 30%"), "modulix.html": ("mod-hero-wide.jpg", "47% 70%"),
-            "oris.html": ("oris-hero.jpg", "60% 50%"), "abacka.html": ("aba-hero-wide.jpg", "50% 60%")}
-
-
 def foot(next_href, next_name):
-    # contact at the lower left, then a full-width picture of the next project with its name and an arrow
-    img, pos = NEXT_IMG[next_href]
     return f"""
-  <div class="wrap end-contact"><a class="contact-cta" href="mailto:filip.joha46@gmail.com">contact</a></div>
-  <a class="next-proj" href="{next_href}" aria-label="Next project: {next_name}">
-    <img src="../assets/img/{img}" alt="" loading="lazy" style="object-position:{pos}">
-    <span class="np-name">{next_name} <span class="nudge" aria-hidden="true">→</span></span>
-  </a>
+  <div class="wrap">
+    <div class="next">
+      <a class="display contact-cta" href="mailto:filip.joha46@gmail.com">contact</a>
+      <a class="display" href="{next_href}">{next_name} <span class="nudge" aria-hidden="true">→</span></a>
+    </div>
+  </div>
 </main>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <div class="foot"><span>© <span id="year">2026</span> Filip Johansson</span></div>
+  </div>
+</footer>
 <script src="../assets/main.js"></script>
 </body>
 </html>
