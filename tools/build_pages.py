@@ -368,7 +368,6 @@ h += statement("Introduction", 'Outdoor furniture for one place: <span class="mu
       <p class="st-body">The work started on site, studying how people move along the path, where they stop and how the slope meets the water.</p>""",
     media("", fig("aba-site-1.jpg", "The path along Stångån", "r169")),
     side=fig("aba-site-2.jpg", "People walking along the riverbank", "r45"))
-h += quote("From generation to generation.")
 h += statement("Process", 'Repetition as a method: <span class="mute">simple discs and slices, cut and stacked, to find how the riverbank could become a place to sit.</span>', """
       <p class="st-body">Quick models in cardboard and foam explored rhythm, curves and height. The final model was built the same way as the full-scale furniture: from stacked, individually cut sections.</p>""",
         media("c2", fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"), fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34"), cap="From loose experiments to cut sections.") +
