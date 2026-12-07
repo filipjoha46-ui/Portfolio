@@ -42,13 +42,13 @@ def foot(next_href, next_name):
     return f"""
   <div class="wrap">
     <div class="next">
+      <a class="display contact-cta" href="mailto:filip.joha46@gmail.com">contact</a>
       <a class="display" href="{next_href}">{next_name} →</a>
     </div>
   </div>
 </main>
 <footer class="contact" id="contact">
   <div class="wrap">
-    <h2 class="display"><a class="contact-cta" href="mailto:filip.joha46@gmail.com">contact</a></h2>
     <div class="foot"><span>© <span id="year">2026</span> Filip Johansson</span><span>Linköping · Taipei</span></div>
   </div>
 </footer>

@@ -496,3 +496,20 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 .calc-band .label{top:0}
 /* project pages: contact lines up on the right with the next-project link */
 main:has(.next) ~ footer.contact .display{text-align:right}
+
+/* project pages: contact and the next project share one row */
+.next{justify-content:space-between!important;align-items:baseline}
+main:has(.next) ~ footer.contact{padding-top:clamp(40px,5vw,64px)}
+
+/* vertical labels start level with the first line of text or the first picture beside them */
+.chapter-text{position:relative;padding-top:0}
+.chapter .chapter-text > .label{top:0;left:calc(var(--pad) / -2)}
+.chapter{position:static}
+.mat{position:relative}
+.mat > .label{top:clamp(64px,9vw,136px)}
+.mat-words{margin-top:0}
+.calc-band > .wrap{position:relative}
+.calc-band .label{top:0}
+.calc-band .calc-hero{margin-top:0}
+#areas .vlabel{top:0}
+.mat > .label{padding-top:0}
