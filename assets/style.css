@@ -436,3 +436,10 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 @media (max-width:720px){.t-half{grid-column:auto}.t-half .g-img{--ar:2/3}}
 .work-head{display:none}
 @media (max-width:720px){.hero-red{min-height:calc(84px + 64vw * 1.25 + 17vw * 2.1 + 150px)}}
+
+/* hero follows the page colour; vertical section labels in the left margin */
+.hero-red{background:transparent}
+#work,#areas{position:relative}
+.vlabel{position:absolute;left:calc(var(--pad) / 2);top:0;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:13px;color:var(--muted);letter-spacing:.02em;white-space:nowrap;margin:0}
+.contact .display{margin-top:0!important}
+@media (max-width:720px){.vlabel{font-size:10px}}
