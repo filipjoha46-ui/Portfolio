@@ -451,3 +451,12 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 @media (max-width:900px){.chapter-text > div{grid-column:1}}
 @media (max-width:720px){.chapter-text > .label,.mat > .label,.calc-band .label{font-size:10px}}
 .next{justify-content:flex-end}
+
+/* contact page */
+.contact-page{min-height:72vh;padding-top:clamp(140px,16vw,220px);padding-bottom:clamp(64px,8vw,120px)}
+.contact-list{max-width:760px;margin-top:clamp(40px,5vw,72px)}
+.contact-list dd{font-size:clamp(18px,1.6vw,22px)}
+.contact-list a{border-bottom:1px solid var(--line);transition:border-color .2s}
+.contact-list a:hover{border-color:var(--ink)}
+.contact-min{padding-top:40px;margin-top:0}
+.nav a{text-transform:lowercase}
