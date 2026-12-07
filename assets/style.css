@@ -557,3 +557,7 @@ body[class^="p-"]{--muted:rgba(20,20,20,.62);--line:rgba(20,20,20,.18);--tile:rg
 .about-lead .nm{color:var(--muted);text-decoration:none;transition:color .2s}
 .about-lead a.nm:hover{color:var(--ink)}
 .about-sub{color:var(--muted);font-size:clamp(16px,1.25vw,18px);line-height:1.6;max-width:38em;margin-top:clamp(20px,2.4vw,32px)}
+.about-lead{font-size:clamp(20px,1.75vw,26px)!important;line-height:1.5!important;max-width:34em!important}
+.about-links{display:flex;gap:clamp(20px,2.4vw,36px);margin-top:clamp(32px,4vw,56px);font-size:clamp(20px,1.75vw,26px)}
+.about-links a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}
+.about-links a:hover{border-color:var(--ink)}
