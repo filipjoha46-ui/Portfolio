@@ -391,3 +391,7 @@ body.leaving{opacity:0}
 
 /* cleaner: no divider lines between sections (lines inside lists and tables stay) */
 .chapter-text,.work-head,.next,.contact,.mat > .label,.calc-facts{border-top:0}
+
+/* lowercase for navigation, labels and small headings across the site */
+.nav a,.label,.eyebrow,.meta dt,.fp-title,.bars-title,.g-name,.g-sub,.next .label,.calc-keys,.cfg-tabs button,.credit-logo span{text-transform:lowercase;letter-spacing:0}
+.g-name{font-size:14px;opacity:.85}
