@@ -599,3 +599,4 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{color:var(--ink);opacity
 .grow img{width:100%;height:100%;object-fit:cover;display:block}
 .grow .fit img{object-fit:contain}
 @media (max-width:720px){.pair{grid-template-columns:1fr}.pair.rev .pair-l{order:0}.pair-r > figure{aspect-ratio:4/5!important;height:auto}}
+.pair{margin-top:clamp(110px,13vw,200px)}
