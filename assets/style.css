@@ -604,3 +604,7 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{color:var(--ink);opacity
 .full-shot{width:100%;height:min(92vh,1100px);margin-top:clamp(110px,13vw,200px);overflow:hidden}
 .full-shot img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:720px){.full-shot{height:70vh}}
+/* captions under pictures in pair/row grids */
+.grow .figwrap,.pair-l .figwrap{display:flex;flex-direction:column}
+.grow .figwrap .cap,.pair-l .figwrap .cap{margin:10px 0 0}
+.p-celina .quote{max-width:20ch;padding-top:clamp(110px,13vw,200px)}

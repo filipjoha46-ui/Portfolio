@@ -241,10 +241,12 @@ h += pair(fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant,
           "Process", "From light lab to floating glass",
           "<p>Tests in the light lab showed that coloured glass tints everything and can't stop glare, so the light source is hidden and the light lifts the colour instead. The moodboard set the tone: elegant, ambient, classic, Scandinavian and inviting. Of six early concepts, No.&nbsp;3 became Celina, refined through physical test versions.</p>",
           fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), rev=True)
-h += row(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit"),
-         fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"))
-h += row(fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34"),
-         fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
+h += row(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit", cap="Light lab: twelve light sources tested against Reijmyre glass"),
+         fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit", cap="Concepts No.&nbsp;1–6. No.&nbsp;3 went forward"))
+h += row(fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34", cap="Water-jet cut opening in a <i>Lina</i> vase"),
+         fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34", cap="Test version in pink glass"))
+
+h += quote('Hide the light source, <span class="mute">let the glass carry the colour.</span>')
 
 h += full("cel-window.jpg", "Celina with blue inner glass hanging by a large window over the sea in a timber room, two smaller pendants beside it", "50% 55%")
 
@@ -252,9 +254,8 @@ h += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the to
           "Production &amp; assembly", "Optimised for production, easy to assemble",
           "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, three CNC-turned aluminium parts and a hidden GX53 LED puck. The inner vase hangs on three 1&nbsp;mm wires tensioned in the lock ring, a 300&nbsp;mm gravity pipe keeps the lamp straight, and the construction tolerates the natural variation of hand-blown glass.</p>",
           fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"))
-h += row(fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"),
-         fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34"))
-h += row(fig("cel-exploded.jpg", "Exploded view of Celina with every part named: metal wires, Lina vase, lock ring, outer Lina vase, diffuser, GX53, mounting bracket, top cap and gravity pipe", "fit"), cls="c1")
+h += row(fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34", cap="300&nbsp;mm gravity pipe in the CNC-turned top cap"),
+         fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"))
 
 h += pair(fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r43 fit"),
           "Light", "Soft ambience, useful light below",
@@ -268,6 +269,13 @@ h += chapter("Vernissage", "Shown at the final vernissage.", """
     side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
 h += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
     side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
+h += chapter("Specifications", "Celina in numbers.", specs([
+    ("Glass", "Two hand-blown <i>Lina</i> vases from Reijmyre Glasbruk, no new moulds"),
+    ("Metal", "Three CNC-turned aluminium parts, one bent sheet-metal bracket"),
+    ("Suspension", "Three 1&nbsp;mm wires in the lock ring, 300&nbsp;mm gravity pipe"),
+    ("Light source", "GX53 LED, 2700&nbsp;K, 500&nbsp;lm, behind a fabric diffuser"),
+    ("Year", "2026, bachelor's thesis, Linköping University"),
+]))
 write("celina.html", h + foot("modulix.html", "Modulix"))
 
 # ======================================================== MODULIX
