@@ -8,6 +8,13 @@
     },{rootMargin:'0px 0px -8% 0px'});
     els.forEach(function(e){io.observe(e)});
   } else { els.forEach(function(e){e.classList.add('in')}); }
+  // pictures: each one drops in softly the first time it scrolls into view
+  if(!reduce&&'IntersectionObserver' in window){
+    var pics=[].slice.call(document.querySelectorAll('main figure, main .g-tile, main .bleed, main .vband, main .viewer'))
+      .filter(function(e){ return !e.closest('.hero-red') && e.getBoundingClientRect().top>innerHeight*0.9; });
+    var dio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');dio.unobserve(en.target);}});},{rootMargin:'0px 0px -6% 0px'});
+    pics.forEach(function(e){ e.classList.add('drop'); dio.observe(e); });
+  }
   if(reduce){document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause();});}
   // Work page: header in cream while the red hero is behind it
   var hero=document.querySelector('.hero-red'),hdr=document.querySelector('.site-header');

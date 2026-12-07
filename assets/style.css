@@ -460,3 +460,10 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 .contact-list a:hover{border-color:var(--ink)}
 .contact-min{padding-top:40px;margin-top:0}
 .nav a{text-transform:lowercase}
+
+/* pictures drop in softly the first time they scroll into view (class added by main.js) */
+.drop{opacity:0;transform:translateY(48px);transition:none}
+.drop.in{opacity:1;transform:none;transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+@media (prefers-reduced-motion:reduce){.drop{opacity:1;transform:none;transition:none}}
+.media.reveal,.viewer.reveal{opacity:1;transform:none}
+.media .drop.in:nth-child(2){transition-delay:.12s}
