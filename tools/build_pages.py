@@ -131,6 +131,11 @@ def full(src, alt, pos="50% 50%"):
     return f'  <div class="full-shot"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}"></div>\n'
 
 
+def wide(src, alt):
+    """A large picture with the same side margins as the front page."""
+    return f'  <div class="wide-shot reveal"><img src="../assets/img/{src}" alt="{alt}" loading="lazy"></div>\n'
+
+
 def row(*items, cls="c2"):
     """A picture row in the clean grid: same gap as the Work page, no captions."""
     return f'  <div class="grow wrap {cls}">{"".join(items)}</div>\n'
@@ -227,10 +232,9 @@ h += statement("Introduction", 'Existing glass, new light. <span class="mute">Tw
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk, which has blown glass by hand since 1810: reproducible lighting from glass already in production, built on standard components.</p>""",
     side=fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45"))
 
-h += full("cel-reijmyre.jpg", "Hand-blown Reijmyre tealight holders in amber, pink, green, clear, blue and turquoise glass with the Reijmyre 1810 Sweden emblem", "50% 50%")
 h += chapter("Reijmyre Glasbruk", "Hand-blown glass since 1810.",
-          "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>",
-          side=fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r45"))
+          "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>")
+h += wide("cel-reijmyre.jpg", "Hand-blown Reijmyre tealight holders in amber, pink, green, clear, blue and turquoise glass with the Reijmyre 1810 Sweden emblem")
 
 h += pair(fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"),
           "Three principles of light", "Ambient luminescence",
@@ -248,7 +252,7 @@ h += row(fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening
 
 h += quote('Hide the light source, <span class="mute">let the glass carry the colour.</span>')
 
-h += full("cel-window.jpg", "Celina with blue inner glass hanging by a large window over the sea in a timber room, two smaller pendants beside it", "50% 55%")
+h += full("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", "50% 57%")
 
 h += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r43"),
           "Production &amp; assembly", "Optimised for production, easy to assemble",

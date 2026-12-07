@@ -608,3 +608,6 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{color:var(--ink);opacity
 .grow .figwrap,.pair-l .figwrap{display:flex;flex-direction:column}
 .grow .figwrap .cap,.pair-l .figwrap .cap{margin:10px 0 0}
 .p-celina .quote{max-width:20ch;padding-top:clamp(110px,13vw,200px)}
+/* a large picture inset with the front page's side margins */
+.wide-shot{padding:0 clamp(20px,4vw,56px);margin-top:clamp(48px,6vw,88px)}
+.wide-shot img{display:block;width:100%;height:auto;aspect-ratio:1600/893;object-fit:cover}
