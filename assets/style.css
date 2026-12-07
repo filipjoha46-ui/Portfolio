@@ -543,3 +543,14 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 .site-header,footer.contact,.hero-red,.wrap:has(> .next){--pad:clamp(20px,4vw,56px)}
 /* vertical labels sit close to the pictures */
 .vlabel{left:max(calc(var(--pad) / 2), calc(var(--pad) - 22px))}
+/* contact page: just the contact details as big links, each in its own typeface */
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.contact-lines{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:clamp(10px,1.4vw,22px)}
+.contact-lines li{font-size:clamp(30px,5.4vw,84px);line-height:1.08;letter-spacing:-.02em;overflow-wrap:anywhere}
+.contact-lines a{color:var(--ink);text-decoration:none;transition:opacity .2s}
+.contact-lines:hover a{opacity:.35}
+.contact-lines a:hover{opacity:1}
+.contact-lines .f-sans{font-family:"Inter Tight",system-ui,sans-serif;font-weight:500}
+.contact-lines .f-serif{font-family:Georgia,"Times New Roman",Times,serif;font-weight:400;letter-spacing:-.01em}
+.contact-lines .f-mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,"Courier New",monospace;font-weight:400;letter-spacing:-.04em;font-size:clamp(26px,4.8vw,74px)}
+.contact-lines .f-italic{font-family:"Didot","Bodoni 72","Bodoni MT",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
