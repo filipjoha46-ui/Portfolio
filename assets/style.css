@@ -528,3 +528,9 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 .next a:hover .nudge{animation-duration:1.1s}
 @keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateX(.18em)}}
 @media (prefers-reduced-motion:reduce){.nudge{animation:none}}
+
+/* clean and simple: no divider lines anywhere */
+.specs,.specs dt,.specs dd,.col,.col.on,.points li,.cv li,.fp-row,.fp-total,.fp-props dl div,.calc-facts,.quality,.meta,.meta div,.contact-list,.contact-list a,.contact-links a{border:0!important}
+.specs dt,.specs dd{padding-top:6px;padding-bottom:6px}
+.specs dd{padding-bottom:14px}
+.col{padding-top:0}
