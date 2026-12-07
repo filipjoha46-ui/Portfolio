@@ -27,7 +27,7 @@
     });
   }
   // Smooth hand-over to a project page: fade the page out, then follow the link
-  document.querySelectorAll('a.g-tile, .next a').forEach(function(a){
+  document.querySelectorAll('a.g-tile, .next a, a.next-proj').forEach(function(a){
     a.addEventListener('click',function(ev){
       if(reduce||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button!==0) return;
       ev.preventDefault(); document.body.classList.add('leaving');
