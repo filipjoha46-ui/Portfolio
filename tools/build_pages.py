@@ -41,7 +41,6 @@ def foot(next_href, next_name):
     return f"""
   <div class="wrap">
     <div class="next">
-      <p class="label">Next project</p>
       <a class="display" href="{next_href}">{next_name} →</a>
     </div>
   </div>

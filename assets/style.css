@@ -450,3 +450,4 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 .chapter-text > div{grid-column:2}
 @media (max-width:900px){.chapter-text > div{grid-column:1}}
 @media (max-width:720px){.chapter-text > .label,.mat > .label,.calc-band .label{font-size:10px}}
+.next{justify-content:flex-end}
