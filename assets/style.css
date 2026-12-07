@@ -352,3 +352,42 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
   .hr-lead{bottom:24px;right:var(--pad);font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){.hr-words span,.hr-big,.hr-small,.hr-lead{animation:none}}
+
+/* Work page: editorial gallery of varied sizes, names appear on hover (in the spirit of emilios.co.uk) */
+.gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);row-gap:clamp(40px,6vw,96px)}
+.g-tile{position:relative;display:block;overflow:hidden;background:var(--tile)}
+.t-wide{grid-column:1/-1}
+.t-tall{grid-column:1/8}
+.t-mid{grid-column:9/-1;align-self:end;margin-bottom:clamp(40px,8vw,140px)}
+.t-offset{grid-column:4/-1}
+.g-img{aspect-ratio:var(--ar,16/9)}
+.t-wide .g-img{--ar:16/9}.t-tall .g-img{--ar:2/3}.t-mid .g-img{--ar:4/5}.t-offset .g-img{--ar:3/2}
+.g-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .5s}
+.g-info{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-start;padding:clamp(18px,2.4vw,36px);color:#F2F1ED;background:linear-gradient(180deg,rgba(20,20,20,.55) 0%,rgba(20,20,20,.15) 45%,rgba(20,20,20,0) 70%);opacity:0;transition:opacity .45s ease;pointer-events:none}
+.g-tags{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85;transform:translateY(8px);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.g-name{font-size:clamp(30px,3.6vw,56px);letter-spacing:-.035em;line-height:1;margin-top:10px;transform:translateY(12px);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.g-sub{font-size:15px;margin-top:8px;opacity:.9;max-width:30ch;transform:translateY(14px);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.g-tile:hover .g-info,.g-tile:focus-visible .g-info{opacity:1}
+.g-tile:hover .g-info span,.g-tile:focus-visible .g-info span{transform:none}
+.g-tile:hover .g-img img{transform:scale(1.035);filter:brightness(.9)}
+/* touch screens have no hover: show the name under the picture instead */
+@media (hover:none){
+  .g-tile{overflow:visible;background:none}
+  .g-info{position:static;opacity:1;background:none;color:var(--ink);padding:14px 0 0}
+  .g-info span{transform:none}
+  .g-name{font-size:24px;margin-top:4px}
+  .g-sub{color:var(--muted);font-size:14px}
+  .g-tags{color:var(--muted)}
+}
+@media (max-width:720px){
+  .t-wide,.t-tall,.t-mid,.t-offset{grid-column:1/-1;margin-bottom:0}
+  .t-tall .g-img{--ar:4/5}
+}
+/* page transition: fade out when leaving for a project, fade in on arrival */
+body{transition:opacity .35s ease}
+@keyframes page-in{from{opacity:0}to{opacity:1}}
+main{animation:page-in .5s ease both}
+.case-cover img{animation:cover-in 1.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes cover-in{from{transform:scale(1.04)}to{transform:none}}
+body.leaving{opacity:0}
+@media (prefers-reduced-motion:reduce){body{transition:none}main,.case-cover img{animation:none}.g-img img,.g-info,.g-info span{transition:none}}

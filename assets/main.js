@@ -12,6 +12,16 @@
   // Work page: header in cream while the red hero is behind it
   var hero=document.querySelector('.hero-red'),hdr=document.querySelector('.site-header');
   if(hero&&hdr){var setHdr=function(){hdr.classList.toggle('on-hero',hero.getBoundingClientRect().bottom>40);};setHdr();addEventListener('scroll',setHdr,{passive:true});}
+  // Smooth hand-over to a project page: fade the page out, then follow the link
+  document.querySelectorAll('a.g-tile, .next a').forEach(function(a){
+    a.addEventListener('click',function(ev){
+      if(reduce||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button!==0) return;
+      ev.preventDefault(); document.body.classList.add('leaving');
+      setTimeout(function(){ location.href=a.href; },320);
+    });
+  });
+  // coming back with the browser's back button can restore a faded page: show it again
+  addEventListener('pageshow',function(){ document.body.classList.remove('leaving'); });
   var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
 
   // Rotating word: <span class="rotate" data-words="a,b,c"> swaps word every couple of seconds
