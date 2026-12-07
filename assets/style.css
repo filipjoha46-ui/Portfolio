@@ -408,5 +408,8 @@ body.leaving{opacity:0}
 .area-s{display:block;font-size:14px;color:var(--muted);margin-top:4px}
 @media (max-width:900px){.areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}}
 
-/* Work page: warm beige as its base background */
-body.home{--bg:#E8DFD2;--tile:#DDD3C4;--line:#CFC5B6}
+/* hero without the red: off-white background, dark text */
+.hero-red{--red:var(--bg);--cream:var(--ink)}
+.hero-red .hr-lead{color:var(--muted)}
+body.home .site-header.on-hero{mix-blend-mode:difference}
+body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color:#fff}
