@@ -488,3 +488,11 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 .chapter-text.has-side > .side .viewer{margin-top:0}
 .r43{aspect-ratio:4/3}
 @media (max-width:900px){.chapter-text.has-side{grid-template-columns:1fr;row-gap:28px}.chapter-text.has-side > div:not(.side),.chapter-text.has-side > .side{grid-column:1}}
+
+.chapter-text > .label:empty{display:none}
+/* "what the light is worth" starts level with the top edge of the dark band */
+.calc-band{position:relative}
+.calc-band > .wrap{position:static}
+.calc-band .label{top:0}
+/* project pages: contact lines up on the right with the next-project link */
+main:has(.next) ~ footer.contact .display{text-align:right}

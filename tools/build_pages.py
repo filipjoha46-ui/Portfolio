@@ -205,10 +205,10 @@ h += chapter("Process", "From light lab to floating glass.", "",
           ("Insight", "Coloured glass tints everything and can't stop glare, so the source is hidden and the light lifts the colour."),
           ("Moodboard and sketches", "Elegant, ambient, classic, Scandinavian and inviting. Of the early concepts, No. 3 became Celina."),
           ("Test versions", "Physical tests to judge proportions, hanging height and the glow of the inner glass.")], numbered=True) +
-        media("c2", fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit"), fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"), cap="Light-lab tests and early concept sketches. Celina grew out of No. 3.") +
+        media("", fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r169"), cap="Moodboard defining the expression of the lamp.") +
+    media("c2", fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit"), fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"), cap="Light-lab tests and early concept sketches. Celina grew out of No. 3.") +
     media("c2", fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34"), fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"), cap="An early test in pink glass, with a water-jet cut opening.") +
-    media("c2", fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"), fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), cap="Test versions on the bench and hanging in the workshop."),
-    side=fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r32"))
+    media("c2", fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"), fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), cap="Test versions on the bench and hanging in the workshop."))
 
 h += chapter("Production &amp; assembly", "Optimised for production, easy to assemble.", """
       <p>Everything except the glass is standard or simple to make, and the construction tolerates the natural variation of hand-blown glass.</p>""" + specs([
@@ -247,8 +247,7 @@ h += intro("Materials for Design · 2025", "Modulix",
 h += statement("Introduction", 'One aluminium module, clamped together, <span class="mute">becomes a <span class="rotate" data-words="sofa,chair,table,sunbed"><span>sofa</span></span>.</span>', """
       <p class="st-body">Outdoor furniture for a customer group in Vadstena that handles rain and changing weather, dries fast and never needs carrying in.</p>
       <div class="facts-row"><div>1<small>Module</small></div><div class="inf">&infin;<small>Configurations</small></div><div>8.5 kg<small>Per module</small></div></div>""",
-    "",
-    side="""
+    """
     <div class="viewer reveal">
       <script type="module" src="../assets/js/model-viewer.min.js"></script>
       <div class="cfg-tabs" role="tablist" aria-label="Modulix configurations">
@@ -310,10 +309,10 @@ h += """  <section class="mat wrap">
     <p class="mat-body reveal">Metal frames the sound and gives a precise feel. Mesh textile adds warmth where the products meet the body.</p>
   </section>
 """
-h += statement("Energy", 'Headphones that charge <span class="mute">from the light around them.</span>', """
+h += statement("", 'Headphones that charge <span class="mute">from the light around them.</span>', """
       <p class="st-body">A thin, flexible printed solar cell from Epishine, a Linköping company, follows the curve of the S3 headband and tops up the battery whenever the headphones are worn or left in a lit room. The cell becomes part of the look instead of being hidden.</p>
       <p class="credit-logo"><span>Solar cell technology</span><img src="../assets/img/epishine-logo.png" alt="Epishine" width="134" height="29"></p>""",
-    media("", fig("oris-solar.jpg", "Close-up of the S3 headband with the integrated solar cell", "r169")),
+    "",
     side=fig("oris-epishine.jpg", "A flexible Epishine solar cell bent between two fingers", "r45", cap="Photo: Epishine."))
 
 # dark full-width band: one big number, one bar, three figures

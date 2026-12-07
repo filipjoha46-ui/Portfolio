@@ -31,11 +31,13 @@
     </div>
   </section>
   <section class="chapter wrap">
-    <div class="chapter-text has-side reveal">
+    <div class="chapter-text reveal">
       <p class="label">Introduction</p>
       <div><h2 class="statement">One aluminium module, clamped together, <span class="mute">becomes a <span class="rotate" data-words="sofa,chair,table,sunbed"><span>sofa</span></span>.</span></h2>
       <p class="st-body">Outdoor furniture for a customer group in Vadstena that handles rain and changing weather, dries fast and never needs carrying in.</p>
-      <div class="facts-row"><div>1<small>Module</small></div><div class="inf">&infin;<small>Configurations</small></div><div>8.5 kg<small>Per module</small></div></div></div><div class="side">
+      <div class="facts-row"><div>1<small>Module</small></div><div class="inf">&infin;<small>Configurations</small></div><div>8.5 kg<small>Per module</small></div></div></div>
+    </div>
+
     <div class="viewer reveal">
       <script type="module" src="../assets/js/model-viewer.min.js"></script>
       <div class="cfg-tabs" role="tablist" aria-label="Modulix configurations">
@@ -53,8 +55,6 @@
         mv.addEventListener('error',function(){var a=cur.dataset.alt;if(a&&mv.getAttribute('src')!==a)mv.setAttribute('src',a);});
         bs.forEach(function(b){b.addEventListener('click',function(){cur=b;bs.forEach(function(x){x.setAttribute('aria-selected',x===b)});mv.setAttribute('src','../assets/models/'+b.dataset.src);cap.textContent=b.dataset.cap;});});})();
       </script>
-    </div>
-</div>
     </div>
   </section>
   <section class="chapter wrap">
