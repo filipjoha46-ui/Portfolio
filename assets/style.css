@@ -417,3 +417,22 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 /* areas: 2x2 squares spanning the same width and gap as the gallery above */
 .areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gap);row-gap:clamp(32px,4vw,56px)}
 .area-t{font-size:clamp(20px,1.8vw,26px)}
+
+/* emilios.co.uk rhythm: one even gap everywhere, full-width rows and equal halves */
+.gallery{--g:clamp(12px,2.1vw,30px);grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g)}
+.gallery .g-tile{margin:0;align-self:stretch}
+.t-wide{grid-column:1/-1}.t-wide .g-img{--ar:16/9}
+.t-half{grid-column:auto}.t-half .g-img{--ar:2/3}
+.t-area .g-img{--ar:1/1}
+.gallery.areas{margin-top:var(--g)}
+.areas-sec{padding-top:0}
+.areas-sec > .label{display:none}
+.t-area .g-sub{font-size:clamp(20px,2vw,30px)}
+@media (hover:none){
+  .t-area{overflow:hidden}
+  .t-area .g-info{position:absolute;inset:auto 0 0 0;padding:16px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,0))}
+  .t-area .g-name{color:rgba(255,255,255,.85)}.t-area .g-sub{color:#fff;font-size:18px}
+}
+@media (max-width:720px){.t-half{grid-column:auto}.t-half .g-img{--ar:2/3}}
+.work-head{display:none}
+@media (max-width:720px){.hero-red{min-height:calc(84px + 64vw * 1.25 + 17vw * 2.1 + 150px)}}
