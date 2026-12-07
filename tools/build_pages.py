@@ -103,11 +103,13 @@ def intro(eyebrow, title, lead, meta):
 """
 
 
-def chapter(label, title, body, media=""):
+def chapter(label, title, body, media="", side=""):
+    hs = " has-side" if side else ""
+    sd = f'<div class="side">{side}</div>' if side else ""
     return f"""  <section class="chapter wrap">
-    <div class="chapter-text reveal">
+    <div class="chapter-text{hs} reveal">
       <p class="label">{label}</p>
-      <div><h2>{title}</h2>{body}</div>
+      <div><h2>{title}</h2>{body}</div>{sd}
     </div>
 {media}  </section>
 """
@@ -127,13 +129,15 @@ def svgfig(name, cls="r11 fit"):
     return f'<figure class="{cls}">{svg}</figure>'
 
 
-def statement(label, text, body="", media=""):
+def statement(label, text, body="", media="", side=""):
     """A chapter that opens with one large sentence instead of a heading and paragraphs.
     Wrap the second half of the sentence in <span class="mute"> to set it in grey."""
+    hs = " has-side" if side else ""
+    sd = f'<div class="side">{side}</div>' if side else ""
     return f"""  <section class="chapter wrap">
-    <div class="chapter-text reveal">
+    <div class="chapter-text{hs} reveal">
       <p class="label">{label}</p>
-      <div><h2 class="statement">{text}</h2>{body}</div>
+      <div><h2 class="statement">{text}</h2>{body}</div>{sd}
     </div>
 {media}  </section>
 """
@@ -188,22 +192,23 @@ h += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded
 
 h += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Reijmyre\'s <i>Lina</i> collection, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk, which has blown glass by hand since 1810: reproducible lighting from glass already in production, built on standard components.</p>""",
-    media("c2", fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r45"), fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45")))
+    media("", fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r32")),
+    side=fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45"))
 h += chapter("Three principles of light", "Built on ambient luminescence.", """
       <p>Lighting designer Richard Kelly describes three kinds of light. Celina is built on the first.</p>""",
     cols([("Ambient luminescence", "Soft, shadowless light that fills the room. The principle behind Celina."),
           ("Focal glow", "Directed light that draws the eye to one place."),
-          ("Play of brilliants", "Sparkle and reflections that bring a space to life.")], on=0) +
-    media("", fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r32 fit")))
+          ("Play of brilliants", "Sparkle and reflections that bring a space to life.")], on=0),
+    side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r32 fit"))
 h += chapter("Process", "From light lab to floating glass.", "",
     cols([("Light lab", "Testing light sources, colour temperature and how light travels through Reijmyre's glass."),
           ("Insight", "Coloured glass tints everything and can't stop glare, so the source is hidden and the light lifts the colour."),
           ("Moodboard and sketches", "Elegant, ambient, classic, Scandinavian and inviting. Of the early concepts, No. 3 became Celina."),
           ("Test versions", "Physical tests to judge proportions, hanging height and the glow of the inner glass.")], numbered=True) +
-    media("", fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r169"), cap="Moodboard defining the expression of the lamp.") +
-    media("c2", fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit"), fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"), cap="Light-lab tests and early concept sketches. Celina grew out of No. 3.") +
+        media("c2", fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit"), fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"), cap="Light-lab tests and early concept sketches. Celina grew out of No. 3.") +
     media("c2", fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34"), fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"), cap="An early test in pink glass, with a water-jet cut opening.") +
-    media("c2", fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"), fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), cap="Test versions on the bench and hanging in the workshop."))
+    media("c2", fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"), fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), cap="Test versions on the bench and hanging in the workshop."),
+    side=fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r32"))
 
 h += chapter("Production &amp; assembly", "Optimised for production, easy to assemble.", """
       <p>Everything except the glass is standard or simple to make, and the construction tolerates the natural variation of hand-blown glass.</p>""" + specs([
@@ -215,16 +220,19 @@ h += chapter("Production &amp; assembly", "Optimised for production, easy to ass
         ("Ceiling", "Bent bracket with strain relief keeps the canopy small")]),
     media("", fig("cel-exploded.jpg", "Exploded view of Celina with every part named: metal wires, Lina vase, lock ring, outer Lina vase, diffuser, GX53, mounting bracket, top cap and gravity pipe", "fit")) +
     media("c2", fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"), fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34"), cap="The turned top cap with its gravity pipe, and the bent sheet-metal bracket with built-in strain relief.") +
-    media("c2", fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r34"), fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34"), cap="Fitting the light source into the top cap, and the assembled lamp lit."))
+    media("", fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r169"), cap="Fitting the light source into the top cap, and the assembled lamp lit."),
+    side=fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34"))
 
 h += statement("Light", 'Soft ambience around the lamp, <span class="mute">useful light on the table below it.</span>', """
       <p class="st-body">The top of the inner vase is cut off to send an even beam downwards and a fabric diffuser prevents glare, while the ribbed outer glass glows softly around it.</p>
       <div class="facts-row"><div>GX53<small>LED puck</small></div><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>""",
-    media("c2", svgfig("celina-light.svg", "r11 fit"), fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r11 fit")))
+    media("", fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r32 fit")),
+    side=svgfig("celina-light.svg", "r11 fit"))
 
 h += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, together with Reijmyre's glass.</p>""",
-    media("c2", fig("cel-vernissage-1.jpg", "Celina at the vernissage", "r34"), fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34")))
+    media("", fig("cel-vernissage-1.jpg", "Celina at the vernissage", "r169")),
+    side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
 h += quote('Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>')
 h += bleed("cel-closing.jpg", "Celina hanging by a large window over the sea in a timber room", crop=True, pos="50% 50%")
 write("celina.html", h + foot("modulix.html", "Modulix"))
@@ -239,7 +247,8 @@ h += intro("Materials for Design · 2025", "Modulix",
 h += statement("Introduction", 'One aluminium module, clamped together, <span class="mute">becomes a <span class="rotate" data-words="sofa,chair,table,sunbed"><span>sofa</span></span>.</span>', """
       <p class="st-body">Outdoor furniture for a customer group in Vadstena that handles rain and changing weather, dries fast and never needs carrying in.</p>
       <div class="facts-row"><div>1<small>Module</small></div><div class="inf">&infin;<small>Configurations</small></div><div>8.5 kg<small>Per module</small></div></div>""",
-    """
+    "",
+    side="""
     <div class="viewer reveal">
       <script type="module" src="../assets/js/model-viewer.min.js"></script>
       <div class="cfg-tabs" role="tablist" aria-label="Modulix configurations">
@@ -264,9 +273,9 @@ h += chapter("Process", "From sketch to sheet metal.", "",
           ("Repeating forms", "One shape used again and again to build different pieces."),
           ("Module system", "A single rounded module that becomes every piece of furniture."),
           ("Models", "Foam blocks, then a sheet-metal scale model, to test proportions and joints.")], numbered=True) +
-    media("", fig("mod-sketches.jpg", "Sketches moving from brutalist mesh forms through repeating forms to a system of modules", "r169 fit"), cap="From brutalist forms to repeating forms to a module system.") +
-    media("c2", fig("mod-foam-1.jpg", "Blue foam model of modules combined into a chair", "r11"), fig("mod-foam-2.jpg", "Blue foam blocks testing how modules combine", "r11"), cap="Foam models testing how the modules combine.") +
-    media("c2", fig("mod-process-1.jpg", "Cutting perforated sheet for the scale model", "r34"), fig("mod-model.jpg", "The finished Modulix scale model as a sofa", "r34"), cap="Building the scale model."))
+        media("c2", fig("mod-foam-1.jpg", "Blue foam model of modules combined into a chair", "r11"), fig("mod-foam-2.jpg", "Blue foam blocks testing how modules combine", "r11"), cap="Foam models testing how the modules combine.") +
+    media("c2", fig("mod-process-1.jpg", "Cutting perforated sheet for the scale model", "r34"), fig("mod-model.jpg", "The finished Modulix scale model as a sofa", "r34"), cap="Building the scale model."),
+    side=fig("mod-sketches.jpg", "Sketches moving from brutalist mesh forms through repeating forms to a system of modules", "r32 fit"))
 h += chapter("Technical details", "Light, dry and simple to assemble.", specs([
         ("Module", "Perforated aluminium sheet, about 8.5 kg, light enough to carry and stack"),
         ("Production", "Cut from flat sheet, perforated and bent twice, with an inner frame of bent tube in a two-part profile"),
@@ -274,7 +283,8 @@ h += chapter("Technical details", "Light, dry and simple to assemble.", specs([
         ("Mounting", "Modules bolt together through the side walls with one clamp"),
         ("Cushions", "Polyester mesh with quick-dry foam and a cover in solution-dyed polyester")]),
     media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a two-part profile; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
-    media("c2", fig("mod-clamp.jpg", "Clamp joining two modules", "r45"), fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r45 fit")))
+    media("", fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r169 fit")),
+    side=fig("mod-clamp.jpg", "Clamp joining two modules", "r45"))
 h += quote('Create, rebuild and adapt. <span class="mute">Modulix makes it possible.</span>')
 h += bleed("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", crop=True, pos="50% 55%")
 write("modulix.html", h + foot("oris.html", "ORIS"))
@@ -289,10 +299,11 @@ h += intro("Course project · Year 1 · 2024", "ORIS",
 
 h += statement("Introduction", 'Three products, one design language: <span class="mute">calm, soft volumes broken by precise horizontal grooves.</span>', """
       <p class="st-body">The brief was to develop a technical product with clear requirements on production, users and design, then extend it into a product family.</p>""",
-    media("c3", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45"), fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45"), fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45")) +
+    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45"), fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45")) +
     cols([("S1", "Compact speaker. Shares its organic, pebble-like form with the headphones."),
           ("S3", "Headphones with a solar cell in the headband."),
-          ("S2", "Home speaker. Shares the horizontal grooves with S1.")]))
+          ("S2", "Home speaker. Shares the horizontal grooves with S1.")]),
+    side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45"))
 h += """  <section class="mat wrap">
     <p class="label">Materials</p>
     <h2 class="mat-words reveal">Cool metal, <span class="mute">soft textile.</span></h2>
@@ -302,7 +313,8 @@ h += """  <section class="mat wrap">
 h += statement("Energy", 'Headphones that charge <span class="mute">from the light around them.</span>', """
       <p class="st-body">A thin, flexible printed solar cell from Epishine, a Linköping company, follows the curve of the S3 headband and tops up the battery whenever the headphones are worn or left in a lit room. The cell becomes part of the look instead of being hidden.</p>
       <p class="credit-logo"><span>Solar cell technology</span><img src="../assets/img/epishine-logo.png" alt="Epishine" width="134" height="29"></p>""",
-    media("c2", fig("oris-solar.jpg", "Close-up of the S3 headband with the integrated solar cell", "r45"), fig("oris-epishine.jpg", "A flexible Epishine solar cell bent between two fingers", "r45"), cap="Right: Epishine's flexible solar cell. Photo: Epishine."))
+    media("", fig("oris-solar.jpg", "Close-up of the S3 headband with the integrated solar cell", "r169")),
+    side=fig("oris-epishine.jpg", "A flexible Epishine solar cell bent between two fingers", "r45", cap="Photo: Epishine."))
 
 # dark full-width band: one big number, one bar, three figures
 h += """  <section class="calc-band" aria-label="What the light is worth">
@@ -342,16 +354,19 @@ h += intro("Course project · Year 1 · 2024", "Åbacka",
             ("Location", "Stångån, Linköping")])
 h += statement("Introduction", 'Outdoor furniture for one place: <span class="mute">the riverbank along Stångån in Linköping.</span>', """
       <p class="st-body">The work started on site, studying how people move along the path, where they stop and how the slope meets the water.</p>""",
-    media("c2", fig("aba-site-1.jpg", "The path along Stångån", "r45"), fig("aba-site-2.jpg", "People walking along the riverbank", "r45")))
+    media("", fig("aba-site-1.jpg", "The path along Stångån", "r169")),
+    side=fig("aba-site-2.jpg", "People walking along the riverbank", "r45"))
 h += quote("From generation to generation.")
 h += statement("Process", 'Repetition as a method: <span class="mute">simple discs and slices, cut and stacked, to find how the riverbank could become a place to sit.</span>', """
       <p class="st-body">Quick models in cardboard and foam explored rhythm, curves and height. The final model was built the same way as the full-scale furniture: from stacked, individually cut sections.</p>""",
-    media("", fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "fit")) +
-    media("c2", fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"), fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34"), cap="From loose experiments to cut sections.") +
-    media("c2", fig("aba-proc-4.jpg", "Assembling the model base", "r34"), fig("aba-model-1.jpg", "Finished model", "r34"), cap="Assembling the base, and the finished model."))
+        media("c2", fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"), fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34"), cap="From loose experiments to cut sections.") +
+    media("c2", fig("aba-proc-4.jpg", "Assembling the model base", "r34"), fig("aba-model-1.jpg", "Finished model", "r34"), cap="Assembling the base, and the finished model."),
+    side=fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "r43"))
 h += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
-    media("", svgfig("abacka-meeting.svg", "r32 fit"), cap="Top view of the meeting place."))
+    "",
+    side=svgfig("abacka-meeting.svg", "r32 fit"))
 h += statement("Result", 'A tree-like pergola <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "",
-             media("", fig("aba-sheet.jpg", "Åbacka presentation sheet", "fit paper")))
+             "",
+    side=fig("aba-sheet.jpg", "Åbacka presentation sheet", "fit paper"))
 write("abacka.html", h + foot("celina.html", "Celina"))

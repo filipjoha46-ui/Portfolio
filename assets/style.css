@@ -477,3 +477,14 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 .case-split{align-items:start}
 .about-portrait.portrait-sm{align-self:start}
 .about-lead{margin-top:0!important;font-weight:400}
+
+/* project sections: text and one picture side by side, like the halves on the Work page */
+.chapter-text.has-side{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px);align-items:start}
+.chapter-text.has-side > div:not(.side){grid-column:1}
+.chapter-text.has-side > .side{grid-column:2;align-self:start}
+.chapter-text.has-side > .side figure{margin:0;overflow:hidden;background:var(--tile)}
+.chapter-text.has-side > .side figure img{width:100%;height:100%;object-fit:cover;display:block}
+.chapter-text.has-side > .side .fit img{object-fit:contain}
+.chapter-text.has-side > .side .viewer{margin-top:0}
+.r43{aspect-ratio:4/3}
+@media (max-width:900px){.chapter-text.has-side{grid-template-columns:1fr;row-gap:28px}.chapter-text.has-side > div:not(.side),.chapter-text.has-side > .side{grid-column:1}}
