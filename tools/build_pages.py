@@ -43,7 +43,7 @@ def foot(next_href, next_name):
   <div class="wrap">
     <div class="next">
       <a class="display contact-cta" href="mailto:filip.joha46@gmail.com">contact</a>
-      <a class="display" href="{next_href}">{next_name} →</a>
+      <a class="display" href="{next_href}">{next_name} <span class="nudge" aria-hidden="true">→</span></a>
     </div>
   </div>
 </main>
