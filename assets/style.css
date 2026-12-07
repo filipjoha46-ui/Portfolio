@@ -546,4 +546,3 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .about-lead{font-size:clamp(18px,1.6vw,22px)!important;line-height:1.5!important;max-width:36em!important}
 .xp-list{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:16px}
-.about-lead{font-family:"Times New Roman",Times,serif!important;letter-spacing:0!important;font-size:clamp(20px,1.8vw,26px)!important;line-height:1.4!important}
