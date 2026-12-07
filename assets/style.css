@@ -391,3 +391,6 @@ main{animation:page-in .5s ease both}
 @keyframes cover-in{from{transform:scale(1.04)}to{transform:none}}
 body.leaving{opacity:0}
 @media (prefers-reduced-motion:reduce){body{transition:none}main,.case-cover img{animation:none}.g-img img,.g-info,.g-info span{transition:none}}
+
+/* cleaner: no divider lines between sections (lines inside lists and tables stay) */
+.chapter-text,.work-head,.next,.contact,.mat > .label,.calc-facts{border-top:0}
