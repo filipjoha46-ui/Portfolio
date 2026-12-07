@@ -56,7 +56,6 @@ def foot(next_href, next_name):
     </a>"""
     return f"""
   <nav class="prevnext" aria-label="More projects">
-{half(prv, "prev", "previous")}
 {half(nxt, "next", "next")}
   </nav>
 </main>
