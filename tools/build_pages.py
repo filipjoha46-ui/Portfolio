@@ -115,6 +115,22 @@ def intro(eyebrow, title, lead, meta):
 """
 
 
+def pair(left, title, sub, body, right, rev=False):
+    """Clean grid block: a wide picture with a short note under it, and a tall picture beside them.
+    The tall picture always matches the height of the picture and note together."""
+    r = " rev" if rev else ""
+    return f"""  <section class="pair wrap{r}">
+    <div class="pair-l">{left}<div class="note reveal"><h2 class="note-t">{title}</h2><p class="note-s">{sub}</p>{body}</div></div>
+    <div class="pair-r">{right}</div>
+  </section>
+"""
+
+
+def row(*items, cls="c2"):
+    """A picture row in the clean grid: same gap as the Work page, no captions."""
+    return f'  <div class="grow wrap {cls}">{"".join(items)}</div>\n'
+
+
 def chapter(label, title, body, media="", side=""):
     hs = " has-side" if side else ""
     sd = f'<div class="side">{side}</div>' if side else ""
@@ -204,42 +220,35 @@ h += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded
 
 h += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Reijmyre\'s <i>Lina</i> collection, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk, which has blown glass by hand since 1810: reproducible lighting from glass already in production, built on standard components.</p>""",
-    media("c2", fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r45"), fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45")),
     side=fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45"))
-h += chapter("Three principles of light", "Built on ambient luminescence.", """
-      <p>Lighting designer Richard Kelly describes three kinds of light. Celina is built on the first.</p>""",
-    cols([("Ambient luminescence", "Soft, shadowless light that fills the room. The principle behind Celina."),
-          ("Focal glow", "Directed light that draws the eye to one place."),
-          ("Play of brilliants", "Sparkle and reflections that bring a space to life.")], on=0),
-    side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r32 fit"))
-h += chapter("Process", "From light lab to floating glass.", "",
-    cols([("Light lab", "Testing light sources, colour temperature and how light travels through Reijmyre's glass."),
-          ("Insight", "Coloured glass tints everything and can't stop glare, so the source is hidden and the light lifts the colour."),
-          ("Moodboard and sketches", "Elegant, ambient, classic, Scandinavian and inviting. Of the early concepts, No. 3 became Celina."),
-          ("Test versions", "Physical tests to judge proportions, hanging height and the glow of the inner glass.")], numbered=True) +
-        media("", fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r169"), cap="Moodboard defining the expression of the lamp.") +
-    media("c2", fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit"), fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"), cap="Light-lab tests and early concept sketches. Celina grew out of No. 3.") +
-    media("c2", fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34"), fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"), cap="An early test in pink glass, with a water-jet cut opening.") +
-    media("c2", fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"), fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), cap="Test versions on the bench and hanging in the workshop."))
 
-h += chapter("Production &amp; assembly", "Optimised for production, easy to assemble.", """
-      <p>Everything except the glass is standard or simple to make, and the construction tolerates the natural variation of hand-blown glass.</p>""" + specs([
-        ("Glass", "Existing <i>Lina</i> vases from Reijmyre, no new moulds"),
-        ("Metal parts", "Three CNC-turned aluminium parts, modelled in Fusion 360"),
-        ("Light source", "GX53 LED puck, fully hidden"),
-        ("Suspension", "Inner vase on three 1 mm wires, tensioned in the lock ring"),
-        ("Hanging", "300 mm gravity pipe keeps the lamp straight"),
-        ("Ceiling", "Bent bracket with strain relief keeps the canopy small")]),
-    media("", fig("cel-exploded.jpg", "Exploded view of Celina with every part named: metal wires, Lina vase, lock ring, outer Lina vase, diffuser, GX53, mounting bracket, top cap and gravity pipe", "fit")) +
-    media("c2", fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"), fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34"), cap="The turned top cap with its gravity pipe, and the bent sheet-metal bracket with built-in strain relief.") +
-    media("", fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r169"), cap="Fitting the light source into the top cap, and the assembled lamp lit."),
-    side=fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34"))
+h += pair(fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r43"),
+          "Three principles of light", "Ambient luminescence",
+          "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
+          fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45"))
 
-h += statement("Light", 'Soft ambience around the lamp, <span class="mute">useful light on the table below it.</span>', """
-      <p class="st-body">The top of the inner vase is cut off to send an even beam downwards and a fabric diffuser prevents glare, while the ribbed outer glass glows softly around it.</p>
-      <div class="facts-row"><div>GX53<small>LED puck</small></div><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>""",
-    media("", fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r32 fit")),
-    side=svgfig("celina-light.svg", "r11 fit"))
+h += pair(fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r169"),
+          "Process", "From light lab to floating glass",
+          "<p>Tests in the light lab showed that coloured glass tints everything and can't stop glare, so the light source is hidden and the light lifts the colour instead. The moodboard set the tone: elegant, ambient, classic, Scandinavian and inviting. Of six early concepts, No.&nbsp;3 became Celina, refined through physical test versions.</p>",
+          fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), rev=True)
+h += row(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit"),
+         fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"))
+h += row(fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34"),
+         fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
+
+h += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r43"),
+          "Production &amp; assembly", "Optimised for production, easy to assemble",
+          "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, three CNC-turned aluminium parts and a hidden GX53 LED puck. The inner vase hangs on three 1&nbsp;mm wires tensioned in the lock ring, a 300&nbsp;mm gravity pipe keeps the lamp straight, and the construction tolerates the natural variation of hand-blown glass.</p>",
+          fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"))
+h += row(fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"),
+         fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34"))
+h += row(fig("cel-exploded.jpg", "Exploded view of Celina with every part named: metal wires, Lina vase, lock ring, outer Lina vase, diffuser, GX53, mounting bracket, top cap and gravity pipe", "fit"), cls="c1")
+
+h += pair(fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r43 fit"),
+          "Light", "Soft ambience, useful light below",
+          """<p>The top of the inner vase is cut off to send an even beam downwards and a fabric diffuser prevents glare, while the ribbed outer glass glows softly around it.</p>
+      <div class="facts-row"><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>""",
+          fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34"), rev=True)
 
 h += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, together with Reijmyre's glass.</p>""",

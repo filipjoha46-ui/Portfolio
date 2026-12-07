@@ -579,3 +579,23 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{color:var(--ink);opacity
 /* only the next project: one picture across the full width */
 .prevnext{grid-template-columns:1fr;height:clamp(300px,42vw,620px)}
 @media (max-width:720px){.prevnext{height:auto}.pn-half{height:60vw}}
+/* Celina: clean picture grid with short notes, in the spirit of a studio case page */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--g,clamp(12px,2.1vw,30px));margin-top:clamp(72px,9vw,140px)}
+.pair.rev .pair-l{order:2}
+.pair figure{margin:0;overflow:hidden;background:var(--tile)}
+.pair img{width:100%;height:100%;object-fit:cover;display:block}
+.pair .fit img{object-fit:contain}
+.pair-r{display:flex}
+.pair-r > figure{aspect-ratio:auto!important;height:100%;width:100%}
+.note{padding:clamp(28px,3vw,44px) 0 clamp(8px,1vw,16px)}
+.note-t{font-size:clamp(18px,1.5vw,22px);font-weight:500;letter-spacing:-.01em;margin:0;line-height:1.25}
+.note-s{font-size:clamp(18px,1.5vw,22px);color:var(--muted);margin:2px 0 0;line-height:1.25}
+.note p:not(.note-s){font-size:clamp(16px,1.25vw,19px);line-height:1.6;max-width:30em;margin-top:clamp(18px,2vw,28px)}
+.note .facts-row{margin-top:clamp(22px,2.4vw,34px)}
+.grow{display:grid;gap:var(--g,clamp(12px,2.1vw,30px));margin-top:var(--g,clamp(12px,2.1vw,30px))}
+.grow.c2{grid-template-columns:1fr 1fr}
+.grow.c1{grid-template-columns:1fr}
+.grow figure{margin:0;overflow:hidden;background:var(--tile)}
+.grow img{width:100%;height:100%;object-fit:cover;display:block}
+.grow .fit img{object-fit:contain}
+@media (max-width:720px){.pair{grid-template-columns:1fr}.pair.rev .pair-l{order:0}.pair-r > figure{aspect-ratio:4/5!important;height:auto}}
