@@ -9,6 +9,9 @@
     els.forEach(function(e){io.observe(e)});
   } else { els.forEach(function(e){e.classList.add('in')}); }
   if(reduce){document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause();});}
+  // Work page: header in cream while the red hero is behind it
+  var hero=document.querySelector('.hero-red'),hdr=document.querySelector('.site-header');
+  if(hero&&hdr){var setHdr=function(){hdr.classList.toggle('on-hero',hero.getBoundingClientRect().bottom>40);};setHdr();addEventListener('scroll',setHdr,{passive:true});}
   var y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear();
 
   // Rotating word: <span class="rotate" data-words="a,b,c"> swaps word every couple of seconds
