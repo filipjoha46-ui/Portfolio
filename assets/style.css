@@ -472,3 +472,8 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 .contact-cta{display:inline-block;transition:opacity .2s}
 .contact-cta:hover{opacity:.55}
 .contact .foot{margin-top:clamp(40px,6vw,80px)}
+
+/* About: text starts at the top, portrait aligned with it */
+.case-split{align-items:start}
+.about-portrait.portrait-sm{align-self:start}
+.about-lead{margin-top:0!important;font-weight:400}
