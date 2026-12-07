@@ -192,7 +192,7 @@ h += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded
 
 h += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Reijmyre\'s <i>Lina</i> collection, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk, which has blown glass by hand since 1810: reproducible lighting from glass already in production, built on standard components.</p>""",
-    media("c2", fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r45"), fig("cel-sofa.jpg", "Celina with blue inner glass hanging above a coffee table in front of a red leather sofa", "r45")),
+    media("c2", fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r45"), fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45")),
     side=fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45"))
 h += chapter("Three principles of light", "Built on ambient luminescence.", """
       <p>Lighting designer Richard Kelly describes three kinds of light. Celina is built on the first.</p>""",
