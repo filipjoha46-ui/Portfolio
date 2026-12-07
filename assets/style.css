@@ -543,3 +543,6 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 .site-header,footer.contact,.hero-red,.wrap:has(> .next){--pad:clamp(20px,4vw,56px)}
 /* vertical labels sit close to the pictures */
 .vlabel{left:max(calc(var(--pad) / 2), calc(var(--pad) - 22px))}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.about-lead{font-size:clamp(18px,1.6vw,22px)!important;line-height:1.5!important;max-width:36em!important}
+.xp-list{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:16px}
