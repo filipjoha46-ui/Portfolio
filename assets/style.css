@@ -552,3 +552,8 @@ body.p-modulix{--bg:#9A8770}
 body.p-oris{--bg:#B9B0A6}
 body.p-abacka{--bg:#93A383}
 body[class^="p-"]{--muted:rgba(20,20,20,.62);--line:rgba(20,20,20,.18);--tile:rgba(255,255,255,.18)}
+/* About: one large statement with names in grey, then two quieter paragraphs */
+.about-lead{font-size:clamp(22px,2.2vw,32px)!important;line-height:1.4!important;max-width:30em!important;letter-spacing:-.01em}
+.about-lead .nm{color:var(--muted);text-decoration:none;transition:color .2s}
+.about-lead a.nm:hover{color:var(--ink)}
+.about-sub{color:var(--muted);font-size:clamp(16px,1.25vw,18px);line-height:1.6;max-width:38em;margin-top:clamp(20px,2.4vw,32px)}
