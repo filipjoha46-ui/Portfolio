@@ -225,17 +225,17 @@ h += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded
 
 h += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Reijmyre\'s <i>Lina</i> collection, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk, which has blown glass by hand since 1810: reproducible lighting from glass already in production, built on standard components.</p>""",
-    side=fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45"))
+    side=fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45"))
 
-h += pair(fig("cel-reijmyre.jpg", "Hand-blown Reijmyre tealight holders in amber, pink, green, clear, blue and turquoise glass with the Reijmyre 1810 Sweden emblem", "r169"),
-          "Reijmyre Glasbruk", "Hand-blown glass since 1810",
+h += full("cel-reijmyre.jpg", "Hand-blown Reijmyre tealight holders in amber, pink, green, clear, blue and turquoise glass with the Reijmyre 1810 Sweden emblem", "50% 50%")
+h += chapter("Reijmyre Glasbruk", "Hand-blown glass since 1810.",
           "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>",
-          fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r45"))
+          side=fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass", "r45"))
 
 h += pair(fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"),
           "Three principles of light", "Ambient luminescence",
           "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
-          fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45"))
+          fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45"))
 
 h += pair(fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r169"),
           "Process", "From light lab to floating glass",
