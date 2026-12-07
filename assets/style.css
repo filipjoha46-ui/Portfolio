@@ -6,11 +6,11 @@
 @font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Inter Tight';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
-  --bg:#111110;
-  --ink:#EDEBE6;
-  --muted:#9B9993;
-  --line:#2C2B29;
-  --tile:#1C1B1A;
+  --bg:#F2F1ED;
+  --ink:#141414;
+  --muted:#6E6D68;
+  --line:#D9D7D0;
+  --tile:#E6E4DE;
   --max:1440px;
   --pad:clamp(20px,4vw,56px);
   --gap:clamp(10px,1.4vw,20px);
@@ -408,6 +408,5 @@ body.leaving{opacity:0}
 .area-s{display:block;font-size:14px;color:var(--muted);margin-top:4px}
 @media (max-width:900px){.areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}}
 
-/* dark site: drawings and diagrams keep their light paper as a framed panel */
-.fit{background:#ECEAE4!important}
-.site-header{background:transparent}
+/* Work page: warm beige as its base background */
+body.home{--bg:#E8DFD2;--tile:#DDD3C4;--line:#CFC5B6}
