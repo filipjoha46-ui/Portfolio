@@ -516,3 +516,5 @@ main:has(.next) ~ footer.contact{padding-top:clamp(40px,5vw,64px)}
 /* project pages: contact smaller and grey beside the next project */
 .next a.display.contact-cta{font-size:clamp(22px,2.4vw,36px);color:var(--muted)}
 .next .contact-cta:hover{color:var(--ink);opacity:1}
+/* vertical section labels only on the Work page */
+.chapter-text > .label,.mat > .label,.calc-band .label{display:none}
