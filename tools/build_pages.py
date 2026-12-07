@@ -23,7 +23,7 @@ def head(title, desc, og):
 {ICON}
 <link rel="stylesheet" href="../assets/style.css">
 </head>
-<body>
+<body class="p-{title.lower().replace('å','a')}">
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="../">Filip Johansson</a>
