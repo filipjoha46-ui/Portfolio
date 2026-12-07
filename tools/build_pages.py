@@ -39,19 +39,9 @@ def head(title, desc, og):
 
 
 def foot(next_href, next_name):
-    return f"""
-  <div class="wrap">
-    <div class="next">
-      <a class="display contact-cta" href="mailto:filip.joha46@gmail.com">contact</a>
-      <a class="display" href="{next_href}">{next_name} <span class="nudge" aria-hidden="true">→</span></a>
-    </div>
-  </div>
+    # no bottom section: the page ends on its last picture
+    return """
 </main>
-<footer class="contact" id="contact">
-  <div class="wrap">
-    <div class="foot"><span>© <span id="year">2026</span> Filip Johansson</span></div>
-  </div>
-</footer>
 <script src="../assets/main.js"></script>
 </body>
 </html>

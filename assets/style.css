@@ -564,3 +564,7 @@ body[class^="p-"]{--muted:rgba(20,20,20,.62);--line:rgba(20,20,20,.18);--tile:rg
 /* About: text starts a little below the top of the portrait */
 .about-lead{margin-top:clamp(40px,6vw,96px)!important}
 @media (max-width:900px){.about-lead{margin-top:0!important}}
+/* project pages end on their last picture: no space below it */
+body[class^="p-"] main{padding-bottom:0!important;margin-bottom:0!important}
+body[class^="p-"] main > :last-child{margin-bottom:0!important;padding-bottom:0!important}
+body[class^="p-"] main > :last-child .chapter-text{margin-bottom:0!important;padding-bottom:0!important}
