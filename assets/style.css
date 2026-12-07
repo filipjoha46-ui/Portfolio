@@ -467,3 +467,8 @@ body.home .site-header.on-hero .logo,body.home .site-header.on-hero .nav a{color
 @media (prefers-reduced-motion:reduce){.drop{opacity:1;transform:none;transition:none}}
 .media.reveal,.viewer.reveal{opacity:1;transform:none}
 .media .drop.in:nth-child(2){transition-delay:.12s}
+
+/* footer: one word, linked to the email */
+.contact-cta{display:inline-block;transition:opacity .2s}
+.contact-cta:hover{opacity:.55}
+.contact .foot{margin-top:clamp(40px,6vw,80px)}
