@@ -126,6 +126,11 @@ def pair(left, title, sub, body, right, rev=False):
 """
 
 
+def full(src, alt, pos="50% 50%"):
+    """A picture on its own, edge to edge and close to the height of the screen."""
+    return f'  <div class="full-shot"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}"></div>\n'
+
+
 def row(*items, cls="c2"):
     """A picture row in the clean grid: same gap as the Work page, no captions."""
     return f'  <div class="grow wrap {cls}">{"".join(items)}</div>\n'
@@ -240,6 +245,8 @@ h += row(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light so
          fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit"))
 h += row(fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34"),
          fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
+
+h += full("cel-window.jpg", "Celina with blue inner glass hanging by a large window over the sea in a timber room, two smaller pendants beside it", "50% 55%")
 
 h += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r43"),
           "Production &amp; assembly", "Optimised for production, easy to assemble",
