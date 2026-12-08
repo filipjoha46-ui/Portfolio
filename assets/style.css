@@ -573,8 +573,8 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 @media (max-width:720px){.prevnext{grid-template-columns:1fr;height:auto}.pn-half{height:42vw;min-height:200px}}
 main:has(.prevnext) ~ footer.contact{padding-top:clamp(24px,3vw,40px);padding-bottom:28px;margin-top:0}
 main:has(.prevnext) ~ footer.contact .foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:0}
-main:has(.prevnext) ~ footer.contact .contact-cta{font-size:clamp(22px,2.4vw,36px);letter-spacing:-.02em;color:var(--muted);text-decoration:none}
-main:has(.prevnext) ~ footer.contact .contact-cta:hover{color:var(--ink);opacity:1}
+main:has(.prevnext) ~ footer.contact .contact-cta{font-size:clamp(22px,2.4vw,36px);letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .fp-band ~ .prevnext{background:#141414}
 /* only the next project: one picture across the full width */
 .prevnext{grid-template-columns:1fr;height:clamp(300px,42vw,620px)}
