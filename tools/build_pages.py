@@ -261,11 +261,13 @@ h += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the to
 h += row(fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34", cap="300&nbsp;mm gravity pipe in the CNC-turned top cap"),
          fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"))
 
-h += pair(fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r43 fit"),
-          "Light", "Soft ambience, useful light below",
-          """<p>The top of the inner vase is cut off to send an even beam downwards and a fabric diffuser prevents glare, while the ribbed outer glass glows softly around it.</p>
-      <div class="facts-row"><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>""",
-          fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34"), rev=True)
+h += f"""  <section class="lightblock wrap">
+    <div class="note reveal"><h2 class="note-t">Light</h2><p class="note-s">Soft ambience, useful light below</p><p>The top of the inner vase is cut off to send an even beam downwards and a fabric diffuser prevents glare, while the ribbed outer glass glows softly around it.</p></div>
+    <div class="lb-diag">{fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r43 fit")}</div>
+    <div class="lb-pic">{fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34")}</div>
+    <div class="facts-row lb-facts reveal"><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>
+  </section>
+"""
 
 h += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, together with Reijmyre's glass.</p>""",
