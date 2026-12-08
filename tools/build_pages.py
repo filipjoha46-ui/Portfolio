@@ -273,13 +273,6 @@ h += chapter("Vernissage", "Shown at the final vernissage.", """
     side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
 h += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
     side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
-h += chapter("Specifications", "Celina in numbers.", specs([
-    ("Glass", "Two hand-blown <i>Lina</i> vases from Reijmyre Glasbruk, no new moulds"),
-    ("Metal", "Three CNC-turned aluminium parts, one bent sheet-metal bracket"),
-    ("Suspension", "Three 1&nbsp;mm wires in the lock ring, 300&nbsp;mm gravity pipe"),
-    ("Light source", "GX53 LED, 2700&nbsp;K, 500&nbsp;lm, behind a fabric diffuser"),
-    ("Year", "2026, bachelor's thesis, Linköping University"),
-]))
 write("celina.html", h + foot("modulix.html", "Modulix"))
 
 # ======================================================== MODULIX
