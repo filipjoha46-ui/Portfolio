@@ -244,11 +244,11 @@ h += pair(fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles
 h += pair(fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r169"),
           "Process", "From light lab to floating glass",
           "<p>Tests in the light lab showed that coloured glass tints everything and can't stop glare, so the light source is hidden and the light lifts the colour instead. The moodboard set the tone: elegant, ambient, classic, Scandinavian and inviting. Of six early concepts, No.&nbsp;3 became Celina, refined through physical test versions.</p>",
-          fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34"), rev=True)
+          fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
 h += row(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit", cap="Light lab: twelve light sources tested against Reijmyre glass"),
          fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit", cap="Concepts No.&nbsp;1–6. No.&nbsp;3 went forward"))
 h += row(fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34", cap="Water-jet cut opening in a <i>Lina</i> vase"),
-         fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34", cap="Test version in pink glass"))
+         fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34", cap="Test version hung in the workshop to judge height and proportions"))
 
 h += quote('Hide the light source, <span class="mute">let the glass carry the colour.</span>')
 
@@ -257,7 +257,7 @@ h += full("cel-family.jpg", "Three Celina lamps with blue, green and amber inner
 h += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r43"),
           "Production &amp; assembly", "Optimised for production, easy to assemble",
           "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, three CNC-turned aluminium parts and a hidden GX53 LED puck. The inner vase hangs on three 1&nbsp;mm wires tensioned in the lock ring, a 300&nbsp;mm gravity pipe keeps the lamp straight, and the construction tolerates the natural variation of hand-blown glass.</p>",
-          fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34"))
+          fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"))
 h += row(fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34", cap="300&nbsp;mm gravity pipe in the CNC-turned top cap"),
          fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"))
 
