@@ -612,17 +612,12 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{color:var(--ink);opacity
 .wide-shot{padding:0 clamp(20px,4vw,56px);margin-top:clamp(48px,6vw,88px)}
 .wide-shot img{display:block;width:100%;height:auto;aspect-ratio:1600/893;object-fit:cover}
 /* Celina: more air between parts and between pictures, like above.se / emilios */
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka){--g:clamp(14px,2.6vw,40px)}
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .pair,:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .full-shot{margin-top:clamp(140px,18vw,300px)}
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .chapter{padding-top:clamp(140px,18vw,300px)}
+.p-celina{--g:clamp(14px,2.6vw,40px)}
+.p-celina .pair,.p-celina .full-shot{margin-top:clamp(140px,18vw,300px)}
+.p-celina .chapter{padding-top:clamp(140px,18vw,300px)}
 .p-celina .quote{padding-top:clamp(140px,18vw,300px)}
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .wide-shot{margin-top:clamp(64px,8vw,128px)}
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .note{padding:clamp(32px,3.6vw,56px) 0 clamp(16px,2vw,28px)}
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .media{gap:var(--g)}
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .media + .media,:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .chapter > .media{margin-top:var(--g)}
-:is(.p-celina,.p-modulix,.p-oris,.p-abacka) .chapter > .media:first-of-type{margin-top:clamp(48px,6vw,96px)}
-/* keep the tighter spacing inside ORIS's dark bands */
-.p-oris .fp-band .chapter{padding-top:clamp(24px,3vw,40px)}
-.p-oris .calc-band + .chapter,.p-oris .fp-band{margin-top:0}
-.p-modulix .quote,.p-oris .quote,.p-abacka .quote{padding-top:clamp(140px,18vw,300px)}
-.pair .note .specs{margin-top:clamp(16px,2vw,24px);max-width:36em}
+.p-celina .wide-shot{margin-top:clamp(64px,8vw,128px)}
+.p-celina .note{padding:clamp(32px,3.6vw,56px) 0 clamp(16px,2vw,28px)}
+.p-celina .media{gap:var(--g)}
+.p-celina .media + .media,.p-celina .chapter > .media{margin-top:var(--g)}
+.p-celina .chapter > .media:first-of-type{margin-top:clamp(48px,6vw,96px)}
