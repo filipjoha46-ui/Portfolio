@@ -568,7 +568,7 @@ main:has(.next) ~ footer.contact .foot{margin-top:0}
 .pn-text{position:absolute;top:50%;transform:translateY(-50%);z-index:1;display:flex;flex-direction:column;gap:6px}
 .pn-next .pn-text{right:clamp(24px,5vw,80px);text-align:right;align-items:flex-end}
 .pn-prev .pn-text{left:clamp(24px,5vw,80px)}
-.pn-word{font-size:clamp(13px,1.1vw,16px);letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.pn-word{font-size:clamp(13px,1.1vw,16px);letter-spacing:0;opacity:.9}
 .pn-name{font-size:clamp(30px,3.8vw,60px);font-weight:600;letter-spacing:-.035em;line-height:1}
 @media (max-width:720px){.prevnext{grid-template-columns:1fr;height:auto}.pn-half{height:42vw;min-height:200px}}
 main:has(.prevnext) ~ footer.contact{padding-top:clamp(24px,3vw,40px);padding-bottom:28px;margin-top:0}
