@@ -305,25 +305,25 @@ h += statement("Introduction", '<span class="mute">One aluminium module, clamped
       </script>
     </div>
 """)
-h += chapter("Process", "From sketch to sheet metal.", "",
-    cols([("Brutalist forms", "A wide start with heavy, mesh-like shapes from the theme."),
-          ("Repeating forms", "One shape used again and again to build different pieces."),
-          ("Module system", "A single rounded module that becomes every piece of furniture."),
-          ("Models", "Foam blocks, then a sheet-metal scale model, to test proportions and joints.")], numbered=True) +
-        media("c2", fig("mod-foam-1.jpg", "Blue foam model of modules combined into a chair", "r11"), fig("mod-foam-2.jpg", "Blue foam blocks testing how modules combine", "r11"), cap="Foam models testing how the modules combine.") +
-    media("c2", fig("mod-process-1.jpg", "Cutting perforated sheet for the scale model", "r34"), fig("mod-model.jpg", "The finished Modulix scale model as a sofa", "r34"), cap="Building the scale model."),
-    side=fig("mod-sketches.jpg", "Sketches moving from brutalist mesh forms through repeating forms to a system of modules", "r32 fit"))
-h += chapter("Technical details", "Light, dry and simple to assemble.", specs([
+h += pair(fig("mod-sketches.jpg", "Sketches moving from brutalist mesh forms through repeating forms to a system of modules", "r169 fit"),
+          "Process", "From sketch to sheet metal",
+          "<p>A wide start with heavy, mesh-like brutalist shapes led to repeating forms, one shape used again and again, and finally to a single rounded module that becomes every piece of furniture. Foam blocks and then a sheet-metal scale model tested proportions and joints.</p>",
+          fig("mod-foam-1.jpg", "Blue foam model of modules combined into a chair", "r34"))
+h += row(fig("mod-process-1.jpg", "Cutting perforated sheet for the scale model", "r34", cap="Cutting perforated sheet for the scale model"),
+         fig("mod-model.jpg", "The finished Modulix scale model as a sofa", "r34", cap="The finished scale model"))
+
+h += pair(fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r43 fit"),
+          "Technical details", "Light, dry and simple to assemble",
+          specs([
         ("Module", "Perforated aluminium sheet, about 8.5 kg, light enough to carry and stack"),
         ("Production", "Cut from flat sheet, perforated and bent twice, with an inner frame of bent tube in a two-part profile"),
         ("Clamp and feet", "Powder-coated steel with EPDM rubber, protecting both the module and the deck"),
         ("Mounting", "Modules bolt together through the side walls with one clamp"),
         ("Cushions", "Polyester mesh with quick-dry foam and a cover in solution-dyed polyester")]),
-    media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a two-part profile; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
-    media("", fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r169 fit")),
-    side=fig("mod-clamp.jpg", "Clamp joining two modules", "r45"))
+          fig("mod-clamp.jpg", "Clamp joining two modules", "r34"))
+h += row(fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a two-part profile; and the clamp joining two modules", "fit", cap="Production from flat sheet to module, and the clamp that joins modules"), cls="c1")
 h += quote('Create, rebuild and adapt. <span class="mute">Modulix makes it possible.</span>')
-h += bleed("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", crop=True, pos="50% 55%")
+h += full("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", "50% 55%")
 write("modulix.html", h + foot("oris.html", "ORIS"))
 
 # ======================================================== ORIS
@@ -336,11 +336,9 @@ h += intro("Course project · Year 1 · 2024", "ORIS",
 
 h += statement("Introduction", 'Three products, one design language: <span class="mute">calm, soft volumes broken by precise horizontal grooves.</span>', """
       <p class="st-body">The brief was to develop a technical product with clear requirements on production, users and design, then extend it into a product family.</p>""",
-    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45"), fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45")) +
-    cols([("S1", "Compact speaker. Shares its organic, pebble-like form with the headphones."),
-          ("S3", "Headphones with a solar cell in the headband."),
-          ("S2", "Home speaker. Shares the horizontal grooves with S1.")]),
-    side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45"))
+    "", side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45", cap="S3 headphones, with a solar cell in the headband"))
+h += row(fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="S1 compact speaker, sharing its pebble-like form with the headphones"),
+         fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45", cap="S2 home speaker, sharing the horizontal grooves with S1"))
 h += """  <section class="mat wrap">
     <p class="label">Materials</p>
     <h2 class="mat-words reveal">Cool metal, <span class="mute">soft textile.</span></h2>
@@ -379,7 +377,7 @@ h += statement("Footprint", 'About 30 % lower climate footprint <span class="mut
 """ + cols([("Use phase", "Light tops up the battery, so the headphones are charged less often, and the battery works through fewer cycles over its life."),
             ("End of life", "Cushions, headband and battery can be replaced instead of the whole product, and the aluminium can be recycled.")]))
 h += "  </div>\n"
-h += bleed("oris-family.jpg", "The ORIS family: S1, S3 and S2 side by side")
+h += full("oris-family.jpg", "The ORIS family: S1, S3 and S2 side by side")
 write("oris.html", h + foot("abacka.html", "Åbacka"))
 
 # ======================================================== ÅBACKA
@@ -393,15 +391,18 @@ h += statement("Introduction", 'Outdoor furniture for one place: <span class="mu
       <p class="st-body">The work started on site, studying how people move along the path, where they stop and how the slope meets the water.</p>""",
     media("", fig("aba-site-1.jpg", "The path along Stångån", "r169")),
     side=fig("aba-site-2.jpg", "People walking along the riverbank", "r45"))
-h += statement("Process", 'Repetition as a method: <span class="mute">simple discs and slices, cut and stacked, to find how the riverbank could become a place to sit.</span>', """
-      <p class="st-body">Quick models in cardboard and foam explored rhythm, curves and height. The final model was built the same way as the full-scale furniture: from stacked, individually cut sections.</p>""",
-        media("c2", fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"), fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34"), cap="From loose experiments to cut sections.") +
-    media("c2", fig("aba-proc-4.jpg", "Assembling the model base", "r34"), fig("aba-model-1.jpg", "Finished model", "r34"), cap="Assembling the base, and the finished model."),
-    side=fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "r43"))
-h += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
-      <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
-    "",
-    side=svgfig("abacka-meeting.svg", "r32 fit"))
+h += pair(fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "r43"),
+          "Process", "Repetition as a method",
+          "<p>Simple discs and slices, cut and stacked, to find how the riverbank could become a place to sit. Quick models in cardboard and foam explored rhythm, curves and height. The final model was built the same way as the full-scale furniture: from stacked, individually cut sections.</p>",
+          fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"))
+h += row(fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34", cap="Cut sections on the workshop table"),
+         fig("aba-proc-4.jpg", "Assembling the model base", "r34", cap="Assembling the base"))
+
+h += pair(svgfig("abacka-meeting.svg", "r43 fit"),
+          "Meeting place", "Two sofas with seats back to back",
+          "<p>Different groups can share the same place: some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>",
+          fig("aba-model-1.jpg", "Finished model", "r34"), rev=True)
+
 h += statement("Result", 'A tree-like pergola <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "",
              "",
     side=fig("aba-sheet.jpg", "Åbacka presentation sheet", "fit paper"))
