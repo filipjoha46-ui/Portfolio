@@ -257,9 +257,9 @@ h += full("cel-family.jpg", "Three Celina lamps with blue, green and amber inner
 h += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r43"),
           "Production &amp; assembly", "Optimised for production, easy to assemble",
           "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, three CNC-turned aluminium parts and a hidden GX53 LED puck. The inner vase hangs on three 1&nbsp;mm wires tensioned in the lock ring, a 300&nbsp;mm gravity pipe keeps the lamp straight, and the construction tolerates the natural variation of hand-blown glass.</p>",
-          fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34"))
-h += row(fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34", cap="300&nbsp;mm gravity pipe in the CNC-turned top cap"),
-         fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"))
+          fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"))
+h += row(fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"),
+         fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34", cap="The assembled lamp, lit"))
 
 h += statement("Light", 'Soft ambience around the lamp, <span class="mute">useful light on the table below it.</span>', """
       <p class="st-body">The top of the inner vase is cut off to send an even beam downwards and a fabric diffuser prevents glare, while the ribbed outer glass glows softly around it.</p>
