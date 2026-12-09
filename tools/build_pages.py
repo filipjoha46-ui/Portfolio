@@ -377,12 +377,12 @@ h += sec("technical details", _)
 
 write("modulix.html", h + foot("oris.html", "ORIS"))
 
-h = head("ORIS", "ORIS, a family of audio products with a shared design language and headphones powered by Epishine's flexible solar cells. Linköping University 2024.", "card-oris.jpg")
+h = head("ORIS", "ORIS, a family of audio products with a shared design language and headphones powered by Epishine's flexible solar cells. Linköping University 2021.", "card-oris.jpg")
 h += cover("oris-hero.jpg", "ORIS headphones on aluminium stands", "60% 50%")
 _ = ""
-_ += intro("Course project · Year 1 · 2024", "ORIS",
+_ += intro("Course project · Year 1 · 2021", "ORIS",
            "A family of three audio products with one design language, where the headphones harvest light through a flexible solar cell in the headband.",
-           [("Year", "2024"), ("Context", "Year 1, Linköping University"),
+           [("Year", "2021"), ("Context", "Year 1, Linköping University"),
             ("Products", "S1 compact speaker, S2 home speaker, S3 headphones"), ("Capabilities", "Industrial design, CMF, CAD, rendering")])
 
 _ += statement("Introduction", 'Three products, one design language: <span class="mute">calm, soft volumes broken by precise horizontal grooves.</span>', """
