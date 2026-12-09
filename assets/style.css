@@ -633,3 +633,6 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .note .note-l{margin:0 0 12px}
 .quote-l{padding-top:clamp(56px,8vw,120px)}
 .quote-l + .quote{padding-top:18px}
+.chapter-text .cap{font-size:14px}
+.media .cap, .chapter-text .cap{font-size:14px}
+.cap b{color:var(--ink);font-weight:500;margin-right:.35em}

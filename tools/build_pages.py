@@ -402,11 +402,9 @@ _ += intro("Course project · Year 1 · 2021", "ORIS",
 
 _ += statement("Introduction", 'Three products, one design language: <span class="mute">calm, soft volumes broken by precise horizontal grooves.</span>', """
 """,
-    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45"), fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45")) +
-    cols([("S1", "Compact speaker. Shares its organic, pebble-like form with the headphones."),
-          ("S3", "Headphones with a solar cell in the headband."),
-          ("S2", "Home speaker. Shares the horizontal grooves with S1.")]),
-    side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45"))
+    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="<b>S1</b> Compact speaker. Shares its organic, pebble-like form with the headphones."),
+          fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45", cap="<b>S2</b> Home speaker. Shares the horizontal grooves with S1.")),
+    side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45", cap="<b>S3</b> Headphones with a solar cell in the headband."))
 h += sec("project", _)
 
 _ = ""
