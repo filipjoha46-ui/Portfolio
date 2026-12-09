@@ -241,14 +241,22 @@ h += pair(fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles
           "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
           fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45"))
 
-h += pair(fig("cel-moodboard.jpg", "Moodboard with five images labelled elegant, ambient, classic, Scandinavian and inviting", "r169"),
+h += pair(fig("cel-mood-living.jpg", "Bright living room with wooden furniture and large windows facing a lake", "r32", cap="Scandinavian"),
+          "Moodboard", "Elegant, ambient, classic, Scandinavian, inviting",
+          "<p>Five words set the tone for Celina: daylight and natural wood, the glow of hand-blown glass, Reijmyre's own warm colours, brushed metal against ribbed glass, and a soft light that welcomes you in.</p>",
+          fig("cel-mood-blowing.jpg", "Glowing orange glass being shaped by hand at the glassworks", "r34"))
+h += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton bag with the Reijmyre 1810 Sweden emblem", "r32", cap="Elegant"),
+         fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
+h += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", "r169", cap="Inviting"), cls="c1")
+
+h += pair(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r43 fit", cap="Light lab: twelve light sources tested against Reijmyre glass"),
           "Process", "From light lab to floating glass",
-          "<p>Tests in the light lab showed that coloured glass tints everything and can't stop glare, so the light source is hidden and the light lifts the colour instead. The moodboard set the tone: elegant, ambient, classic, Scandinavian and inviting. Of six early concepts, No.&nbsp;3 became Celina, refined through physical test versions.</p>",
+          "<p>Tests in the light lab showed that coloured glass tints everything and can't stop glare, so the light source is hidden and the light lifts the colour instead. Of six early concepts, No.&nbsp;3 became Celina, refined through physical test versions.</p>",
           fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
-h += row(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r11 fit", cap="Light lab: twelve light sources tested against Reijmyre glass"),
-         fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit", cap="Concepts No.&nbsp;1–6. No.&nbsp;3 went forward"))
-h += row(fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r34", cap="Water-jet cut opening in a <i>Lina</i> vase"),
-         fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34", cap="Test version hung in the workshop to judge height and proportions"))
+h += row(fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit", cap="Concepts No.&nbsp;1–6. No.&nbsp;3 went forward"),
+         fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r11", cap="Water-jet cut opening in a <i>Lina</i> vase"))
+h += row(fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34", cap="Test version with a blue inner glass"),
+         fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34", cap="Hung in the workshop to judge height and proportions"))
 
 h += quote('Hide the light source, <span class="mute">let the glass carry the colour.</span>')
 
