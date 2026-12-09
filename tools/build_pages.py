@@ -408,7 +408,7 @@ h += statement("Process", 'Repetition as a method: <span class="mute">simple dis
     side=fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "r43"))
 h += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
-    "",
+    media("", fig("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", "fit")),
     side=svgfig("abacka-meeting.svg", "r32 fit"))
 h += statement("Result", 'A tree-like pergola <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "",
              "",
