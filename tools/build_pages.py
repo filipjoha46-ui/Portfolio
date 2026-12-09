@@ -244,7 +244,7 @@ h += pair(fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles
 h += pair(fig("cel-mood-living.jpg", "Bright living room with wooden furniture and large windows facing a lake", "r32", cap="Scandinavian"),
           "Moodboard", "Elegant, ambient, classic, Scandinavian, inviting",
           "<p>Five words set the tone for Celina: daylight and natural wood, the glow of hand-blown glass, Reijmyre's own warm colours, brushed metal against ribbed glass, and a soft light that welcomes you in.</p>",
-          fig("cel-mood-blowing.jpg", "Glowing orange glass being shaped by hand at the glassworks", "r34"))
+          fig("cel-mood-blowing.jpg", "Glowing orange glass being shaped by hand at the glassworks", "r34", cap="Ambient"))
 h += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton bag with the Reijmyre 1810 Sweden emblem", "r32", cap="Elegant"),
          fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
 h += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", "r169", cap="Inviting"), cls="c1")
