@@ -233,8 +233,8 @@ _ += intro("Reijmyre Glasbruk · Bachelor's thesis · 2026", "Celina",
             ("Capabilities", "Industrial design, mechanical design, prototyping, lighting")])
 _ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
 
-_ += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Reijmyre\'s <i>Lina</i> collection, one inside the other, turned into a ceiling lamp.</span>', """
-      <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk, which has blown glass by hand since 1810.</p>""",
+_ += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Thomas Sandell\'s <i>Lina</i> collection for Reijmyre, one inside the other, turned into a ceiling lamp.</span>', """
+      <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk: combine glass the glassworks already makes with standard, purchased components into lighting that works technically, can be reproduced and meets today's requirements.</p>""",
     side=fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45"))
 
 _ += chapter("Reijmyre Glasbruk", "Hand-blown glass since 1810.",
@@ -244,7 +244,11 @@ _ += wide("cel-reijmyre.jpg", "Hand-blown Reijmyre tealight holders in amber, pi
 h += sec("project", _)
 
 _ = ""
-_ += statement("Problem", 'Coloured glass tints everything and can\'t stop glare. <span class="mute">The task: reproducible lighting from glass Reijmyre already makes, built on standard components.</span>', "")
+_ += statement("Problem", 'Beautiful glass, <span class="mute">but not made for light.</span>', """
+      <p class="st-body">Reijmyre's colours are the reason to buy the glass, yet the same glass works against a lamp. Tests in the light lab showed three things the design had to solve.</p>""",
+    cols([("Colour tints the light", "Coloured glass colours all the light that passes through it, so the lamp should lift the colours rather than light the whole room."),
+          ("Glass can't stop glare", "Glass is not solid like a shade. A visible light source glares, so it has to be hidden and diffused."),
+          ("No two pieces are alike", "Hand-blown glass varies in thickness. A gravity pipe keeps the lamp straight, and the design only relies on the constant outer diameters.")], numbered=True))
 _ += pair(fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"),
           "Three principles of light", "Ambient luminescence",
           "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
@@ -258,7 +262,7 @@ _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into
 _ += full("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", "50% 57%")
 
 _ += chapter("Vernissage", "Shown at the final vernissage.", """
-      <p>Presented at Linköping University in a staged dining scene, together with Reijmyre's glass.</p>""",
+      <p>Presented at Linköping University in a staged dining scene, with Reijmyre's vases and the project posters around it.</p>""",
     media("c2", fig("cel-vernissage-3.jpg", "Celina lit above a set round dinner table with tulips at the vernissage", "r34"), fig("cel-vernissage-4.jpg", "Close view of Celina glowing blue above the dinner table at the vernissage", "r34")),
     side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
 h += sec("result", _)
@@ -272,9 +276,9 @@ _ += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton ba
          fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
 _ += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", "r169", cap="Inviting"), cls="c1")
 
-_ += pair(fig("cel-lab-grid.jpg", "Twelve light-lab tests with different light sources and Reijmyre glass", "r43 fit", cap="Light lab: twelve light sources tested against Reijmyre glass"),
+_ += pair(fig("cel-lab-grid.jpg", "Light-lab tests of light sources inside Reijmyre glass", "r43 fit", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
           "Process", "From light lab to floating glass",
-          "<p>Tests in the light lab showed that coloured glass tints everything and can't stop glare, so the light source is hidden and the light lifts the colour instead. Of six early concepts, No.&nbsp;3 became Celina, refined through physical test versions.</p>",
+          "<p>The light lab compared colour temperature, luminous flux, globe types and glass structures against Reijmyre's glass. Fifteen concepts followed. No.&nbsp;3 became Celina, developed in Fusion&nbsp;360 and through physical test versions.</p>",
           fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
 _ += row(fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit", cap="Concepts No.&nbsp;1–6. No.&nbsp;3 went forward"),
          fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r11", cap="Water-jet cut opening in a <i>Lina</i> vase"))
@@ -288,7 +292,7 @@ h += sec("process", _)
 _ = ""
 _ += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r43"),
           "Production &amp; assembly", "Optimised for production, easy to assemble",
-          "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, three CNC-turned aluminium parts and a hidden GX53 LED puck. The inner vase hangs on three 1&nbsp;mm wires tensioned in the lock ring, a 300&nbsp;mm gravity pipe keeps the lamp straight, and the construction tolerates the natural variation of hand-blown glass.</p>",
+          "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, CNC-turned aluminium parts and a hidden GX53 LED puck. The outer glass is clamped between the top cap and the lock ring, and the inner vase hangs on three 1&nbsp;mm wires held by the lock ring. A 300&nbsp;mm gravity pipe keeps the lamp straight, and a bent sheet-metal bracket fixes the GX53 to the pipe with the cable running through it, so the ceiling canopy stays small.</p>",
           fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"))
 _ += row(fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"),
          fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34", cap="The assembled lamp, lit"))
@@ -297,7 +301,7 @@ h += sec("production", _)
 
 _ = ""
 _ += statement("Light", 'Soft ambience around the lamp, <span class="mute">useful light on the table below it.</span>', """
-      <p class="st-body">The top of the inner vase is cut off to send an even beam downwards and a fabric diffuser prevents glare, while the ribbed outer glass glows softly around it.</p>
+      <p class="st-body">The top of the inner vase is cut off to send an even beam downwards, and a fabric diffuser in the lock ring prevents glare. The distance between the light source and the glass is tuned to balance the glow around the lamp with the light on the table.</p>
       <div class="facts-row"><div>GX53<small>LED puck</small></div><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>""",
     media("", fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r32 fit")),
     side=svgfig("celina-light.svg", "r11 fit"))
@@ -338,7 +342,9 @@ _ += statement("Introduction", '<span class="mute">One aluminium module, clamped
 h += sec("project", _)
 
 _ = ""
-_ += statement("Problem", 'Outdoor furniture has to handle rain and changing weather. <span class="mute">For a customer group in Vadstena it should dry fast, never need carrying in and still get people out into their gardens.</span>', "")
+_ += statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
+      <p class="st-body">The brief: a multi-material product for a customer base in Vadstena, on the theme <i>Inconcrete brutalism</i> and the direction UT&amp;NJUT. The goal was to make it easier and more inspiring to spend time in the garden.</p>""",
+    cols([("Easy to store and use", ""), ("Dries fast", ""), ("Durable and maintenance-free", ""), ("Flexible and adaptable", "")], numbered=True))
 h += sec("problem", _)
 
 _ = ""
@@ -362,7 +368,7 @@ _ += chapter("Technical details", "Light, dry and simple to assemble.", specs([
         ("Module", "Perforated aluminium sheet, about 8.5 kg, light enough to carry and stack"),
         ("Production", "Cut from flat sheet, perforated and bent twice, with an inner frame of bent tube in a two-part profile"),
         ("Clamp and feet", "Powder-coated steel with EPDM rubber, protecting both the module and the deck"),
-        ("Mounting", "Modules bolt together through the side walls with one clamp"),
+        ("Mounting", "Modules join through the side walls with one clamp, simple to mount and take apart"),
         ("Cushions", "Polyester mesh with quick-dry foam and a cover in solution-dyed polyester")]),
     media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a two-part profile; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
     media("", fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r169 fit")),
@@ -402,10 +408,6 @@ _ += statement("", 'Headphones that charge <span class="mute">from the light aro
 _ += bleed("oris-family.jpg", "The ORIS family: S1, S3 and S2 side by side")
 h += sec("result", _)
 
-_ = ""
-_ += chapter("Process", "From sketch to product family.", "",
-    media("c2", ph("Sketches", "Early sketches of the S1, S2 and S3 forms.", "r45"), ph("CAD", "CAD views of the S3 headband with the solar cell.", "r45")))
-h += sec("process", _)
 
 _ = ""
 _ += """  <section class="mat wrap">
@@ -456,7 +458,7 @@ _ = ""
 _ += intro("Course project · Year 1 · 2024", "Åbacka",
            "Site-specific outdoor furniture, with form, function and material taken from the place itself.",
            [("Year", "2024"), ("Context", "Year 1, Linköping University"),
-            ("Location", "Stångån, Linköping")])
+            ("Location", "Stångån by Drottningbron, Linköping")])
 _ += statement("Introduction", 'Outdoor furniture for one place: <span class="mute">the riverbank along Stångån in Linköping.</span>', """
       <p class="st-body">The work started on site, studying how people move along the path, where they stop and how the slope meets the water.</p>""",
     media("", fig("aba-site-1.jpg", "The path along Stångån", "r169")),
@@ -484,5 +486,14 @@ _ += statement("Process", 'Repetition as a method: <span class="mute">simple dis
     media("c2", fig("aba-proc-4.jpg", "Assembling the model base", "r34"), fig("aba-model-1.jpg", "Finished model", "r34"), cap="Assembling the base, and the finished model."),
     side=fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "r43"))
 h += sec("process", _)
+
+_ = ""
+_ += """  <section class="mat wrap">
+    <p class="label">Materials</p>
+    <h2 class="mat-words reveal">Quartz composite slats, <span class="mute">leaves in robust steel.</span></h2>
+    <p class="mat-body reveal">The form comes from how it is produced: cut slats stacked into seats, and steel leaves forming the pergola. No part is repeated anywhere else, which makes the place unique and built to last.</p>
+  </section>
+"""
+h += sec("materials", _)
 
 write("abacka.html", h + foot("celina.html", "Celina"))
