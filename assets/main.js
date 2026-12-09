@@ -96,3 +96,20 @@
   },{threshold:.6});
   document.querySelectorAll('.facts-row').forEach(function(r){cio.observe(r)});
 })();
+
+/* work pages: start each vertical section label level with the section's first heading or picture */
+(function(){
+  var secs=document.querySelectorAll('.psec');
+  if(!secs.length) return;
+  function top(el,anc){var y=0;while(el&&el!==anc){y+=el.offsetTop;el=el.offsetParent;}return y;}
+  function place(){
+    secs.forEach(function(s){
+      var l=s.querySelector(':scope > .vlabel');
+      var t=s.querySelector('h1, h2, figure, .full-shot, .wide-shot, .bleed, .vband, .calc-hero, .quote');
+      if(l&&t) l.style.top=top(t,s)+'px';
+    });
+  }
+  place();
+  window.addEventListener('load',place);
+  window.addEventListener('resize',place);
+})();

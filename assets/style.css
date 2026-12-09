@@ -628,3 +628,6 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .pair-r > .figwrap > figure{flex:1;aspect-ratio:auto!important;width:100%;min-height:0}
 .pair-r > .figwrap .cap{margin:10px 0 0}
 @media (max-width:720px){.pair-r > .figwrap > figure{aspect-ratio:4/5!important;flex:none}}
+/* work pages: section names written vertically in the left margin */
+.psec{position:relative}
+.psec > .vlabel{left:calc(max(0px, (100% - var(--max)) / 2) + max(calc(var(--pad) / 2), calc(var(--pad) - 22px)));top:0;z-index:2}
