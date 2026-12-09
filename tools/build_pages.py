@@ -146,9 +146,12 @@ def sec(label, html):
     first = html.find("<section")
     end = html.find("<section", first + 1) if first >= 0 else -1
     head_part = html if end < 0 else html[:end]
-    m = re.search(r'<p class="label">[^<]*</p>', head_part)
+    m = re.search(r'<p class="label( sec-l)?">[^<]*</p>', head_part)
     if m:
-        return html[:m.start()] + f'<p class="label">{name}</p>' + html[m.end():]
+        return html[:m.start()] + f'<p class="label{m.group(1) or ""}">{name}</p>' + html[m.end():]
+    m = re.search(r'<div class="chapter-text[^"]*">\s*<div>', head_part)
+    if m:
+        return html[:m.end()] + f'<p class="label sec-l">{name}</p>' + html[m.end():]
     if 'class="note reveal">' in head_part:
         return html.replace('class="note reveal">', f'class="note reveal"><p class="label note-l">{name}</p>', 1)
     if html.lstrip().startswith('<div class="wrap"><p class="quote'):
@@ -164,10 +167,10 @@ def row(*items, cls="c2"):
 def chapter(label, title, body, media="", side=""):
     hs = " has-side" if side else ""
     sd = f'<div class="side">{side}</div>' if side else ""
+    lab = f'<p class="label sec-l">{label}</p>' if label else ""
     return f"""  <section class="chapter wrap">
     <div class="chapter-text{hs} reveal">
-      <p class="label">{label}</p>
-      <div><h2>{title}</h2>{body}</div>{sd}
+      <div>{lab}<h2>{title}</h2>{body}</div>{sd}
     </div>
 {media}  </section>
 """
@@ -192,10 +195,10 @@ def statement(label, text, body="", media="", side=""):
     Wrap the second half of the sentence in <span class="mute"> to set it in grey."""
     hs = " has-side" if side else ""
     sd = f'<div class="side">{side}</div>' if side else ""
+    lab = f'<p class="label sec-l">{label}</p>' if label else ""
     return f"""  <section class="chapter wrap">
     <div class="chapter-text{hs} reveal">
-      <p class="label">{label}</p>
-      <div><h2 class="statement">{text}</h2>{body}</div>{sd}
+      <div>{lab}<h2 class="statement">{text}</h2>{body}</div>{sd}
     </div>
 {media}  </section>
 """
@@ -505,6 +508,12 @@ _ += """  <section class="mat wrap">
     <p class="label">Materials</p>
     <h2 class="mat-words reveal">Quartz composite slats, <span class="mute">leaves in robust steel.</span></h2>
     <p class="mat-body reveal">The form comes from how it is produced: cut slats stacked into seats, and steel leaves forming the pergola. No part is repeated anywhere else, which makes the place unique and built to last.</p>
+    <div class="mat-cards reveal">
+      <div class="mat-card"><figure class="r32"><img src="../assets/img/aba-mat-quartz.jpg" alt="The sofa's cream slats in quartz composite, stepping down towards the end" loading="lazy"></figure>
+        <h3>Quartz composite slats</h3><p>Stone-hard and non-porous, so it doesn't rot, splinter or soak up water. The seats dry quickly after rain, need no oiling and stand up to sun, frost and the wear of a public place. Each slat is cut to its own profile.</p></div>
+      <div class="mat-card"><figure class="r32"><img src="../assets/img/aba-mat-steel.jpg" alt="The pergola's branching steel leaves reaching out over the path" loading="lazy"></figure>
+        <h3>Robust steel leaves</h3><p>Steel carries long, slender branches on few supports, so the pergola can reach out over the path like a tree and give shade and shelter. It handles wind and weather for decades and can be recycled.</p></div>
+    </div>
   </section>
 """
 h += sec("materials", _)
