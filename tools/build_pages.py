@@ -490,8 +490,7 @@ _ += statement("Result", 'A tree-like pergola <span class="mute">connects the pa
     side=fig("aba-sheet.jpg", "Åbacka presentation sheet", "fit paper"))
 _ += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
-    media("", fig("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", "fit")) +
-    media("", svgfig("abacka-sofa.svg", "r169 fit"), cap="The backrest sits off-centre: a short, upright seat on one side and a deep, reclined lounging seat on the other."),
+    media("", fig("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", "fit")),
     side=svgfig("abacka-meeting.svg", "r32 fit"))
 h += sec("result", _)
 
