@@ -137,8 +137,23 @@ def wide(src, alt):
 
 
 def sec(label, html):
-    """A page section with its name written vertically in the left margin."""
-    return f'  <div class="psec"><p class="vlabel" aria-hidden="true">{label}</p>\n{html}  </div>\n'
+    """A named part of a case page (Project, Problem, Result, Process ...).
+    The name becomes the small label of the section's first header, or a header of its own."""
+    import re
+    if label == "project":
+        return html
+    name = label[:1].upper() + label[1:]
+    first = html.find("<section")
+    end = html.find("<section", first + 1) if first >= 0 else -1
+    head_part = html if end < 0 else html[:end]
+    m = re.search(r'<p class="label">[^<]*</p>', head_part)
+    if m:
+        return html[:m.start()] + f'<p class="label">{name}</p>' + html[m.end():]
+    if 'class="note reveal">' in head_part:
+        return html.replace('class="note reveal">', f'class="note reveal"><p class="label note-l">{name}</p>', 1)
+    if html.lstrip().startswith('<div class="wrap"><p class="quote'):
+        return html.replace('<div class="wrap"><p class="quote', f'<div class="wrap"><p class="label quote-l">{name}</p><p class="quote', 1)
+    return f'  <div class="wrap"><p class="label quote-l">{name}</p></div>\n' + html
 
 
 def row(*items, cls="c2"):

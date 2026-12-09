@@ -576,6 +576,7 @@ main:has(.prevnext) ~ footer.contact .foot{display:flex;justify-content:space-be
 main:has(.prevnext) ~ footer.contact .contact-cta{font-size:clamp(22px,2.4vw,36px);letter-spacing:-.02em;color:var(--ink);text-decoration:none}
 main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .fp-band ~ .prevnext{background:#141414}
+.fp-band + .prevnext{margin-top:0}
 /* only the next project: one picture across the full width */
 .prevnext{grid-template-columns:1fr;height:clamp(300px,42vw,620px)}
 @media (max-width:720px){.prevnext{height:auto}.pn-half{height:60vw}}
@@ -629,5 +630,6 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .pair-r > .figwrap .cap{margin:10px 0 0}
 @media (max-width:720px){.pair-r > .figwrap > figure{aspect-ratio:4/5!important;flex:none}}
 /* work pages: section names written vertically in the left margin */
-.psec{position:relative}
-.psec > .vlabel{left:calc(max(0px, (100% - var(--max)) / 2) + max(calc(var(--pad) / 2), calc(var(--pad) - 22px)));top:0;z-index:2}
+.note .note-l{margin:0 0 12px}
+.quote-l{padding-top:clamp(56px,8vw,120px)}
+.quote-l + .quote{padding-top:18px}
