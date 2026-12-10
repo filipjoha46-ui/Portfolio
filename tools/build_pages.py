@@ -131,12 +131,12 @@ def full(src, alt, pos="50% 50%"):
     return f'  <div class="full-shot"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}"></div>\n'
 
 
-def wide(src, alt, whole=False, pos="50% 50%", cap=None):
+def wide(src, alt, whole=False, pos="50% 50%", cap=None, ratio=None):
     """A large picture with the same side margins as the front page.
     whole=True shows the full picture at its own proportions (no cropping)."""
     w = " whole" if whole else ""
     c = f'<p class="cap">{cap}</p>' if cap else ""
-    return f'  <div class="wide-shot{w} reveal"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}">{c}</div>\n'
+    return f'  <div class="wide-shot{w} reveal"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}{';aspect-ratio:' + ratio if ratio else ''}">{c}</div>\n'
 
 
 def sec(label, html):
@@ -289,7 +289,7 @@ h += sec("problem", _)
 _ = ""
 _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
     side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
-_ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", pos="50% 57%")
+_ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", pos="50% 60%", ratio="3/2")
 
 _ += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, with Reijmyre's vases and the project posters around it.</p>""",
