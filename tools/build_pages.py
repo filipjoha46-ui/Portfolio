@@ -304,7 +304,7 @@ _ += pair(fig("cel-mood-living.jpg", "Bright living room with wooden furniture a
           fig("cel-mood-blowing.jpg", "Glowing orange glass being shaped by hand at the glassworks", "r34", cap="Ambient"))
 _ += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton bag with the Reijmyre 1810 Sweden emblem", "r32", cap="Elegant"),
          fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
-_ += wide("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", cap="Inviting")
+_ += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", "r169", cap="Inviting"), cls="c1")
 
 _ += pair(fig("cel-lab-grid.jpg", "Light-lab tests of light sources inside Reijmyre glass", "r43 fit", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
           "Process", "From light lab to floating glass",
