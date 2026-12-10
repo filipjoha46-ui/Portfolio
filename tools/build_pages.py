@@ -185,6 +185,15 @@ def ph(title, text, cls="r45"):
     return f'<div class="ph {cls}"><b>Placeholder · {title}</b>{text}</div>'
 
 
+def dxffig(name, ratio=None):
+    """A line drawing exported from Filip's DXF; its lines draw in when it scrolls into view."""
+    import re
+    svg = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "diagrams", name), encoding="utf-8").read().strip()
+    w, h = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg).groups())
+    ar = ratio or f"{w:.2f}/{h:.2f}"
+    return f'<figure class="dxf-fig" style="aspect-ratio:{ar};--swm:{w/380:.3f}">{svg}</figure>'
+
+
 def svgfig(name, cls="r11 fit"):
     svg = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "diagrams", name), encoding="utf-8").read().strip()
     return f'<figure class="{cls}">{svg}</figure>'
@@ -493,6 +502,13 @@ _ += statement("Meeting place", 'Two sofas with seats back to back, <span class=
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
     media("", fig("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", "fit")),
     side=svgfig("abacka-meeting.svg", "r32 fit"))
+_ += statement("The sofa", 'One profile, two ways to sit. <span class="mute">The backrest sits off-centre, with a short, upright seat on one side and a long, reclined seat on the other.</span>', "",
+    media("dxf-side", dxffig("abacka-side.svg") + '<div class="dxf-keys"><span>Short side: upright</span><span>Long side: reclined</span></div>') +
+    media("c2 dxf-pair", dxffig("abacka-front.svg", "3/2"), dxffig("abacka-top.svg", "3/2"), cap="Front view and plan view.") +
+    cols([("Short side", "A steep back and a shallow seat for sitting up straight, talking and watching people pass."),
+          ("Long side", "A deep seat and a reclined back for leaning back, lounging or lying down."),
+          ("Stepped ends", "The backrest steps down slat by slat towards both ends, so the sofa has no hard corners."),
+          ("Curved in plan", "Seen from above, the slats shift along the length and give the seat edge a soft curve.")]))
 h += sec("result", _)
 
 _ = ""
