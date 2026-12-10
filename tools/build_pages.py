@@ -131,9 +131,11 @@ def full(src, alt, pos="50% 50%"):
     return f'  <div class="full-shot"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}"></div>\n'
 
 
-def wide(src, alt):
-    """A large picture with the same side margins as the front page."""
-    return f'  <div class="wide-shot reveal"><img src="../assets/img/{src}" alt="{alt}" loading="lazy"></div>\n'
+def wide(src, alt, whole=False):
+    """A large picture with the same side margins as the front page.
+    whole=True shows the full picture at its own proportions (no cropping)."""
+    w = " whole" if whole else ""
+    return f'  <div class="wide-shot{w} reveal"><img src="../assets/img/{src}" alt="{alt}" loading="lazy"></div>\n'
 
 
 def sec(label, html):
@@ -495,9 +497,8 @@ _ += statement("Problem", 'How could the riverbank along Stångån become a plac
 h += sec("problem", _)
 
 _ = ""
-_ += statement("Result", 'A tree-like pergola <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "",
-             "",
-    side=fig("aba-sheet.jpg", "Åbacka presentation sheet", "fit paper"))
+_ += statement("Result", 'A tree-like pergola <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "")
+_ += wide("aba-sheet.jpg", "Åbacka presentation sheet: a map of Stångån by Drottningbron and a render of the deck, the two slatted sofas and the steel pergola by the river", whole=True)
 _ += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
     media("", fig("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", "fit")),

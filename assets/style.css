@@ -657,3 +657,4 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 @media (max-width:720px){.dxf g{stroke-width:var(--swm)}.dxf-keys{font-size:12px;padding:0}}
 @media (prefers-reduced-motion:reduce){.dxf path{stroke-dasharray:none;transition:none}}
 .dxf-pair .dxf g{stroke-width:calc(var(--swm) * .62)}
+.wide-shot.whole img{aspect-ratio:auto}
