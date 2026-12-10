@@ -26,7 +26,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
   - Sofa: 2 seat modules plus upright armrests (open frame facing outward) plus 2 backrest modules, with cushions.
   - Lounger: 2 lying modules plus 1 upright backrest, with cushions.
   - Storage: one stack of 4 modules with the cushions inside.
-- **ORIS**: year 1, 2021 (Epishine). Audio family S1/S2/S3 with an Epishine solar cell in the headphone headband. Keep the name ORIS.
+- **ORIS**: year 1, 2024 (Epishine). Audio family S1/S2/S3 with an Epishine solar cell in the headphone headband. Keep the name ORIS.
 - **Åbacka**: year 1, 2024. Outdoor furniture by Stångån, Linköping.
 
 ## 3D models and the Claude preview
