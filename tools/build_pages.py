@@ -306,7 +306,7 @@ _ += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton ba
          fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
 _ += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", "r169", cap="Inviting"), cls="c1")
 
-_ += pair(fig("cel-lab-grid.jpg", "Light-lab tests of light sources inside Reijmyre glass", "r43 fit", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
+_ += pair(fig("cel-lab-grid.jpg", "Light-lab tests of light sources inside Reijmyre glass", "r43", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
           "Process", "From light lab to floating glass",
           "<p>The light lab compared colour temperature, luminous flux, globe types and glass structures against Reijmyre's glass. Fifteen concepts followed. No.&nbsp;3 became Celina, developed in Fusion&nbsp;360 and through physical test versions.</p>",
           fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
