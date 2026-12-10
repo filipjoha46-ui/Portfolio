@@ -493,7 +493,7 @@ _ += intro("Course project · Year 1 · 2024", "Åbacka",
 _ += statement("Introduction", 'Outdoor furniture for one place: <span class="mute">the riverbank along Stångån in Linköping.</span>', """
       <p class="st-body">The site is a grassy slope on the east bank, just south of Drottningbron, where a walking path follows the water. The brief was to design furniture for this one place, with form, function and material taken from the site itself.</p>""",
     "",
-    side=fig("aba-intro.jpg", "A white canal boat gliding along Stångån at sunset, past a wooden pavilion on a jetty", "r45"))
+    side=fig("aba-intro.jpg", "A white canal boat gliding along Stångån at sunset, past a wooden pavilion on a jetty", "r45", cap='Photo: <a href="https://tadigut.nu/plats/centrala-stangastraket-halsans-stig-linkoping/" target="_blank" rel="noopener">tadigut.nu</a>'))
 h += sec("project", _)
 
 _ = ""

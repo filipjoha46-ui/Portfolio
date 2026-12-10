@@ -660,3 +660,4 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .wide-shot.whole img{aspect-ratio:auto}
 .wide-shot{padding:0}
 .wide-shot .cap{padding:0 var(--pad)}
+.cap a{color:inherit;text-decoration:underline;text-underline-offset:2px}
