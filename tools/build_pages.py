@@ -415,11 +415,10 @@ _ += intro("Course project · Year 1 · 2021", "ORIS",
            [("Year", "2021"), ("Context", "Year 1, Linköping University"),
             ("Products", "S1 compact speaker, S2 home speaker, S3 headphones"), ("Capabilities", "Industrial design, CMF, CAD, rendering")])
 
-_ += statement("Introduction", 'Three products, one design language: <span class="mute">calm, soft volumes broken by precise horizontal grooves.</span>', """
-""",
-    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="<b>S1</b> Compact speaker. Shares its organic, pebble-like form with the headphones."),
-          fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45", cap="<b>S2</b> Home speaker. Shares the horizontal grooves with S1.")),
-    side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45", cap="<b>S3</b> Headphones with a solar cell in the headband."))
+_ += statement("Introduction", 'A functional electronic product <span class="mute">that helps people in their everyday life.</span>', """
+      <p class="st-body">The brief was to create an electronic product that is genuinely useful. Sound follows people through the day: on the way to work, at home and in moments of rest. ORIS became a family of three audio products, headphones and two speakers, where the headphones draw energy from the light around them.</p>""",
+    "",
+    side=fig("oris-intro.jpg", "A person in a scarf looking up, city lights blurred behind her", "r45"))
 h += sec("project", _)
 
 _ = ""
@@ -427,6 +426,10 @@ _ += statement("Problem", 'A technical product with clear requirements <span cla
 h += sec("problem", _)
 
 _ = ""
+_ += statement("", 'Three products, one design language: <span class="mute">calm, soft volumes broken by precise horizontal grooves.</span>', "",
+    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="<b>S1</b> Compact speaker. Shares its organic, pebble-like form with the headphones."),
+          fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45", cap="<b>S2</b> Home speaker. Shares the horizontal grooves with S1.")),
+    side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45", cap="<b>S3</b> Headphones with a solar cell in the headband."))
 _ += statement("", 'Headphones that charge <span class="mute">from the light around them.</span>', """
       <p class="st-body">A thin, flexible printed solar cell from Epishine, a Linköping company, follows the curve of the S3 headband and tops up the battery whenever the headphones are worn or left in a lit room. The cell becomes part of the look instead of being hidden.</p>
       <p class="credit-logo"><span>Solar cell technology</span><img src="../assets/img/epishine-logo.png" alt="Epishine" width="134" height="29"></p>""",
@@ -488,10 +491,9 @@ _ += intro("Course project · Year 1 · 2024", "Åbacka",
            [("Year", "2024"), ("Context", "Year 1, Linköping University"),
             ("Location", "Stångån by Drottningbron, Linköping")])
 _ += statement("Introduction", 'Outdoor furniture for one place: <span class="mute">the riverbank along Stångån in Linköping.</span>', """
-      <p class="st-body">The work started on site, studying how people move along the path, where they stop and how the slope meets the water.</p>""",
+      <p class="st-body">The site is a grassy slope on the east bank, just south of Drottningbron, where a walking path follows the water. The brief was to design furniture for this one place, with form, function and material taken from the site itself.</p>""",
     "",
-    side=fig("aba-site-2.jpg", "People walking along the riverbank", "r45"))
-_ += wide("aba-site-1.jpg", "The path along Stångån")
+    side=fig("aba-intro.jpg", "A white canal boat gliding along Stångån at sunset, past a wooden pavilion on a jetty", "r45"))
 h += sec("project", _)
 
 _ = ""
@@ -516,7 +518,10 @@ _ += statement("The sofa", 'One profile, two ways to sit. <span class="mute">The
 h += sec("result", _)
 
 _ = ""
-_ += statement("Process", 'Repetition as a method: <span class="mute">simple discs and slices, cut and stacked, to find how the riverbank could become a place to sit.</span>', """
+_ += statement("Process", 'It started on site: <span class="mute">how people move along the path, where they stop and how the slope meets the water.</span>', "",
+    media("c2", fig("aba-site-1.jpg", "The path along Stångån", "r43"), fig("aba-site-2.jpg", "People walking along the riverbank", "r43"), cap="The path along Stångån, and the slope down to the water."),
+    side=svgfig("abacka-map.svg", "r45 fit"))
+_ += statement("", 'Repetition as a method: <span class="mute">simple discs and slices, cut and stacked, to find how the riverbank could become a place to sit.</span>', """
       <p class="st-body">Quick models in cardboard and foam explored rhythm, curves and height. The final model was built the same way as the full-scale furniture: from stacked, individually cut sections.</p>""",
         media("c2", fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"), fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34"), cap="From loose experiments to cut sections.") +
     media("c2", fig("aba-proc-4.jpg", "Assembling the model base", "r34"), fig("aba-model-1.jpg", "Finished model", "r34"), cap="Assembling the base, and the finished model."),
