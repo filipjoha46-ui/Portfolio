@@ -131,11 +131,12 @@ def full(src, alt, pos="50% 50%"):
     return f'  <div class="full-shot"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}"></div>\n'
 
 
-def wide(src, alt, whole=False):
+def wide(src, alt, whole=False, pos="50% 50%", cap=None):
     """A large picture with the same side margins as the front page.
     whole=True shows the full picture at its own proportions (no cropping)."""
     w = " whole" if whole else ""
-    return f'  <div class="wide-shot{w} reveal"><img src="../assets/img/{src}" alt="{alt}" loading="lazy"></div>\n'
+    c = f'<p class="cap">{cap}</p>' if cap else ""
+    return f'  <div class="wide-shot{w} reveal"><img src="../assets/img/{src}" alt="{alt}" loading="lazy" style="object-position:{pos}">{c}</div>\n'
 
 
 def sec(label, html):
@@ -288,7 +289,7 @@ h += sec("problem", _)
 _ = ""
 _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
     side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
-_ += full("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", "50% 57%")
+_ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", pos="50% 57%")
 
 _ += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, with Reijmyre's vases and the project posters around it.</p>""",
@@ -303,7 +304,7 @@ _ += pair(fig("cel-mood-living.jpg", "Bright living room with wooden furniture a
           fig("cel-mood-blowing.jpg", "Glowing orange glass being shaped by hand at the glassworks", "r34", cap="Ambient"))
 _ += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton bag with the Reijmyre 1810 Sweden emblem", "r32", cap="Elegant"),
          fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
-_ += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", "r169", cap="Inviting"), cls="c1")
+_ += wide("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", cap="Inviting")
 
 _ += pair(fig("cel-lab-grid.jpg", "Light-lab tests of light sources inside Reijmyre glass", "r43 fit", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
           "Process", "From light lab to floating glass",
@@ -378,7 +379,7 @@ h += sec("problem", _)
 
 _ = ""
 _ += quote('Create, rebuild and adapt. <span class="mute">Modulix makes it possible.</span>')
-_ += bleed("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", crop=True, pos="50% 55%")
+_ += wide("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", pos="50% 55%")
 h += sec("result", _)
 
 _ = ""
@@ -432,7 +433,7 @@ _ += statement("", 'Headphones that charge <span class="mute">from the light aro
     "",
     side=fig("oris-epishine.jpg", "A flexible Epishine solar cell bent between two fingers", "r45", cap="Photo: Epishine."))
 
-_ += bleed("oris-family.jpg", "The ORIS family: S1, S3 and S2 side by side")
+_ += wide("oris-family.jpg", "The ORIS family: S1, S3 and S2 side by side", whole=True)
 h += sec("result", _)
 
 
@@ -488,8 +489,9 @@ _ += intro("Course project · Year 1 · 2024", "Åbacka",
             ("Location", "Stångån by Drottningbron, Linköping")])
 _ += statement("Introduction", 'Outdoor furniture for one place: <span class="mute">the riverbank along Stångån in Linköping.</span>', """
       <p class="st-body">The work started on site, studying how people move along the path, where they stop and how the slope meets the water.</p>""",
-    media("", fig("aba-site-1.jpg", "The path along Stångån", "r169")),
+    "",
     side=fig("aba-site-2.jpg", "People walking along the riverbank", "r45"))
+_ += wide("aba-site-1.jpg", "The path along Stångån")
 h += sec("project", _)
 
 _ = ""
@@ -501,8 +503,9 @@ _ += statement("Result", 'A tree-like pergola <span class="mute">connects the pa
 _ += wide("aba-sheet.jpg", "Åbacka presentation sheet: a map of Stångån by Drottningbron and a render of the deck, the two slatted sofas and the steel pergola by the river", whole=True)
 _ += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
-    media("", fig("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", "fit")),
+    "",
     side=svgfig("abacka-meeting.svg", "r32 fit"))
+_ += wide("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", whole=True)
 _ += statement("The sofa", 'One profile, two ways to sit. <span class="mute">The backrest sits off-centre, with a short, upright seat on one side and a long, reclined seat on the other.</span>', "",
     media("dxf-side", dxffig("abacka-side.svg") + '<div class="dxf-keys"><span>Short side: upright</span><span>Long side: reclined</span></div>') +
     media("c2 dxf-pair", dxffig("abacka-front.svg", "3/2"), dxffig("abacka-top.svg", "3/2"), cap="Front view and plan view.") +
