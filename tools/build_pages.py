@@ -384,7 +384,7 @@ _ += statement("", '<span class="mute">One aluminium module, clamped together, b
     </div>
 """)
 _ += quote('Create, rebuild and adapt. <span class="mute">Modulix makes it possible.</span>')
-_ += wide("mod-garden.jpg", "Modulix sofa in perforated aluminium with grey cushions on a wooden deck under a blossoming chestnut tree", whole=True)
+_ += wide("mod-garden.jpg", "Modulix sofa in perforated aluminium with grey cushions on a brick plaza beneath a brutalist concrete staircase", whole=True)
 h += sec("result", _)
 
 _ = ""
