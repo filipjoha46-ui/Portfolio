@@ -261,7 +261,6 @@ _ += intro("Reijmyre Glasbruk · Bachelor's thesis · 2026", "Celina",
            "A ceiling lamp where glass meets metal to create a floating design, built to celebrate the colours Reijmyre Glasbruk is known for.",
            [("Year", "2026"), ("Client", "Reijmyre Glasbruk"),
             ("Capabilities", "Industrial design, mechanical design, prototyping, lighting")])
-_ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
 
 _ += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Thomas Sandell\'s <i>Lina</i> collection for Reijmyre, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk: combine glass the glassworks already makes with standard, purchased components into lighting that works technically, can be reproduced and meets today's requirements.</p>""",
@@ -290,6 +289,7 @@ _ = ""
 _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
     side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
 _ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", pos="50% 60%", ratio="3/2")
+_ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
 
 _ += chapter("Vernissage", "Shown at the final vernissage.", """
       <p>Presented at Linköping University in a staged dining scene, with Reijmyre's vases and the project posters around it.</p>""",
