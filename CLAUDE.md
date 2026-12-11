@@ -27,7 +27,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
   - Lounger: 2 lying modules plus 1 upright backrest, with cushions.
   - Storage: one stack of 4 modules with the cushions inside.
 - **ORIS**: year 1, 2024 (Epishine). Audio family S1/S2/S3 with an Epishine solar cell in the headphone headband. Keep the name ORIS; the Work tile subtitle is "Solar powered sound".
-  - Process: earcup side-view drawings #1–#3 (`tools/diagrams/oris-earcup.svg`, traced from Filip's DXFs K2–K4, #3 mirrored) then 3D renders Concept 1–5 (`oris-c1…c5.jpg`, from his FBX files K2–K6 with three.js, all in the same colours: dark grey cups, gold metal bars, black cushions). K7 is left out.
+  - Process: earcup side-view drawings #1–#3 (`tools/diagrams/oris-earcup.svg`, traced from Filip's DXFs K2–K4, #3 mirrored) then 3D renders Concept 1–5 (`oris-c1…c5.jpg`, from his FBX files K2–K6 with three.js, all in the same colours: dark grey cups, silver metal bars, black cushions; concept 5 head bar dark grey above the silver yokes). K7 is left out.
 - **Åbacka**: year 1, 2024. Outdoor furniture by Stångån, Linköping.
 
 ## 3D models and the Claude preview
