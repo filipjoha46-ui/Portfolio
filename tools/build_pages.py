@@ -345,6 +345,7 @@ _ += statement("Light", 'Soft ambience around the lamp, <span class="mute">usefu
       <div class="facts-row"><div>GX53<small>LED puck</small></div><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>""",
     media("", fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r32 fit")),
     side=svgfig("celina-light.svg", "r11 fit"))
+_ += wide("cel-dining.jpg", "Celina with blue inner glass above a marble café table in a grey room by a tall window", whole=True)
 
 h += sec("light", _)
 
