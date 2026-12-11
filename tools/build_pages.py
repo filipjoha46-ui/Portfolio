@@ -347,7 +347,19 @@ _ += intro("Materials for Design · 2025", "Modulix",
            "Modular outdoor furniture in perforated aluminium, designed to get people out into their gardens.",
            [("Year", "2025"), ("Context", "Materials for Design, Linköping University"),
             ("Theme", "Inconcrete brutalism"), ("Direction", "UT&amp;NJUT, get out and enjoy")])
-_ += statement("Introduction", '<span class="mute">One aluminium module, clamped together, becomes a</span> <span class="rotate" data-words="sofa,chair,table,sunbed"><span>sofa</span></span><span class="mute">.</span>', """
+_ += statement("Introduction", 'Getting people out into their gardens: <span class="mute">modular outdoor furniture for homes in Vadstena.</span>', """
+      <p class="st-body">Modulix was made for a customer base in Vadstena, by lake Vättern, under the direction UT&amp;NJUT, get out and enjoy. The goal was furniture that makes it easier and more inspiring to spend time outside, and that adapts as needs change.</p>""")
+_ += wide("mod-intro.jpg", "Vadstena seen from lake Vättern: the church spire, red-roofed houses and trees along the shore under a blue sky", whole=True)
+h += sec("project", _)
+
+_ = ""
+_ += statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
+      <p class="st-body">The brief: a multi-material product on the theme <i>Inconcrete brutalism</i>.</p>""",
+    cols([("Easy to store and use", ""), ("Dries fast", ""), ("Durable and maintenance-free", ""), ("Flexible and adaptable", "")], numbered=True))
+h += sec("problem", _)
+
+_ = ""
+_ += statement("", '<span class="mute">One aluminium module, clamped together, becomes a</span> <span class="rotate" data-words="sofa,chair,table,sunbed"><span>sofa</span></span><span class="mute">.</span>', """
       <div class="facts-row"><div>1<small>Module</small></div><div class="inf">&infin;<small>Configurations</small></div><div>8.5 kg<small>Per module</small></div></div>""",
     """
     <div class="viewer reveal">
@@ -369,15 +381,6 @@ _ += statement("Introduction", '<span class="mute">One aluminium module, clamped
       </script>
     </div>
 """)
-h += sec("project", _)
-
-_ = ""
-_ += statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
-      <p class="st-body">The brief: a multi-material product for a customer base in Vadstena, on the theme <i>Inconcrete brutalism</i> and the direction UT&amp;NJUT. The goal was to make it easier and more inspiring to spend time in the garden.</p>""",
-    cols([("Easy to store and use", ""), ("Dries fast", ""), ("Durable and maintenance-free", ""), ("Flexible and adaptable", "")], numbered=True))
-h += sec("problem", _)
-
-_ = ""
 _ += quote('Create, rebuild and adapt. <span class="mute">Modulix makes it possible.</span>')
 _ += wide("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", pos="50% 55%")
 h += sec("result", _)
