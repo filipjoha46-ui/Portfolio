@@ -278,7 +278,7 @@ _ += intro("Reijmyre Glasbruk · Bachelor's thesis · 2026", "Celina",
 
 _ += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Thomas Sandell\'s <i>Lina</i> collection for Reijmyre, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk: combine glass the glassworks already makes with standard, purchased components into lighting that works technically, can be reproduced and meets today's requirements.</p>""",
-    side=fig("cel-intro.jpg", "Celina with blue inner glass above a marble café table in a grey room by a tall window", "r45"))
+    side=fig("cel-intro.jpg", "Ribbed Lina vases from Reijmyre in pink, amber, clear, blue and green glass on white shelves", "r45"))
 
 _ += chapter("Reijmyre Glasbruk", "Hand-blown glass since 1810.",
           "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>")
