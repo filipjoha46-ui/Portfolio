@@ -293,9 +293,10 @@ _ += page(statement("Problem", 'Beautiful glass, <span class="mute">but not made
 h += sec("problem", _)
 
 _ = ""
-_ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
-    side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
-_ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", pos="50% 60%", ratio="3/2")
+_ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "")
+_ += row(fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "r710"),
+         fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", "r710"))
+_ += wide("cel-dining.jpg", "Celina with blue inner glass above a marble café table in a grey room by a tall window", whole=True)
 
 h += sec("result", _)
 
@@ -345,7 +346,6 @@ _ += statement("Light", 'Soft ambience around the lamp, <span class="mute">usefu
       <div class="facts-row"><div>GX53<small>LED puck</small></div><div>2700 K<small>Colour temperature</small></div><div>500 lm<small>Luminous flux</small></div><div>300 mm<small>Gravity pipe</small></div></div>""",
     media("", fig("cel-diffuser.jpg", "How the fabric diffuser scatters light", "r32 fit")),
     side=svgfig("celina-light.svg", "r11 fit"))
-_ += wide("cel-dining.jpg", "Celina with blue inner glass above a marble café table in a grey room by a tall window", whole=True)
 
 h += sec("light", _)
 
