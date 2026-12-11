@@ -662,3 +662,6 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .wide-shot .cap{padding:0 var(--pad)}
 .cap a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .vband{margin-top:clamp(40px,6vw,88px)}
+/* hero lead sits in the same column as "I'm Filip", level with the bottom of the small picture */
+.hr-lead{left:calc(min(34vw,560px) + 2.9vw)}
+@media (max-width:720px){.hr-lead{left:var(--pad)}}
