@@ -452,6 +452,18 @@ _ += statement("", 'Three products, one design language: <span class="mute">calm
 _ += wide("oris-family.jpg", "The product family: S1, S3 and S2 side by side", whole=True)
 h += sec("result", _)
 
+_ = ""
+_ += statement("Process", 'It started with the earcup. <span class="mute">Its side profile was drawn again and again before the rest of the headphones followed.</span>', """
+      <p class="st-body">The first concepts were drawn as side views to find a cup that is comfortable to wear and easy to recognise: from a soft, tilted pebble, to a rounder square, to a larger oval. From there the work moved into 3D, where cup, yoke and headband were developed together, one step at a time, towards the final S3.</p>""",
+    media("dxf-side", dxffig("oris-earcup.svg") + '<div class="dxf-keys k3"><span>Concept 2</span><span>Concept 3</span><span>Concept 4</span></div>'))
+_ += row(fig("oris-k2.jpg", "Concept 2 in 3D: a gold double-rail headband with a fork above each pebble-shaped silver earcup", "r45", cap="<b>Concept 2</b> A double-rail band and a fork that holds a soft, pebble-shaped cup."),
+         fig("oris-k3.jpg", "Concept 3 in 3D: the same gold double-rail band with squarer silver earcups", "r45", cap="<b>Concept 3</b> The same band and fork with a squarer, flatter cup."))
+_ += row(fig("oris-k4.jpg", "Concept 4 in 3D: a single blue earcup with a black cushion and a grey frame wrapping its edge", "r45", cap="<b>Concept 4</b> The cup grows and tilts, and a frame wraps around its edge."),
+         fig("oris-k5.jpg", "Concept 5 in 3D: complete headphones with a black padded band, slim stems and grey earcups", "r45", cap="<b>Concept 5</b> A complete pair: padded band, slim stems and fuller cups."))
+_ += row(fig("oris-k6.jpg", "Concept 6 in 3D: headphones with blue earcups fitted on a white mannequin head", "r45", cap="<b>Concept 6</b> Tried on a head to check size and proportions."),
+         fig("oris-k7.jpg", "Concept 7 in 3D: headphones with a wide textured band, red yokes and blue earcups", "r45", cap="<b>Concept 7</b> A wider, flatter band, the surface that later carries the solar cell."))
+h += sec("process", _)
+
 
 _ = ""
 _ += """  <section class="mat wrap">

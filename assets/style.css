@@ -665,3 +665,6 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .r710{aspect-ratio:7/10}
 /* a statement with a full screen of its own (Problem): nothing else in view while it is read */
 .chapter.page,.p-celina .chapter.page{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:clamp(72px,8vw,120px);padding-bottom:clamp(72px,8vw,120px);box-sizing:border-box}
+
+.dxf-keys.k3 span{width:24.6%;text-align:center}
+@media (max-width:720px){.dxf-keys.k3{padding:0}}
