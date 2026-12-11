@@ -666,3 +666,5 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .hr-lead{left:calc(min(34vw,560px) + 2.9vw)}
 @media (max-width:720px){.hr-lead{left:var(--pad)}}
 .r710{aspect-ratio:7/10}
+/* a statement with a full screen of its own (Problem): nothing else in view while it is read */
+.chapter.page,.p-celina .chapter.page{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:clamp(72px,8vw,120px);padding-bottom:clamp(72px,8vw,120px);box-sizing:border-box}

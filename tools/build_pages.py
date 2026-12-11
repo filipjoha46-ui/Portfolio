@@ -202,6 +202,11 @@ def svgfig(name, cls="r11 fit"):
     return f'<figure class="{cls}">{svg}</figure>'
 
 
+def page(html):
+    """Give a statement a full screen of its own, so the next part is out of view while it is read."""
+    return html.replace('class="chapter wrap"', 'class="chapter wrap page"', 1)
+
+
 def statement(label, text, body="", media="", side=""):
     """A chapter that opens with one large sentence instead of a heading and paragraphs.
     Wrap the second half of the sentence in <span class="mute"> to set it in grey."""
@@ -273,15 +278,15 @@ _ += wide("cel-reijmyre.jpg", "Hand-blown Reijmyre tealight holders in amber, pi
 h += sec("project", _)
 
 _ = ""
-_ += statement("Problem", 'Beautiful glass, <span class="mute">but not made for light.</span>', """
+_ += page(statement("Problem", 'Beautiful glass, <span class="mute">but not made for light.</span>', """
       <p class="st-body">Reijmyre's colours are the reason to buy the glass, yet the same glass works against a lamp. Tests in the light lab showed three things the design had to solve.</p>""",
     cols([("Colour tints the light", "Coloured glass colours all the light that passes through it, so the lamp should lift the colours rather than light the whole room."),
           ("Glass can't stop glare", "Glass is not solid like a shade. A visible light source glares, so it has to be hidden and diffused."),
-          ("No two pieces are alike", "Hand-blown glass varies in thickness. A gravity pipe keeps the lamp straight, and the design only relies on the constant outer diameters.")], numbered=True))
+          ("No two pieces are alike", "Hand-blown glass varies in thickness. A gravity pipe keeps the lamp straight, and the design only relies on the constant outer diameters.")], numbered=True)))
+
 _ += chapter("Three principles of light", "Ambient luminescence.",
           "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
           side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"))
-
 h += sec("problem", _)
 
 _ = ""
@@ -356,8 +361,8 @@ _ += wide("mod-intro.jpg", "Vadstena seen from lake Vättern: the church spire, 
 h += sec("project", _)
 
 _ = ""
-_ += statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
-      <p class="st-body">The brief was a multi-material product on the theme <i>Inconcrete brutalism</i>. Most outdoor furniture is heavy to move, takes up space when it is not in use and suffers in rain and a changing climate. The new furniture had to handle all of that without being damaged, and still make it easy to get outside.</p>""")
+_ += page(statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
+      <p class="st-body">The brief was a multi-material product on the theme <i>Inconcrete brutalism</i>. Most outdoor furniture is heavy to move, takes up space when it is not in use and suffers in rain and a changing climate. The new furniture had to handle all of that without being damaged, and still make it easy to get outside.</p>"""))
 h += sec("problem", _)
 
 _ = ""
@@ -434,7 +439,7 @@ _ += statement("Introduction", 'A functional electronic product <span class="mut
 h += sec("project", _)
 
 _ = ""
-_ += statement("Problem", 'A technical product with clear requirements <span class="mute">on production, users and design, then extended into a product family.</span>', "")
+_ += page(statement("Problem", 'A technical product with clear requirements <span class="mute">on production, users and design, then extended into a product family.</span>', ""))
 h += sec("problem", _)
 
 _ = ""
@@ -509,7 +514,7 @@ _ += statement("Introduction", 'Outdoor furniture for one place: <span class="mu
 h += sec("project", _)
 
 _ = ""
-_ += statement("Problem", 'How could the riverbank along Stångån become a place to sit, <span class="mute">not just a path people walk past?</span>', "")
+_ += page(statement("Problem", 'How could the riverbank along Stångån become a place to sit, <span class="mute">not just a path people walk past?</span>', ""))
 h += sec("problem", _)
 
 _ = ""
