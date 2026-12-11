@@ -23,7 +23,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
 ## Projects
 - **Celina** (focus project): bachelor's thesis for Reijmyre Glasbruk, 2026. A ceiling lamp where a coloured glass floats inside a clear *Lina* vase. Sections: Introduction → Three principles of light (Celina = ambient luminescence) → Process (light lab, sketches No. 1–6, test versions) → Production & assembly → Light (GX53, 2700 K, 500 lm) → Vernissage → big poster at the end.
 - **Modulix**: outdoor modular furniture, Materials for Design, 2025.
-  - Process opens with a 1–5 sketch timeline (`timeline()` helper, cut-outs `mod-tl-1…5.jpg` from `mod-sketches.jpg`). The Introduction includes the interactive 3D viewer with tabs, in this order: **Sofa (default)**, Side table, Sun lounger, Winter storage.
+  - Process opens with a 1–5 sketch timeline (`timeline()` helper, cut-outs `mod-tl-1…5.jpg`; the original sketch sheet `mod-sketches.jpg` is only in git history). The Introduction includes the interactive 3D viewer with tabs, in this order: **Sofa (default)**, Side table, Sun lounger, Winter storage.
   - Sofa: 2 seat modules plus upright armrests (open frame facing outward) plus 2 backrest modules, with cushions.
   - Lounger: 2 lying modules plus 1 upright backrest, with cushions.
   - Storage: one stack of 4 modules with the cushions inside.
