@@ -289,7 +289,6 @@ _ = ""
 _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "",
     side=fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "nat")).replace('class="chapter wrap"', 'class="chapter wrap closing"', 1)
 _ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", pos="50% 60%", ratio="3/2")
-_ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
 
 h += sec("result", _)
 
@@ -322,6 +321,8 @@ _ += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the to
           fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"))
 _ += row(fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"),
          fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34", cap="The assembled lamp, lit"))
+
+_ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
 
 h += sec("production", _)
 

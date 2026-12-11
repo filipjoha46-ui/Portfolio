@@ -661,4 +661,4 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .wide-shot{padding:0}
 .wide-shot .cap{padding:0 var(--pad)}
 .cap a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-.wide-shot + .vband{margin-top:clamp(56px,8vw,120px)}
+.vband{margin-top:clamp(40px,6vw,88px)}
