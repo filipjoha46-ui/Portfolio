@@ -3,7 +3,7 @@
 Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Linköping University). Static site on GitHub Pages, deployed from `main` / root. No build step on GitHub: commit the generated HTML.
 
 ## Structure
-- `index.html`: Work page. Hero, "Selected works" with four 4:5 project tiles (Celina, Modulix, Solar powered sound, Åbacka), "What I bring", "Areas I can help with", contact footer.
+- `index.html`: Work page. Hero, "Selected works" with four 4:5 project tiles (Celina, Modulix, ORIS, Åbacka), "What I bring", "Areas I can help with", contact footer.
 - `about.html`: About page. Dark theme (`body.dark`), third-person professional text, greyscale portrait cropped to the upper body.
 - `projects/*.html`: case pages. **Generated. Do not hand-edit.** Edit `tools/build_pages.py`, then run `python3 tools/build_pages.py`.
 - `assets/style.css`: all styles. `assets/main.js`: reveal animations, reduced motion, year.
@@ -26,7 +26,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
   - Sofa: 2 seat modules plus upright armrests (open frame facing outward) plus 2 backrest modules, with cushions.
   - Lounger: 2 lying modules plus 1 upright backrest, with cushions.
   - Storage: one stack of 4 modules with the cushions inside.
-- **Solar powered sound** (formerly ORIS, page `projects/oris.html`): year 1, 2024 (Epishine). Audio family S1/S2/S3 with an Epishine solar cell in the headphone headband. Display name is "Solar powered sound" at Filip's request; don't use ORIS in visible text.
+- **ORIS**: year 1, 2024 (Epishine). Audio family S1/S2/S3 with an Epishine solar cell in the headphone headband. Keep the name ORIS; the Work tile subtitle is "Solar powered sound".
   - Process: earcup side-view drawings #1–#3 (`tools/diagrams/oris-earcup.svg`, traced from Filip's DXFs K2–K4, #3 mirrored) then 3D renders Concept 1–5 (`oris-c1…c5.jpg`, from his FBX files K2–K6 with three.js, all in the same colours: silver shells, dark-grey metal, black cushions). K7 is left out.
 - **Åbacka**: year 1, 2024. Outdoor furniture by Stångån, Linköping.
 
