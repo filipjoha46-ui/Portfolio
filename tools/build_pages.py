@@ -436,7 +436,12 @@ _ += statement("Introduction", 'A functional electronic product <span class="mut
 h += sec("project", _)
 
 _ = ""
-_ += page(statement("Problem", 'A technical product with clear requirements <span class="mute">on production, users and design, then extended into a product family.</span>', ""))
+_ += page(statement("Problem", 'New energy technology exists, <span class="mute">but hardly any everyday electronics use it.</span>', """
+      <p class="st-body">Thin, flexible printed solar cells, like the ones Epishine develops in Linköping, can harvest energy from ordinary indoor light. They open up products that top themselves up while they are used or simply left in a lit room, with less charging and fewer cables.</p>
+      <p class="st-body">Yet very few electronic products take advantage of these innovations, and even fewer are designed with materials that can break down or be taken care of at the end of their life. Most electronics still depend on the wall socket and end up as waste that is hard to handle. ORIS explores how a solar cell can become a natural part of an everyday product: in the S3 headphones it follows the curve of the headband and becomes part of the look instead of being hidden.</p>
+      <p class="credit-logo"><span>Solar cell technology</span><img src="../assets/img/epishine-logo.png" alt="Epishine" width="134" height="29"></p>""",
+    "",
+    side=fig("oris-epishine.jpg", "A flexible Epishine solar cell bent between two fingers", "r45", cap="Photo: Epishine.")))
 h += sec("problem", _)
 
 _ = ""
@@ -444,12 +449,6 @@ _ += statement("", 'Three products, one design language: <span class="mute">calm
     media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="<b>S1</b> Compact speaker. Shares its organic, pebble-like form with the headphones."),
           fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45", cap="<b>S2</b> Home speaker. Shares the horizontal grooves with S1.")),
     side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45", cap="<b>S3</b> Headphones with a solar cell in the headband."))
-_ += statement("", 'Headphones that charge <span class="mute">from the light around them.</span>', """
-      <p class="st-body">A thin, flexible printed solar cell from Epishine, a Linköping company, follows the curve of the S3 headband and tops up the battery whenever the headphones are worn or left in a lit room. The cell becomes part of the look instead of being hidden.</p>
-      <p class="credit-logo"><span>Solar cell technology</span><img src="../assets/img/epishine-logo.png" alt="Epishine" width="134" height="29"></p>""",
-    "",
-    side=fig("oris-epishine.jpg", "A flexible Epishine solar cell bent between two fingers", "r45", cap="Photo: Epishine."))
-
 _ += wide("oris-family.jpg", "The ORIS family: S1, S3 and S2 side by side", whole=True)
 h += sec("result", _)
 
