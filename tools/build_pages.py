@@ -291,10 +291,6 @@ _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into
 _ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", pos="50% 60%", ratio="3/2")
 _ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
 
-_ += chapter("Vernissage", "Shown at the final vernissage.", """
-      <p>Presented at Linköping University in a staged dining scene, with Reijmyre's vases and the project posters around it.</p>""",
-    media("c2", fig("cel-vernissage-3.jpg", "Celina lit above a set round dinner table with tulips at the vernissage", "r34"), fig("cel-vernissage-4.jpg", "Close view of Celina glowing blue above the dinner table at the vernissage", "r34")),
-    side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
 h += sec("result", _)
 
 _ = ""
@@ -337,6 +333,13 @@ _ += statement("Light", 'Soft ambience around the lamp, <span class="mute">usefu
     side=svgfig("celina-light.svg", "r11 fit"))
 
 h += sec("light", _)
+
+_ = ""
+_ += chapter("Vernissage", "Shown at the final vernissage.", """
+      <p>Presented at Linköping University in a staged dining scene, with Reijmyre's vases and the project posters around it.</p>""",
+    media("c2", fig("cel-vernissage-3.jpg", "Celina lit above a set round dinner table with tulips at the vernissage", "r34"), fig("cel-vernissage-4.jpg", "Close view of Celina glowing blue above the dinner table at the vernissage", "r34")),
+    side=fig("cel-vernissage-2.jpg", "Celina lit above the dinner table at the vernissage", "r34"))
+h += sec("vernissage", _)
 
 write("celina.html", h + foot("modulix.html", "Modulix"))
 
