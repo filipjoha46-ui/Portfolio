@@ -232,6 +232,15 @@ def cols(items, numbered=False, on=None):
     return f'    <div class="cols reveal" style="--n:{len(items)}">{"".join(out)}</div>\n'
 
 
+def timeline(items):
+    """Numbered steps 1, 2, 3... each with a cut-out image, joined by a line. items: (src, alt, title, text)."""
+    out = []
+    for i, (src, alt, t, x) in enumerate(items):
+        out.append(f'<li class="tl-i"><figure><img src="../assets/img/{src}" alt="{alt}" loading="lazy"></figure>'
+                   f'<div class="tl-t"><span class="tl-n">{i + 1}</span><h3>{t}</h3><p>{x}</p></div></li>')
+    return f'    <ol class="tl reveal" style="--n:{len(items)}">{"".join(out)}</ol>\n'
+
+
 def specs(rows):
     """A two-column list of facts (label, value) instead of a paragraph."""
     r = "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in rows)
@@ -390,14 +399,15 @@ _ += wide("mod-garden.jpg", "Modulix sofa in perforated aluminium with grey cush
 h += sec("result", _)
 
 _ = ""
-_ += chapter("Process", "From sketch to sheet metal.", "",
-    cols([("Brutalist forms", "A wide start with heavy, mesh-like shapes from the theme."),
-          ("Repeating forms", "One shape used again and again to build different pieces."),
-          ("Module system", "A single rounded module that becomes every piece of furniture."),
-          ("Models", "Foam blocks, then a sheet-metal scale model, to test proportions and joints.")], numbered=True) +
-        media("c2", fig("mod-foam-1.jpg", "Blue foam model of modules combined into a chair", "r11"), fig("mod-foam-2.jpg", "Blue foam blocks testing how modules combine", "r11"), cap="Foam models testing how the modules combine.") +
-    media("c2", fig("mod-process-1.jpg", "Cutting perforated sheet for the scale model", "r34"), fig("mod-model.jpg", "The finished Modulix scale model as a sofa", "r34"), cap="Building the scale model."),
-    side=fig("mod-sketches.jpg", "Sketches moving from brutalist mesh forms through repeating forms to a system of modules", "r32 fit"))
+_ += chapter("Process", "From sketch to sheet metal.",
+    "<p>The sketches moved step by step from heavy brutalist forms to a single module. Foam blocks and a sheet-metal scale model then tested proportions and joints.</p>",
+    timeline([("mod-tl-1.jpg", "Sketches of heavy, curved mesh forms", "Brutalist forms", "Heavy, mesh-like shapes taken from the theme."),
+              ("mod-tl-2.jpg", "Sketches of chairs folded from perforated sheet", "Perforated sheet", "Seats folded from perforated metal sheet."),
+              ("mod-tl-3.jpg", "Sketches of slatted chairs and loungers", "Repeating forms", "One shape repeated to build seats and loungers."),
+              ("mod-tl-4.jpg", "Sketches of soft, rounded blocks combined into a chair, a table and stools", "Rounded modules", "Soft blocks that combine into chairs and tables."),
+              ("mod-tl-5.jpg", "Sketches of one module used as a sofa, a lounger and an armrest", "Module system", "A single module that becomes every piece.")]) +
+    media("c2", fig("mod-foam-1.jpg", "Blue foam model of modules combined into a chair", "r11"), fig("mod-foam-2.jpg", "Blue foam blocks testing how modules combine", "r11"), cap="Foam models testing how the modules combine.") +
+    media("c2", fig("mod-process-1.jpg", "Cutting perforated sheet for the scale model", "r34"), fig("mod-model.jpg", "The finished Modulix scale model as a sofa", "r34"), cap="Building the scale model."))
 _ += row(fig("mod-poster-render.jpg", "Modulix poster: a render of the sofa's armrest module on a sunlit deck", "r710"),
          fig("mod-poster-process.jpg", "Modulix process poster: sketches, the module system, materials, technical solutions and production steps", "r710"))
 _ += wide("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", pos="50% 55%", cap="The scale model in front of the posters at the exhibition.")
