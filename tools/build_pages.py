@@ -459,8 +459,8 @@ _ += statement("Process", 'It started with the earcup. <span class="mute">Its si
 _ += row(fig("oris-c1.jpg", "Concept 1 in 3D: a double-rail headband with a fork above each pebble-shaped earcup", "r45", cap="<b>Concept 1</b> A double-rail band and a fork that holds a soft, pebble-shaped cup."),
          fig("oris-c2.jpg", "Concept 2 in 3D: the same double-rail band with squarer earcups", "r45", cap="<b>Concept 2</b> The same band and fork with a squarer, flatter cup."))
 _ += row(fig("oris-c3.jpg", "Concept 3 in 3D: a single earcup with a black cushion and a frame wrapping its edge", "r45", cap="<b>Concept 3</b> The cup grows and tilts, and a frame wraps around its edge."),
-         fig("oris-c4.jpg", "Concept 4 in 3D: complete headphones with a black padded band, slim stems and dark grey earcups", "r45", cap="<b>Concept 4</b> A complete pair: padded band, slim stems and fuller cups."))
-_ += row(fig("oris-c5.jpg", "Concept 5 in 3D: headphones with dark grey earcups fitted on a white mannequin head", "r169", cap="<b>Concept 5</b> Tried on a head to check size and proportions."), cls="c1")
+         fig("oris-c4.jpg", "Concept 4 in 3D: complete headphones with a black padded band, slim stems and sage-green earcups", "r45", cap="<b>Concept 4</b> A complete pair: padded band, slim stems and fuller cups."))
+_ += row(fig("oris-c5.jpg", "Concept 5 in 3D: headphones with sage-green earcups fitted on a white mannequin head", "r169", cap="<b>Concept 5</b> Tried on a head to check size and proportions."), cls="c1")
 h += sec("process", _)
 
 
