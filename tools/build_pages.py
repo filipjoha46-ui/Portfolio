@@ -311,6 +311,9 @@ _ += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton ba
          fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
 _ += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with soft rings of light around it", "r169", cap="Inviting"), cls="c1")
 
+_ += chapter("Light tests", "Measured, not guessed.",
+          "<p>Already in the concept phase, light sources and glass were tested in a light lab. A luminance meter showed how bright the glass appears and when a light source starts to glare, so the choice of colour temperature, luminous flux and globe could rest on measurements instead of a quick look.</p>",
+          side=fig("cel-light-test.jpg", "Measuring the light from a glowing test box with a handheld luminance meter in a dim light lab", "r34"))
 _ += pair(fig("cel-lab-grid.jpg", "Light-lab tests of light sources inside Reijmyre glass", "r43", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
           "Process", "From light lab to floating glass",
           "<p>The light lab compared colour temperature, luminous flux, globe types and glass structures against Reijmyre's glass. Fifteen concepts followed. No.&nbsp;3 became Celina, developed in Fusion&nbsp;360 and through physical test versions.</p>",
