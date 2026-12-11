@@ -357,11 +357,7 @@ h += sec("project", _)
 
 _ = ""
 _ += statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
-      <p class="st-body">The brief was a multi-material product on the theme <i>Inconcrete brutalism</i>. Most outdoor furniture is heavy to move, takes up space when it is not in use and suffers in rain and a changing climate. The new furniture had to handle all of that without being damaged, and still make it easy to get outside.</p>""",
-    cols([("Easy to store and use", "The modules stack, so the furniture takes little space when it is not in use."),
-          ("Dries fast", "Perforated aluminium and quick-dry foam let rain run straight through."),
-          ("Durable and maintenance-free", "Aluminium modules, powder-coated steel clamps with EPDM rubber and covers in solution-dyed polyester."),
-          ("Flexible and adaptable", "One module, joined with simple clamps, becomes a chair, sofa, table or sun lounger.")], numbered=True))
+      <p class="st-body">The brief was a multi-material product on the theme <i>Inconcrete brutalism</i>. Most outdoor furniture is heavy to move, takes up space when it is not in use and suffers in rain and a changing climate. The new furniture had to handle all of that without being damaged, and still make it easy to get outside.</p>""")
 h += sec("problem", _)
 
 _ = ""
@@ -412,6 +408,10 @@ _ += chapter("Technical details", "Light, dry and simple to assemble.", specs([
         ("Clamp and feet", "Powder-coated steel with EPDM rubber, protecting both the module and the deck"),
         ("Mounting", "Modules join through the side walls with one clamp, simple to mount and take apart"),
         ("Cushions", "Polyester mesh with quick-dry foam and a cover in solution-dyed polyester")]),
+    cols([("Easy to store and use", "The modules stack, so the furniture takes little space when it is not in use."),
+          ("Dries fast", "Perforated aluminium and quick-dry foam let rain run straight through."),
+          ("Durable and maintenance-free", "Aluminium modules, powder-coated steel clamps with EPDM rubber and covers in solution-dyed polyester."),
+          ("Flexible and adaptable", "One module, joined with simple clamps, becomes a chair, sofa, table or sun lounger.")], numbered=True) +
     media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a two-part profile; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
     media("", fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r169 fit")),
     side=fig("mod-clamp.jpg", "Clamp joining two modules", "r45"))
