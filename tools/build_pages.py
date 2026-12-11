@@ -279,14 +279,8 @@ h += sec("project", _)
 
 _ = ""
 _ += page(statement("Problem", 'Beautiful glass, <span class="mute">but not made for light.</span>', """
-      <p class="st-body">Reijmyre's colours are the reason to buy the glass, yet the same glass works against a lamp. Tests in the light lab showed three things the design had to solve.</p>""",
-    cols([("Colour tints the light", "Coloured glass colours all the light that passes through it, so the lamp should lift the colours rather than light the whole room."),
-          ("Glass can't stop glare", "Glass is not solid like a shade. A visible light source glares, so it has to be hidden and diffused."),
-          ("No two pieces are alike", "Hand-blown glass varies in thickness. A gravity pipe keeps the lamp straight, and the design only relies on the constant outer diameters.")], numbered=True)))
-
-_ += chapter("Three principles of light", "Ambient luminescence.",
-          "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
-          side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"))
+      <p class="st-body">Reijmyre's saturated colours are the reason people buy the glass, yet the same qualities work against a lamp. Coloured glass tints all the light that passes through it, so a lamp that tries to light a whole room through it ends up casting the room in one colour. Glass is not solid like a shade either: a bulb seen through it glares, so the light source has to be hidden and diffused.</p>
+      <p class="st-body">On top of that, every piece is blown by hand and no two are exactly alike in thickness or shape. The challenge was to turn existing <i>Lina</i> vases into a ceiling lamp that lifts the colours of the glass, gives a soft and comfortable light, and can still be assembled and reproduced reliably from pieces that vary.</p>"""))
 h += sec("problem", _)
 
 _ = ""
@@ -297,6 +291,9 @@ _ += wide("cel-family.jpg", "Three Celina lamps with blue, green and amber inner
 h += sec("result", _)
 
 _ = ""
+_ += chapter("Three principles of light", "Ambient luminescence.",
+          "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
+          side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"))
 _ += pair(fig("cel-mood-living.jpg", "Bright living room with wooden furniture and large windows facing a lake", "r32", cap="Scandinavian"),
           "Moodboard", "Elegant, ambient, classic, Scandinavian, inviting",
           "<p>Five words set the tone for Celina: daylight and natural wood, the glow of hand-blown glass, Reijmyre's own warm colours, brushed metal against ribbed glass, and a soft light that welcomes you in.</p>",
