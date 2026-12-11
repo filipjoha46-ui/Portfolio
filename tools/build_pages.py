@@ -278,10 +278,9 @@ _ += statement("Problem", 'Beautiful glass, <span class="mute">but not made for 
     cols([("Colour tints the light", "Coloured glass colours all the light that passes through it, so the lamp should lift the colours rather than light the whole room."),
           ("Glass can't stop glare", "Glass is not solid like a shade. A visible light source glares, so it has to be hidden and diffused."),
           ("No two pieces are alike", "Hand-blown glass varies in thickness. A gravity pipe keeps the lamp straight, and the design only relies on the constant outer diameters.")], numbered=True))
-_ += pair(fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"),
-          "Three principles of light", "Ambient luminescence",
+_ += chapter("Three principles of light", "Ambient luminescence.",
           "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
-          fig("cel-detail.jpg", "Close-up of Celina with blue inner glass by a window over the sea", "r45"))
+          side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"))
 
 h += sec("problem", _)
 
