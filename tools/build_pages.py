@@ -264,7 +264,7 @@ _ += intro("Reijmyre Glasbruk · Bachelor's thesis · 2026", "Celina",
 
 _ += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Thomas Sandell\'s <i>Lina</i> collection for Reijmyre, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk: combine glass the glassworks already makes with standard, purchased components into lighting that works technically, can be reproduced and meets today's requirements.</p>""",
-    side=fig("cel-intro.jpg", "Light falling through fluted glass, broken into soft vertical bands", "r45", cap="Photo: Unsplash."))
+    side=fig("cel-intro.jpg", "Celina with blue inner glass above a marble café table in a grey room by a tall window", "r45"))
 
 _ += chapter("Reijmyre Glasbruk", "Hand-blown glass since 1810.",
           "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>")
@@ -357,8 +357,11 @@ h += sec("project", _)
 
 _ = ""
 _ += statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
-      <p class="st-body">The brief: a multi-material product on the theme <i>Inconcrete brutalism</i>.</p>""",
-    cols([("Easy to store and use", ""), ("Dries fast", ""), ("Durable and maintenance-free", ""), ("Flexible and adaptable", "")], numbered=True))
+      <p class="st-body">The brief was a multi-material product on the theme <i>Inconcrete brutalism</i>. Most outdoor furniture is heavy to move, takes up space when it is not in use and suffers in rain and a changing climate. The new furniture had to handle all of that without being damaged, and still make it easy to get outside.</p>""",
+    cols([("Easy to store and use", "The modules stack, so the furniture takes little space when it is not in use."),
+          ("Dries fast", "Perforated aluminium and quick-dry foam let rain run straight through."),
+          ("Durable and maintenance-free", "Aluminium modules, powder-coated steel clamps with EPDM rubber and covers in solution-dyed polyester."),
+          ("Flexible and adaptable", "One module, joined with simple clamps, becomes a chair, sofa, table or sun lounger.")], numbered=True))
 h += sec("problem", _)
 
 _ = ""
@@ -385,7 +388,7 @@ _ += statement("", '<span class="mute">One aluminium module, clamped together, b
     </div>
 """)
 _ += quote('Create, rebuild and adapt. <span class="mute">Modulix makes it possible.</span>')
-_ += wide("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", pos="50% 55%")
+_ += wide("mod-garden.jpg", "Modulix sofa in perforated aluminium with grey cushions on a wooden deck under a blossoming chestnut tree", whole=True)
 h += sec("result", _)
 
 _ = ""
@@ -397,6 +400,9 @@ _ += chapter("Process", "From sketch to sheet metal.", "",
         media("c2", fig("mod-foam-1.jpg", "Blue foam model of modules combined into a chair", "r11"), fig("mod-foam-2.jpg", "Blue foam blocks testing how modules combine", "r11"), cap="Foam models testing how the modules combine.") +
     media("c2", fig("mod-process-1.jpg", "Cutting perforated sheet for the scale model", "r34"), fig("mod-model.jpg", "The finished Modulix scale model as a sofa", "r34"), cap="Building the scale model."),
     side=fig("mod-sketches.jpg", "Sketches moving from brutalist mesh forms through repeating forms to a system of modules", "r32 fit"))
+_ += row(fig("mod-poster-render.jpg", "Modulix poster: a render of the sofa's armrest module on a sunlit deck", "r710"),
+         fig("mod-poster-process.jpg", "Modulix process poster: sketches, the module system, materials, technical solutions and production steps", "r710"))
+_ += wide("mod-exhibit.jpg", "The Modulix scale model in front of the project poster at the exhibition", pos="50% 55%", cap="The scale model in front of the posters at the exhibition.")
 h += sec("process", _)
 
 _ = ""

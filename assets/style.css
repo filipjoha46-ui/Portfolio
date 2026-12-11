@@ -665,3 +665,4 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 /* hero lead sits in the same column as "I'm Filip", level with the bottom of the small picture */
 .hr-lead{left:calc(min(34vw,560px) + 2.9vw)}
 @media (max-width:720px){.hr-lead{left:var(--pad)}}
+.r710{aspect-ratio:7/10}
