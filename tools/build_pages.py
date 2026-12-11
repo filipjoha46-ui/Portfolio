@@ -40,7 +40,7 @@ def head(title, desc, og):
 
 ORDER = [("celina.html", "Celina", "cel-header-wide.jpg", "50% 30%"),
          ("modulix.html", "Modulix", "mod-hero-wide.jpg", "47% 70%"),
-         ("oris.html", "ORIS", "oris-hero.jpg", "60% 50%"),
+         ("oris.html", "Solar powered sound", "oris-hero.jpg", "60% 50%"),
          ("abacka.html", "Åbacka", "aba-hero-wide.jpg", "50% 60%")]
 
 
@@ -419,18 +419,18 @@ _ += chapter("Technical details", "Light, dry and simple to assemble.", specs([
     side=fig("mod-clamp.jpg", "Clamp joining two modules", "r45"))
 h += sec("technical details", _)
 
-write("modulix.html", h + foot("oris.html", "ORIS"))
+write("modulix.html", h + foot("oris.html", "Solar powered sound"))
 
-h = head("ORIS", "ORIS, a family of audio products with a shared design language and headphones powered by Epishine's flexible solar cells. Linköping University 2024.", "card-oris.jpg")
-h += cover("oris-hero.jpg", "ORIS headphones on aluminium stands", "60% 50%")
+h = head("Solar powered sound", "Solar powered sound, a family of audio products with a shared design language and headphones powered by Epishine's flexible solar cells. Linköping University 2024.", "card-oris.jpg")
+h += cover("oris-hero.jpg", "Solar-powered headphones on aluminium stands", "60% 50%")
 _ = ""
-_ += intro("Course project · Year 1 · 2024", "ORIS",
+_ += intro("Course project · Year 1 · 2024", "Solar powered sound",
            "A family of three audio products with one design language, where the headphones harvest light through a flexible solar cell in the headband.",
            [("Year", "2024"), ("Context", "Year 1, Linköping University"),
             ("Products", "S1 compact speaker, S2 home speaker, S3 headphones"), ("Capabilities", "Industrial design, CMF, CAD, rendering")])
 
 _ += statement("Introduction", 'A functional electronic product <span class="mute">that helps people in their everyday life.</span>', """
-      <p class="st-body">The brief was to create an electronic product that is genuinely useful. Sound follows people through the day: on the way to work, at home and in moments of rest. ORIS became a family of three audio products, headphones and two speakers, where the headphones draw energy from the light around them.</p>""",
+      <p class="st-body">The brief was to create an electronic product that is genuinely useful. Sound follows people through the day: on the way to work, at home and in moments of rest. The project became a family of three audio products, headphones and two speakers, where the headphones draw energy from the light around them.</p>""",
     "",
     side=fig("oris-intro.jpg", "A person in a scarf looking up, city lights blurred behind her", "r45", cap="Photo: Unsplash."))
 h += sec("project", _)
@@ -438,7 +438,7 @@ h += sec("project", _)
 _ = ""
 _ += page(statement("Problem", 'New energy technology exists, <span class="mute">but hardly any everyday electronics use it.</span>', """
       <p class="st-body">Thin, flexible printed solar cells, like the ones Epishine develops in Linköping, can harvest energy from ordinary indoor light. They open up products that top themselves up while they are used or simply left in a lit room, with less charging and fewer cables.</p>
-      <p class="st-body">Yet very few electronic products take advantage of these innovations, and even fewer are designed with materials that can break down or be taken care of at the end of their life. Most electronics still depend on the wall socket and end up as waste that is hard to handle. ORIS explores how a solar cell can become a natural part of an everyday product: in the S3 headphones it follows the curve of the headband and becomes part of the look instead of being hidden.</p>
+      <p class="st-body">Yet very few electronic products take advantage of these innovations, and even fewer are designed with materials that can break down or be taken care of at the end of their life. Most electronics still depend on the wall socket and end up as waste that is hard to handle. The project explores how a solar cell can become a natural part of an everyday product: in the S3 headphones it follows the curve of the headband and becomes part of the look instead of being hidden.</p>
       <p class="credit-logo"><span>Solar cell technology</span><img src="../assets/img/epishine-logo.png" alt="Epishine" width="134" height="29"></p>""",
     "",
     side=fig("oris-epishine.jpg", "A flexible Epishine solar cell bent between two fingers", "r45", cap="Photo: Epishine.")))
@@ -449,7 +449,7 @@ _ += statement("", 'Three products, one design language: <span class="mute">calm
     media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="<b>S1</b> Compact speaker. Shares its organic, pebble-like form with the headphones."),
           fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45", cap="<b>S2</b> Home speaker. Shares the horizontal grooves with S1.")),
     side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45", cap="<b>S3</b> Headphones with a solar cell in the headband."))
-_ += wide("oris-family.jpg", "The ORIS family: S1, S3 and S2 side by side", whole=True)
+_ += wide("oris-family.jpg", "The product family: S1, S3 and S2 side by side", whole=True)
 h += sec("result", _)
 
 
@@ -486,7 +486,7 @@ _ = ""
 _ += '  <div class="fp-band">\n'
 _ += statement("Footprint", 'About 30 % lower climate footprint <span class="mute">than typical over-ear headphones, before they are even switched on.</span>', """
       <div class="facts-row"><div class="good">&minus;30 %<small>Cradle-to-gate CO&#8322;e</small></div><div>5.25 kg<small>CO&#8322;e per S3</small></div><div class="good">&minus;2.2 kg<small>Per pair produced</small></div></div>""",
-    """    <div class="fp-props reveal"><p class="fp-title">Where the footprint comes from, ORIS S3</p><div class="fp-stack"><i class="s0" style="width:42%" title="Electronics and solar cell 42 %"></i><i class="s1" style="width:23%" title="Manufacturing &amp; logistics 23 %"></i><i class="s2" style="width:21%" title="Aluminium 21 %"></i><i class="s3" style="width:6%" title="Textile and foam 6 %"></i><i class="s4" style="width:4%" title="Polymers 4 %"></i><i class="s5" style="width:4%" title="Battery 4 %"></i></div><dl><div><dt><span class="sw s0"></span>Electronics and solar cell</dt><dd>42 %</dd></div><div><dt><span class="sw s1"></span>Manufacturing &amp; logistics</dt><dd>23 %</dd></div><div><dt><span class="sw s2"></span>Aluminium</dt><dd>21 %</dd></div><div><dt><span class="sw s3"></span>Textile and foam</dt><dd>6 %</dd></div><div><dt><span class="sw s4"></span>Polymers</dt><dd>4 %</dd></div><div><dt><span class="sw s5"></span>Battery</dt><dd>4 %</dd></div></dl></div>
+    """    <div class="fp-props reveal"><p class="fp-title">Where the footprint comes from, S3 headphones</p><div class="fp-stack"><i class="s0" style="width:42%" title="Electronics and solar cell 42 %"></i><i class="s1" style="width:23%" title="Manufacturing &amp; logistics 23 %"></i><i class="s2" style="width:21%" title="Aluminium 21 %"></i><i class="s3" style="width:6%" title="Textile and foam 6 %"></i><i class="s4" style="width:4%" title="Polymers 4 %"></i><i class="s5" style="width:4%" title="Battery 4 %"></i></div><dl><div><dt><span class="sw s0"></span>Electronics and solar cell</dt><dd>42 %</dd></div><div><dt><span class="sw s1"></span>Manufacturing &amp; logistics</dt><dd>23 %</dd></div><div><dt><span class="sw s2"></span>Aluminium</dt><dd>21 %</dd></div><div><dt><span class="sw s3"></span>Textile and foam</dt><dd>6 %</dd></div><div><dt><span class="sw s4"></span>Polymers</dt><dd>4 %</dd></div><div><dt><span class="sw s5"></span>Battery</dt><dd>4 %</dd></div></dl></div>
     <p class="fp-title">Material highlights</p>
     <div class="fp-cards reveal"><div class="fp-card"><div class="swatch alu"></div><h3>Recycled aluminium</h3><p>Ear cups and stand in recycled aluminium, which takes around 5 % of the energy of new aluminium and can be recycled again and again.</p></div><div class="fp-card"><div class="swatch mesh"></div><h3>Recycled mesh textile</h3><p>Headband and ear cushions in a mesh woven from recycled PET. The cushions are removable, so they can be washed or replaced.</p></div><div class="fp-card"><div class="swatch cell"></div><h3>Printed solar cell</h3><p>Epishine's organic cell is printed in a thin roll-to-roll process and replaces part of the battery the headphones would otherwise need.</p></div></div>
 """ + cols([("Use phase", "Light tops up the battery, so the headphones are charged less often, and the battery works through fewer cycles over its life."),
