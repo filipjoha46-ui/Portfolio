@@ -265,7 +265,7 @@ _ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded
 
 _ += statement("Introduction", 'Existing glass, new light. <span class="mute">Two pieces from Thomas Sandell\'s <i>Lina</i> collection for Reijmyre, one inside the other, turned into a ceiling lamp.</span>', """
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk: combine glass the glassworks already makes with standard, purchased components into lighting that works technically, can be reproduced and meets today's requirements.</p>""",
-    side=fig("cel-warm.jpg", "Celina with amber inner glass glowing warmly above a sofa and a coffee table", "r45"))
+    side=fig("cel-intro.jpg", "Light falling through fluted glass, broken into soft vertical bands", "r45", cap="Photo: Unsplash."))
 
 _ += chapter("Reijmyre Glasbruk", "Hand-blown glass since 1810.",
           "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>")
@@ -349,7 +349,7 @@ _ += intro("Materials for Design · 2025", "Modulix",
             ("Theme", "Inconcrete brutalism"), ("Direction", "UT&amp;NJUT, get out and enjoy")])
 _ += statement("Introduction", 'Getting people out into their gardens: <span class="mute">modular outdoor furniture for homes in Vadstena.</span>', """
       <p class="st-body">Modulix was made for a customer base in Vadstena, by lake Vättern, under the direction UT&amp;NJUT, get out and enjoy. The goal was furniture that makes it easier and more inspiring to spend time outside, and that adapts as needs change.</p>""")
-_ += wide("mod-intro.jpg", "Vadstena seen from lake Vättern: the church spire, red-roofed houses and trees along the shore under a blue sky", whole=True)
+_ += wide("mod-intro.jpg", "Vadstena seen from lake Vättern: the church spire, red-roofed houses and trees along the shore under a blue sky", whole=True, cap="Photo: Unsplash.")
 h += sec("project", _)
 
 _ = ""
@@ -421,7 +421,7 @@ _ += intro("Course project · Year 1 · 2024", "ORIS",
 _ += statement("Introduction", 'A functional electronic product <span class="mute">that helps people in their everyday life.</span>', """
       <p class="st-body">The brief was to create an electronic product that is genuinely useful. Sound follows people through the day: on the way to work, at home and in moments of rest. ORIS became a family of three audio products, headphones and two speakers, where the headphones draw energy from the light around them.</p>""",
     "",
-    side=fig("oris-intro.jpg", "A person in a scarf looking up, city lights blurred behind her", "r45"))
+    side=fig("oris-intro.jpg", "A person in a scarf looking up, city lights blurred behind her", "r45", cap="Photo: Unsplash."))
 h += sec("project", _)
 
 _ = ""
