@@ -30,7 +30,7 @@ def head(title, desc, og):
     <nav class="nav">
       <a href="../#work" aria-current="page">Work</a>
       <a href="../about.html">About</a>
-      <a href="mailto:filip.joha46@gmail.com">Contact</a>
+      <a href="mailto:hello@filjo.se">Contact</a>
     </nav>
   </div>
 </header>
@@ -61,7 +61,7 @@ def foot(next_href, next_name):
 </main>
 <footer class="contact" id="contact">
   <div class="wrap">
-    <div class="foot"><a class="contact-cta" href="mailto:filip.joha46@gmail.com">contact</a><span>© <span id="year">2026</span> Filip Johansson</span></div>
+    <div class="foot"><a class="contact-cta" href="mailto:hello@filjo.se">contact</a><span>© <span id="year">2026</span> Filip Johansson</span></div>
   </div>
 </footer>
 <script src="../assets/main.js"></script>
