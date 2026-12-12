@@ -600,7 +600,7 @@ ODDS = [
     ("Tape dispenser", "A parametric tape dispenser, designed to be injection moulded in plastic at Linköping University. The dimensions can change to fit other tape rolls without changing the form.",
      [("wide", "2/1", [("img", "odd-tape-sketch.jpg", "Line drawing of the tape dispenser from the side: a sloping body, a tape roll and a flat base")]),
       ("pair", "4/3", [("img", "odd-tape-1.jpg", "Render of a dark blue tape dispenser with a sloping side and an amber tape roll"),
-                       ("img", "odd-tape-2.jpg", "A wider version of the same tape dispenser holding a broad roll of tape")])]),
+                       ("img", "odd-tape-2.jpg", "Close-up from above of the tape roll sitting on its axle inside the dispenser")])]),
     ("Familjen", "A social app for older people to keep in touch with their family. Messages, photos, calls and the calendar sit in one calm feed, without the clutter and hidden menus of apps like Instagram.",
      [("wide", "2/1", [("img", "odd-app.jpg", "Four screens of the Familjen app: the family feed, a menu for new posts, a menu with map, calendar and settings, and a photo with a comment field")])]),
     ("Unreal Engine warehouse", "A warehouse built and lit in Unreal Engine, where forklift trucks drive along splines, lift pallets and place them on the racks.",
