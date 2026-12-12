@@ -3,7 +3,7 @@
 Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Linköping University). Static site on GitHub Pages, deployed from `main` / root. No build step on GitHub: commit the generated HTML.
 
 ## Structure
-- `index.html`: Work page. Hero, "Selected works" with four 4:5 project tiles (Celina, Modulix, Canur, Åbacka), "What I bring", "Areas I can help with", contact footer.
+- `index.html`: Work page. Hero, "Selected works" with four 4:5 project tiles (Celina, Modulix, Canur, Åbacka), contact footer. The "Areas I can help with" (abilities) section was removed at Filip's request.
 - `odds.html`: Odds page (small projects and side work). **Generated** from the `ODDS` list in `tools/build_pages.py`; each entry has a name, short text and media ("pair" = two images/videos in one row, "wide" = one full-width image, both with a shared aspect ratio).
 - `about.html`: About page. Dark theme (`body.dark`), third-person professional text, greyscale portrait cropped to the upper body.
 - `projects/*.html`: case pages. **Generated. Do not hand-edit.** Edit `tools/build_pages.py`, then run `python3 tools/build_pages.py`.
