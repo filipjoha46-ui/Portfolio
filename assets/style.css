@@ -719,3 +719,11 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .mq-track .display{flex:none;padding-right:.45em;font-size:clamp(64px,11vw,168px)}
 @keyframes mq-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){.mq-track{animation:none}}
+
+/* Odds page: the site's red (#B8352B, from the original Work hero) with cream text */
+body.odds-page{--bg:#B8352B;--ink:#F6E4DA;--muted:rgba(246,228,218,.74);--line:rgba(246,228,218,.28);--tile:#A92F26}
+body.odds-page ::selection{background:var(--ink);color:var(--bg)}
+body.odds-page .site-header{mix-blend-mode:normal}
+body.odds-page .site-header .logo,body.odds-page .site-header .nav a{color:var(--ink)}
+body.odds-page .to-top{mix-blend-mode:normal;border-color:var(--ink);color:var(--ink)}
+body.odds-page .to-top:hover,body.odds-page .to-top:focus-visible{background:var(--ink);color:var(--bg)}
