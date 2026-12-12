@@ -697,3 +697,18 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .to-top:hover,.to-top:focus-visible{background:#fff;color:#000;outline:none}
 @media (max-width:720px){.to-top{width:42px;height:42px}}
 @media (prefers-reduced-motion:reduce){.to-top{transition:none}}
+
+/* Odds: smaller projects on one page */
+.odds-hero{padding-top:clamp(140px,16vw,240px);padding-bottom:clamp(24px,4vw,64px)}
+.odds-hero .lead{max-width:34ch;margin-top:clamp(14px,2vw,28px)}
+.odd{padding-top:clamp(64px,8vw,128px)}
+.odd-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(12px,3vw,48px);align-items:baseline;margin-bottom:clamp(16px,2vw,28px)}
+.odd-head h2{font-size:clamp(20px,2vw,28px);font-weight:500;letter-spacing:-.015em;margin:0}
+.odd-head p{margin:0;color:var(--muted);max-width:54ch}
+.odd-media{display:grid;gap:clamp(12px,1.6vw,24px)}
+.odd-media + .odd-media{margin-top:clamp(12px,1.6vw,24px)}
+.odd-media.c2{grid-template-columns:1fr 1fr}
+.odd-media figure{margin:0;overflow:hidden;aspect-ratio:var(--ar);background:var(--tile,#E8E6E1)}
+.odd-media img,.odd-media video{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:720px){.odd-head{grid-template-columns:1fr;gap:8px}}
+@media (max-width:520px){.odd-media.c2{grid-template-columns:1fr}}

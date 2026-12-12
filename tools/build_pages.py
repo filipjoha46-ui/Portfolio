@@ -29,6 +29,7 @@ def head(title, desc, og):
     <a class="logo" href="../">Filip Johansson</a>
     <nav class="nav">
       <a href="../#work" aria-current="page">Work</a>
+      <a href="../odds.html">Odds</a>
       <a href="../about.html">About</a>
       <a href="mailto:hello@filjo.se">Contact</a>
     </nav>
@@ -582,3 +583,85 @@ _ += """  <section class="mat wrap">
 h += sec("materials", _)
 
 write("abacka.html", h + foot("celina.html", "Celina"))
+
+
+# ---------- Odds: smaller projects and studies on one page (written to the site root) ----------
+# Add a project by adding an entry to ODDS. media: ("pair", ratio, [item, item]) or ("wide", ratio, [item]);
+# item: ("img" | "video", file, alt). Images live in assets/img, videos (with a .jpg poster of the same name) in assets/video.
+ODDS = [
+    ("Cordless screwdriver", "FILJO127, a compact cordless screwdriver, modelled, rendered and animated as a short product film.",
+     [("pair", "16/9", [("video", "odd-screwdriver.mp4", "Animation of two green cordless screwdrivers on a wooden board scattered with screws"),
+                        ("img", "odd-screwdriver.jpg", "Side view render of the green and grey FILJO127 cordless screwdriver with a red trigger")])]),
+    ("Glue gun", "From a quick digital sketch to a clay model, to test how the grip feels in the hand.",
+     [("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
+                       ("img", "area-prototyping.jpg", "Hand holding a clay model of a glue gun")])]),
+    ("Unreal Engine scene", "A desert logistics site built and lit in Unreal Engine.",
+     [("wide", "16/9", [("img", "odd-unreal.jpg", "Real-time render of a warehouse with trucks in a desert landscape, with a yellow warning sign in the foreground")])]),
+    ("Mechatronic machine", "A machine modelled in SolidWorks: a laser-cut wooden frame, two screw conveyors, a delta arm and an Arduino to control it.",
+     [("wide", "1063/499", [("img", "odd-machine-side.jpg", "Side view of the machine with an inclined screw conveyor between two black end plates")]),
+      ("pair", "4/3", [("img", "odd-machine-1.jpg", "The machine from above with two blue screw conveyors and an Arduino board"),
+                       ("img", "odd-machine-2.jpg", "The machine from the other side with the yellow and green delta arm and a camera tube")])]),
+]
+
+
+def odd_item(kind, src, alt):
+    if kind == "video":
+        poster = src.rsplit(".", 1)[0] + ".jpg"
+        return (f'<figure><video data-inview muted loop playsinline preload="metadata" poster="assets/video/{poster}" aria-label="{alt}">'
+                f'<source src="assets/video/{src}" type="video/mp4"></video></figure>')
+    return f'<figure><img src="assets/img/{src}" alt="{alt}" loading="lazy"></figure>'
+
+
+def odds_page():
+    body = []
+    for name, text, media in ODDS:
+        m = "".join(f'<div class="odd-media {"c2" if kind == "pair" else "c1"}" style="--ar:{ar}">{"".join(odd_item(*it) for it in items)}</div>'
+                    for kind, ar, items in media)
+        body.append(f'  <section class="odd wrap reveal">\n    <div class="odd-head"><h2>{name}</h2><p>{text}</p></div>\n    {m}\n  </section>\n')
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Odds — Filip Johansson</title>
+<meta name="description" content="Odds: smaller projects, quick studies and side projects by industrial designer Filip Johansson.">
+<meta property="og:title" content="Odds — Filip Johansson">
+<meta property="og:image" content="assets/img/odd-screwdriver.jpg">
+{ICON}
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="odds-page">
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./">Filip Johansson</a>
+    <nav class="nav">
+      <a href="./#work">Work</a>
+      <a href="odds.html" aria-current="page">Odds</a>
+      <a href="about.html">About</a>
+      <a href="mailto:hello@filjo.se">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="odds-hero wrap reveal">
+    <h1 class="display">Odds</h1>
+    <p class="lead">Smaller projects, quick studies and things made on the side.</p>
+  </section>
+{"".join(body)}</main>
+
+<footer id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="display"><a class="contact-cta" href="mailto:hello@filjo.se">contact</a></h2>
+    <div class="foot"><span>© <span id="year">2026</span> Filip Johansson</span></div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
+"""
+
+
+with open(os.path.join(OUT, "..", "odds.html"), "w") as f:
+    f.write(odds_page())
+print("wrote odds.html")

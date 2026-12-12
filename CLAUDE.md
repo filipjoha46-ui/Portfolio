@@ -4,6 +4,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
 
 ## Structure
 - `index.html`: Work page. Hero, "Selected works" with four 4:5 project tiles (Celina, Modulix, Canur, Åbacka), "What I bring", "Areas I can help with", contact footer.
+- `odds.html`: Odds page (small projects and side work). **Generated** from the `ODDS` list in `tools/build_pages.py`; each entry has a name, short text and media ("pair" = two images/videos in one row, "wide" = one full-width image, both with a shared aspect ratio).
 - `about.html`: About page. Dark theme (`body.dark`), third-person professional text, greyscale portrait cropped to the upper body.
 - `projects/*.html`: case pages. **Generated. Do not hand-edit.** Edit `tools/build_pages.py`, then run `python3 tools/build_pages.py`.
 - `assets/style.css`: all styles. `assets/main.js`: reveal animations, reduced motion, year, back-to-top arrow (`.to-top`, shown after one screen of scrolling), and `video[data-inview]` that starts from the beginning when scrolled into view.
@@ -14,7 +15,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
 ## Design rules (agreed with Filip)
 - English, light and clean, inspired by above.se: full-bleed covers, large images, chapters with a small label on the left and the text on the right.
 - Font: Inter Tight (self-hosted). Section labels are subtle and small, with no dots or numbering.
-- Header: fixed, transparent, `mix-blend-mode: difference`. Nav shows only "Work" and "About". Logo text is just "Filip Johansson".
+- Header: fixed, transparent, `mix-blend-mode: difference`. Nav shows "Work", "Odds" and "About". Logo text is just "Filip Johansson".
 - Images line up evenly: **two images per row, same aspect ratio**, or one full-width image. No three-image rows that don't line up.
 - Project texts describe **what the project was about**. No "My role", "Team" or "I did / we did" framing, and don't name other team members or the other lamps (Nikolina, Paulina) on the Celina page.
 - Privacy: phone number (+46 72 235 02 56) is shown on the About page only, at Filip's request. No birthdate or references anywhere.
