@@ -653,9 +653,10 @@ def odds_page():
   </div>
 </header>
 <main>
-  <section class="odds-hero wrap reveal">
-    <h1 class="display">Odds</h1>
-    <p class="lead">Smaller projects, quick studies and things made on the side.</p>
+  <section class="odds-hero">
+    <h1 class="visually-hidden">Odds</h1>
+    <div class="marquee" aria-hidden="true"><div class="mq-track">{"".join('<span class="display">Odds</span>' for _ in range(12))}</div></div>
+    <div class="wrap reveal"><p class="lead">Smaller projects, quick studies and things made on the side.</p></div>
   </section>
 {"".join(body)}</main>
 

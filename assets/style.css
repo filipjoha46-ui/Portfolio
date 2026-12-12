@@ -712,3 +712,10 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .odd-media img,.odd-media video{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:720px){.odd-head{grid-template-columns:1fr;gap:8px}}
 @media (max-width:520px){.odd-media.c2{grid-template-columns:1fr}}
+
+/* Odds hero: the title runs as a marquee, moving right and wrapping round from the left */
+.odds-hero .marquee{overflow:hidden;width:100%}
+.mq-track{display:flex;width:max-content;animation:mq-right 40s linear infinite}
+.mq-track .display{flex:none;padding-right:.45em;font-size:clamp(64px,11vw,168px)}
+@keyframes mq-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.mq-track{animation:none}}
