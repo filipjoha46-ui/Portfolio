@@ -81,7 +81,7 @@ def cover_video(src, poster, alt):
 
 def video_band(src, poster, alt, cap=None):
     c = f'<p class="cap wrap">{cap}</p>' if cap else ""
-    return f'  <div class="vband reveal"><video autoplay muted loop playsinline preload="metadata" poster="../assets/video/{poster}" aria-label="{alt}"><source src="../assets/video/{src}" type="video/mp4"></video></div>{c}\n'
+    return f'  <div class="vband reveal"><video data-inview muted loop playsinline preload="auto" poster="../assets/video/{poster}" aria-label="{alt}"><source src="../assets/video/{src}" type="video/mp4"></video></div>{c}\n'
 
 
 def scrolly(src, poster, alt):

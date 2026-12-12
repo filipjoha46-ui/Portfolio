@@ -690,3 +690,10 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
   .tl-i:not(:last-child)::after{content:"";position:absolute;left:calc(42% + 30px);top:calc(50% + 4px);bottom:calc(-50% + 4px);width:1px;background:var(--line);display:none}
   .tl-t h3{margin-top:10px}
 }
+
+/* back-to-top arrow: same blend as the header, so it reads on light and dark parts */
+.to-top{position:fixed;right:var(--pad);bottom:clamp(20px,3vw,36px);z-index:100;width:48px;height:48px;border-radius:50%;border:1px solid #fff;background:transparent;color:#fff;mix-blend-mode:difference;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .35s ease,transform .35s ease,background .2s ease,color .2s ease;padding:0}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover,.to-top:focus-visible{background:#fff;color:#000;outline:none}
+@media (max-width:720px){.to-top{width:42px;height:42px}}
+@media (prefers-reduced-motion:reduce){.to-top{transition:none}}

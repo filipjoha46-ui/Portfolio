@@ -6,7 +6,7 @@ Job-search portfolio for Filip Johansson (M.Sc. Design & Product Development, Li
 - `index.html`: Work page. Hero, "Selected works" with four 4:5 project tiles (Celina, Modulix, ORIS, Åbacka), "What I bring", "Areas I can help with", contact footer.
 - `about.html`: About page. Dark theme (`body.dark`), third-person professional text, greyscale portrait cropped to the upper body.
 - `projects/*.html`: case pages. **Generated. Do not hand-edit.** Edit `tools/build_pages.py`, then run `python3 tools/build_pages.py`.
-- `assets/style.css`: all styles. `assets/main.js`: reveal animations, reduced motion, year.
+- `assets/style.css`: all styles. `assets/main.js`: reveal animations, reduced motion, year, back-to-top arrow (`.to-top`, shown after one screen of scrolling), and `video[data-inview]` that starts from the beginning when scrolled into view.
 - `assets/img/`: images (JPEG, max about 1600 px on the long side for photos). `assets/video/`: Celina exploded-view video and poster.
 - `assets/models/modulix-*.glb`: Modulix configurations for `<model-viewer>` (`assets/js/model-viewer.min.js`). Rebuild them with `python3 tools/modulix/build_models.py` (needs trimesh, pygltflib, numpy).
 - `.nojekyll` must stay.
