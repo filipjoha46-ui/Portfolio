@@ -594,7 +594,7 @@ ODDS = [
       ("pair", "16/9", [("img", "odd-screwdriver-sketch.jpg", "Inkscape sketch of the screwdriver in blue with red details and a grey grip"),
                         ("img", "odd-screwdriver.jpg", "Side view render of the green and grey FILJO127 cordless screwdriver with a red trigger")])]),
     ("Glue gun", "From a quick digital sketch to a clay model, to test how the grip feels in the hand, and on to a finished render.",
-     [("wide", "2/1", [("img", "odd-gluegun-render.jpg", "Render of a white glue gun with a dark blue trigger and cable")]),
+     [("wide", "2/1", [("img", "odd-gluegun-render.jpg", "Render of a white glue gun with a dark blue trigger and cable on a grey background")]),
       ("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
                        ("img", "area-prototyping.jpg", "Hand holding a clay model of a glue gun")])]),
     ("Tape dispenser", "A parametric tape dispenser, designed to be injection moulded in plastic at Linköping University. The dimensions can change to fit other tape rolls without changing the form.",
