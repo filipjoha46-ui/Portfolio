@@ -589,12 +589,19 @@ write("abacka.html", h + foot("celina.html", "Celina"))
 # Add a project by adding an entry to ODDS. media: ("pair", ratio, [item, item]) or ("wide", ratio, [item]);
 # item: ("img" | "video", file, alt). Images live in assets/img, videos (with a .jpg poster of the same name) in assets/video.
 ODDS = [
-    ("Cordless screwdriver", "FILJO127, a compact cordless screwdriver, modelled, rendered and animated as a short product film.",
-     [("pair", "16/9", [("video", "odd-screwdriver.mp4", "Animation of two green cordless screwdrivers on a wooden board scattered with screws"),
+    ("Cordless screwdriver", "FILJO127, a compact cordless screwdriver. It started as a vector sketch in Inkscape and was then modelled, rendered and animated as a short product film.",
+     [("wide", "16/9", [("video", "odd-screwdriver.mp4", "Animation of two green cordless screwdrivers on a wooden board scattered with screws")]),
+      ("pair", "16/9", [("img", "odd-screwdriver-sketch.jpg", "Inkscape sketch of the screwdriver in blue with red details and a grey grip"),
                         ("img", "odd-screwdriver.jpg", "Side view render of the green and grey FILJO127 cordless screwdriver with a red trigger")])]),
-    ("Glue gun", "From a quick digital sketch to a clay model, to test how the grip feels in the hand.",
-     [("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
+    ("Glue gun", "From a quick digital sketch to a clay model, to test how the grip feels in the hand, and on to a finished render.",
+     [("wide", "2/1", [("img", "odd-gluegun-render.jpg", "Render of a white glue gun with a dark blue trigger and cable")]),
+      ("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
                        ("img", "area-prototyping.jpg", "Hand holding a clay model of a glue gun")])]),
+    ("Tape dispenser", "A parametric tape dispenser, designed to be injection moulded in plastic at Linköping University. The dimensions can change to fit other tape rolls without changing the form.",
+     [("pair", "4/3", [("img", "odd-tape-1.jpg", "Render of a dark blue tape dispenser with a sloping side and an amber tape roll"),
+                       ("img", "odd-tape-2.jpg", "A wider version of the same tape dispenser holding a broad roll of tape")])]),
+    ("Familjen", "A social app for older people to keep in touch with their family. Messages, photos, calls and the calendar sit in one calm feed, without the clutter and hidden menus of apps like Instagram.",
+     [("wide", "2/1", [("img", "odd-app.jpg", "Four screens of the Familjen app: the family feed, a menu for new posts, a menu with map, calendar and settings, and a photo with a comment field")])]),
     ("Unreal Engine warehouse", "A warehouse built and lit in Unreal Engine, where forklift trucks drive along splines, lift pallets and place them on the racks.",
      [("wide", "16/9", [("img", "odd-unreal.jpg", "Real-time render of a warehouse with trucks in a desert landscape, with a yellow warning sign in the foreground")]),
       ("wide", "2/1", [("img", "odd-unreal-hall.jpg", "Inside the warehouse: red pallet racks under a steel truss roof, with forklift trucks parked by the wall")]),
