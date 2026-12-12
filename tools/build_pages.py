@@ -598,7 +598,8 @@ ODDS = [
       ("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
                        ("img", "area-prototyping.jpg", "Hand holding a clay model of a glue gun")])]),
     ("Tape dispenser", "A parametric tape dispenser, designed to be injection moulded in plastic at Linköping University. The dimensions can change to fit other tape rolls without changing the form.",
-     [("pair", "4/3", [("img", "odd-tape-1.jpg", "Render of a dark blue tape dispenser with a sloping side and an amber tape roll"),
+     [("wide", "2/1", [("img", "odd-tape-sketch.jpg", "Line drawing of the tape dispenser from the side: a sloping body, a tape roll and a flat base")]),
+      ("pair", "4/3", [("img", "odd-tape-1.jpg", "Render of a dark blue tape dispenser with a sloping side and an amber tape roll"),
                        ("img", "odd-tape-2.jpg", "A wider version of the same tape dispenser holding a broad roll of tape")])]),
     ("Familjen", "A social app for older people to keep in touch with their family. Messages, photos, calls and the calendar sit in one calm feed, without the clutter and hidden menus of apps like Instagram.",
      [("wide", "2/1", [("img", "odd-app.jpg", "Four screens of the Familjen app: the family feed, a menu for new posts, a menu with map, calendar and settings, and a photo with a comment field")])]),
@@ -610,7 +611,7 @@ ODDS = [
     ("Vaccine sphere handler", "A concept for a mobile vaccine factory that can be dropped by parachute into an outbreak area. Inside, this machine picks fragile vaccine spheres from one fast machine and hands every other sphere to two slower ones. Modelled in SolidWorks with a laser-cut frame, screw conveyors, a delta arm and Arduino control. Engineering design course, 2024.",
      [("wide", "1063/499", [("img", "odd-machine-side.jpg", "Side view of the machine with an inclined screw conveyor between two black end plates")]),
       ("pair", "4/3", [("img", "odd-machine-1.jpg", "The machine from above with two blue screw conveyors and an Arduino board"),
-                       ("img", "odd-machine-2.jpg", "The machine from the other side with the yellow and green delta arm and a camera tube")])]),
+                       ("img", "odd-machine-2.jpg", "The machine seen from above: the delta arm on the left, two blue screw conveyors and the Arduino board")])]),
 ]
 
 
