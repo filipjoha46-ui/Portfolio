@@ -606,7 +606,7 @@ ODDS = [
      [("wide", "16/9", [("img", "odd-unreal.jpg", "Real-time render of a warehouse with trucks in a desert landscape, with a yellow warning sign in the foreground")]),
       ("wide", "2/1", [("img", "odd-unreal-hall.jpg", "Inside the warehouse: red pallet racks under a steel truss roof, with forklift trucks parked by the wall")]),
       ("pair", "4/3", [("img", "odd-unreal-truck.jpg", "Render of the forklift truck model with a pale mast and forks against a plaster wall"),
-                       ("img", "odd-unreal-editor.jpg", "The Unreal Engine editor showing the spline paths the forklifts follow across the warehouse floor")])]),
+                       ("img", "odd-unreal-editor.jpg", "Unreal Engine viewport showing the spline paths the forklifts follow across the warehouse floor")])]),
     ("Mechatronic machine", "A machine modelled in SolidWorks: a laser-cut wooden frame, two screw conveyors, a delta arm and an Arduino to control it.",
      [("wide", "1063/499", [("img", "odd-machine-side.jpg", "Side view of the machine with an inclined screw conveyor between two black end plates")]),
       ("pair", "4/3", [("img", "odd-machine-1.jpg", "The machine from above with two blue screw conveyors and an Arduino board"),
