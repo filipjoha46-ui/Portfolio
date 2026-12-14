@@ -121,7 +121,7 @@ def pair(left, title, sub, body, right, rev=False):
     The tall picture always matches the height of the picture and note together."""
     r = " rev" if rev else ""
     return f"""  <section class="pair wrap{r}">
-    <div class="pair-l">{left}<div class="note reveal"><h2 class="note-t">{title}</h2><p class="note-s">{sub}</p>{body}</div></div>
+    <div class="pair-l">{left}<div class="note reveal"><h2 class="note-t">{title}</h2>{f'<p class="note-s">{sub}</p>' if sub else ""}{body}</div></div>
     <div class="pair-r">{right}</div>
   </section>
 """
@@ -311,7 +311,7 @@ _ += chapter("Three principles of light", "Ambient luminescence.",
           "<p>Lighting designer Richard Kelly describes three kinds of light: ambient luminescence, focal glow and play of brilliants. Celina is built on the first, a soft, shadowless light that fills the room, with the coloured glass glowing at its centre.</p>",
           side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"))
 _ += pair(fig("cel-mood-living.jpg", "Bright living room with wooden furniture and large windows facing a lake", "r32", cap="Scandinavian"),
-          "Moodboard", "Elegant, ambient, classic, Scandinavian, inviting",
+          "Moodboard", "",
           "<p>Five words set the tone for Celina: daylight and natural wood, the glow of handblown glass, Reijmyre's own warm colours, brushed metal against ribbed glass, and a soft light that welcomes you in.</p>",
           fig("cel-mood-blowing.jpg", "Glowing orange glass being shaped by hand at the glassworks", "r34", cap="Ambient"))
 _ += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton bag with the Reijmyre 1810 Sweden emblem", "r32", cap="Elegant"),
