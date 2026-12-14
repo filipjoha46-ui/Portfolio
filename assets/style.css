@@ -722,3 +722,5 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .odd-media figure.k2 svg{display:block;width:100%;height:100%}
 .k2-l{font:500 15px var(--font);fill:#141414;letter-spacing:.01em}
 figure video{width:100%;height:100%;object-fit:cover;display:block}
+/* Work page hero: never shorter than the big picture plus the intro line under it, so the text can't sit on the picture in short windows */
+@media (min-width:721px){.hero-red{min-height:max(100svh, calc(clamp(64px,8vw,96px) + min(34vw,560px) * 1.25 + 72px + clamp(28px,4vw,56px)))}}
