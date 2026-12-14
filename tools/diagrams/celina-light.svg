@@ -64,7 +64,7 @@
   <g font-size="21" fill="#6E6D68">
     <text x="745" y="272">Softens the source</text><text x="745" y="298">and prevents glare</text>
     <text x="745" y="492">Top cut off to let</text><text x="745" y="518">light through</text>
-    <text x="30" y="255">Soft, glare-free</text><text x="30" y="281">ambient glow</text>
+    <text x="30" y="255">Soft glow, no glare</text><text x="30" y="281">ambient light</text>
   </g>
   <text x="500" y="990" font-size="21" fill="#6E6D68" text-anchor="middle">Stronger light directed down onto the table</text>
 </svg>

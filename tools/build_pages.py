@@ -15,9 +15,9 @@ def head(title, desc, og):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} — Filip Johansson</title>
+<title>{title} | Filip Johansson</title>
 <meta name="description" content="{desc}">
-<meta property="og:title" content="{title} — Filip Johansson">
+<meta property="og:title" content="{title} | Filip Johansson">
 <meta property="og:description" content="{desc}">
 <meta property="og:image" content="../assets/img/{og}">
 {ICON}
@@ -281,9 +281,9 @@ _ += statement("Introduction", 'Existing glass, new light. <span class="mute">Tw
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk: combine glass the glassworks already makes with standard, purchased components into lighting that works technically, can be reproduced and meets today's requirements.</p>""",
     side=fig("cel-intro.jpg", "Ribbed Lina vases from Reijmyre in pink, amber, clear, blue and green glass on white shelves", "r45"))
 
-_ += chapter("Reijmyre Glasbruk", "Hand-blown glass since 1810.",
+_ += chapter("Reijmyre Glasbruk", "Handblown glass since 1810.",
           "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>")
-_ += wide("cel-reijmyre.jpg", "Hand-blown Reijmyre tealight holders in amber, pink, green, clear, blue and turquoise glass with the Reijmyre 1810 Sweden emblem")
+_ += wide("cel-reijmyre.jpg", "Handblown Reijmyre tealight holders in amber, pink, green, clear, blue and turquoise glass with the Reijmyre 1810 Sweden emblem")
 
 h += sec("project", _)
 
@@ -295,7 +295,7 @@ h += sec("problem", _)
 
 _ = ""
 _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "")
-_ += row(fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a wall-hung desk and stools", "r710"),
+_ += row(fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a desk hung on the wall and stools", "r710"),
          fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", "r710"))
 _ += wide("cel-dining.jpg", "Celina with blue inner glass above a marble café table in a grey room by a tall window", whole=True)
 
@@ -307,7 +307,7 @@ _ += chapter("Three principles of light", "Ambient luminescence.",
           side=fig("cel-principles.jpg", "Diagram of Richard Kelly's three principles of light in a living room", "r43 fit"))
 _ += pair(fig("cel-mood-living.jpg", "Bright living room with wooden furniture and large windows facing a lake", "r32", cap="Scandinavian"),
           "Moodboard", "Elegant, ambient, classic, Scandinavian, inviting",
-          "<p>Five words set the tone for Celina: daylight and natural wood, the glow of hand-blown glass, Reijmyre's own warm colours, brushed metal against ribbed glass, and a soft light that welcomes you in.</p>",
+          "<p>Five words set the tone for Celina: daylight and natural wood, the glow of handblown glass, Reijmyre's own warm colours, brushed metal against ribbed glass, and a soft light that welcomes you in.</p>",
           fig("cel-mood-blowing.jpg", "Glowing orange glass being shaped by hand at the glassworks", "r34", cap="Ambient"))
 _ += row(fig("cel-mood-reijmyre.jpg", "Amber Reijmyre bubble vase on a cotton bag with the Reijmyre 1810 Sweden emblem", "r32", cap="Elegant"),
          fig("cel-mood-brass.jpg", "Brushed brass ring against clear ribbed glass", "r32", cap="Classic"))
@@ -316,12 +316,12 @@ _ += row(fig("cel-mood-globe.jpg", "A glowing opal globe on a green wall with so
 _ += chapter("Light tests", "Measured, not guessed.",
           "<p>Already in the concept phase, light sources and glass were tested in a light lab. A luminance meter showed how bright the glass appears and when a light source starts to glare, so the choice of colour temperature, luminous flux and globe could rest on measurements instead of a quick look.</p>",
           side=fig("cel-light-test.jpg", "Measuring the light from a glowing test box with a handheld luminance meter in a dim light lab", "r34"))
-_ += pair(fig("cel-lab-grid.jpg", "Light-lab tests of light sources inside Reijmyre glass", "r43", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
+_ += pair(fig("cel-lab-grid.jpg", "Light lab tests of light sources inside Reijmyre glass", "r43", cap="Light lab: colour temperature, luminous flux, opal and filament globes, and glass structures"),
           "Process", "From light lab to floating glass",
           "<p>The light lab compared colour temperature, luminous flux, globe types and glass structures against Reijmyre's glass. Fifteen concepts followed. No.&nbsp;3 became Celina, developed in Fusion&nbsp;360 and through physical test versions.</p>",
           fig("cel-pink-test.jpg", "An early test version in pink glass hanging from its cable", "r34"))
-_ += row(fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit", cap="Concepts No.&nbsp;1–6. No.&nbsp;3 went forward"),
-         fig("cel-pink-glass.jpg", "Pink Lina glass with a water-jet cut opening for the cable and socket", "r11", cap="Water-jet cut opening in a <i>Lina</i> vase"))
+_ += row(fig("cel-sketches.jpg", "Early concept sketches No. 1 to No. 6", "r11 fit", cap="Concepts No.&nbsp;1 to 6. No.&nbsp;3 went forward"),
+         fig("cel-pink-glass.jpg", "Pink Lina glass with a waterjet cut opening for the cable and socket", "r11", cap="Waterjet cut opening in a <i>Lina</i> vase"))
 _ += row(fig("cel-proto.jpg", "Early test version of Celina with a blue inner glass", "r34", cap="Test version with a blue inner glass"),
          fig("cel-proto-hang.jpg", "Test version hanging in the workshop to judge height and proportions", "r34", cap="Hung in the workshop to judge height and proportions"))
 
@@ -332,9 +332,9 @@ h += sec("process", _)
 _ = ""
 _ += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the top cap", "r43"),
           "Production &amp; assembly", "Optimised for production, easy to assemble",
-          "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, CNC-turned aluminium parts and a hidden GX53 LED puck. The outer glass is clamped between the top cap and the lock ring, and the inner vase hangs on three 1&nbsp;mm wires held by the lock ring. A 300&nbsp;mm gravity pipe keeps the lamp straight, and a bent sheet-metal bracket fixes the GX53 to the pipe with the cable running through it, so the ceiling canopy stays small.</p>",
-          fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC-turned aluminium top cap", "r34"))
-_ += row(fig("cel-bracket.jpg", "Bent sheet-metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet-metal bracket with strain relief on the GX53 holder"),
+          "<p>Everything except the glass is standard or simple to make: existing <i>Lina</i> vases with no new moulds, CNC turned aluminium parts and a hidden GX53 LED puck. The outer glass is clamped between the top cap and the lock ring, and the inner vase hangs on three 1&nbsp;mm wires held by the lock ring. A 300&nbsp;mm gravity pipe keeps the lamp straight, and a bent sheet metal bracket fixes the GX53 to the pipe with the cable running through it, so the ceiling canopy stays small.</p>",
+          fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC turned aluminium top cap", "r34"))
+_ += row(fig("cel-bracket.jpg", "Bent sheet metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet metal bracket with strain relief on the GX53 holder"),
          fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34", cap="The assembled lamp, lit"))
 
 _ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
@@ -368,12 +368,12 @@ _ += intro("Materials for Design · 2025", "Modulix",
             ("Theme", "Inconcrete brutalism"), ("Direction", "UT&amp;NJUT, get out and enjoy")])
 _ += statement("Introduction", 'Getting people out into their gardens: <span class="mute">modular outdoor furniture for homes in Vadstena.</span>', """
       <p class="st-body">Modulix was made for a customer base in Vadstena, by lake Vättern, under the direction UT&amp;NJUT, get out and enjoy. The goal was furniture that makes it easier and more inspiring to spend time outside, and that adapts as needs change.</p>""")
-_ += wide("mod-intro.jpg", "Vadstena seen from lake Vättern: the church spire, red-roofed houses and trees along the shore under a blue sky", whole=True, cap="Photo: Unsplash.")
+_ += wide("mod-intro.jpg", "Vadstena seen from lake Vättern: the church spire, houses with red roofs and trees along the shore under a blue sky", whole=True, cap="Photo: Unsplash.")
 h += sec("project", _)
 
 _ = ""
 _ += page(statement("Problem", 'Outdoor furniture is often bulky, <span class="mute">needs a lot of care and risks rusting or breaking.</span>', """
-      <p class="st-body">The brief was a multi-material product on the theme <i>Inconcrete brutalism</i>. Most outdoor furniture is heavy to move, takes up space when it is not in use and suffers in rain and a changing climate. The new furniture had to handle all of that without being damaged, and still make it easy to get outside.</p>"""))
+      <p class="st-body">The brief was a multimaterial product on the theme <i>Inconcrete brutalism</i>. Most outdoor furniture is heavy to move, takes up space when it is not in use and suffers in rain and a changing climate. The new furniture had to handle all of that without being damaged, and still make it easy to get outside.</p>"""))
 h += sec("problem", _)
 
 _ = ""
@@ -405,8 +405,8 @@ h += sec("result", _)
 
 _ = ""
 _ += chapter("Process", "From sketch to sheet metal.",
-    "<p>The sketches moved step by step from heavy brutalist forms to a single module. Foam blocks and a sheet-metal scale model then tested proportions and joints.</p>",
-    timeline([("mod-tl-1.jpg", "Sketches of heavy, curved mesh forms", "Brutalist forms", "Heavy, mesh-like shapes taken from the theme."),
+    "<p>The sketches moved step by step from heavy brutalist forms to a single module. Foam blocks and a sheet metal scale model then tested proportions and joints.</p>",
+    timeline([("mod-tl-1.jpg", "Sketches of heavy, curved mesh forms", "Brutalist forms", "Heavy shapes, like a mesh, taken from the theme."),
               ("mod-tl-2.jpg", "Sketches of chairs folded from perforated sheet", "Perforated sheet", "Seats folded from perforated metal sheet."),
               ("mod-tl-3.jpg", "Sketches of slatted chairs and loungers", "Repeating forms", "One shape repeated to build seats and loungers."),
               ("mod-tl-4.jpg", "Sketches of soft, rounded blocks combined into a chair, a table and stools", "Rounded modules", "Soft blocks that combine into chairs and tables."),
@@ -421,15 +421,15 @@ h += sec("process", _)
 _ = ""
 _ += chapter("Technical details", "Light, dry and simple to assemble.", specs([
         ("Module", "Perforated aluminium sheet, about 8.5 kg, light enough to carry and stack"),
-        ("Production", "Cut from flat sheet, perforated and bent twice, with an inner frame of bent tube in a two-part profile"),
-        ("Clamp and feet", "Powder-coated steel with EPDM rubber, protecting both the module and the deck"),
+        ("Production", "Cut from flat sheet, perforated and bent twice, with an inner frame of bent tube in a profile of two parts"),
+        ("Clamp and feet", "Powder coated steel with EPDM rubber, protecting both the module and the deck"),
         ("Mounting", "Modules join through the side walls with one clamp, simple to mount and take apart"),
-        ("Cushions", "Polyester mesh with quick-dry foam and a cover in solution-dyed polyester")]),
+        ("Cushions", "Polyester mesh with quick drying foam and a cover in solution dyed polyester")]),
     cols([("Easy to store and use", "The modules stack, so the furniture takes little space when it is not in use."),
-          ("Dries fast", "Perforated aluminium and quick-dry foam let rain run straight through."),
-          ("Durable and maintenance-free", "Aluminium modules, powder-coated steel clamps with EPDM rubber and covers in solution-dyed polyester."),
+          ("Dries fast", "Perforated aluminium and quick drying foam let rain run straight through."),
+          ("Durable and free of maintenance", "Aluminium modules, powder coated steel clamps with EPDM rubber and covers in solution dyed polyester."),
           ("Flexible and adaptable", "One module, joined with simple clamps, becomes a chair, sofa, table or sun lounger.")], numbered=True) +
-    media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a two-part profile; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
+    media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a profile of two parts; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
     media("", fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r169 fit")),
     side=fig("mod-clamp.jpg", "Clamp joining two modules", "r45"))
 h += sec("technical details", _)
@@ -461,7 +461,7 @@ h += sec("problem", _)
 
 _ = ""
 _ += statement("", 'Three products, one design language: <span class="mute">calm, soft volumes broken by precise horizontal grooves.</span>', "",
-    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="<b>S1</b> Compact speaker. Shares its organic, pebble-like form with the headphones."),
+    media("c2", fig("oris-s1.jpg", "S1 compact speaker with horizontal grooves", "r45", cap="<b>S1</b> Compact speaker. Shares the organic pebble shape of the headphones."),
           fig("oris-s2.jpg", "S2 home speaker with horizontal grooves", "r45", cap="<b>S2</b> Home speaker. Shares the horizontal grooves with S1.")),
     side=fig("oris-s3.jpg", "S3 headphones on their aluminium stand", "r45", cap="<b>S3</b> Headphones with a solar cell in the headband."))
 _ += wide("oris-family.jpg", "The Canur family: S1, S3 and S2 side by side", whole=True)
@@ -471,11 +471,11 @@ _ = ""
 _ += statement("Process", 'It started with the earcup. <span class="mute">Its side profile was drawn again and again before the rest of the headphones followed.</span>', """
       <p class="st-body">The first concepts were drawn as side views to find a cup that is comfortable to wear and easy to recognise: from a soft, tilted pebble, to a rounder square, to a larger oval. From there the work moved into 3D, where cup, yoke and headband were developed together, one step at a time, towards the final S3.</p>""",
     media("dxf-side", dxffig("oris-earcup.svg") + '<div class="dxf-keys k3"><span>#1</span><span>#2</span><span>#3</span></div>'))
-_ += row(fig("oris-c1.jpg", "Concept 1 in 3D: a double-rail headband with a fork above each pebble-shaped earcup", "r45", cap="<b>Concept 1</b> A double-rail band and a fork that holds a soft, pebble-shaped cup."),
-         fig("oris-c2.jpg", "Concept 2 in 3D: the same double-rail band with squarer earcups", "r45", cap="<b>Concept 2</b> The same band and fork with a squarer, flatter cup."))
+_ += row(fig("oris-c1.jpg", "Concept 1 in 3D: a double rail headband with a fork above each earcup, shaped like a pebble", "r45", cap="<b>Concept 1</b> A double rail band and a fork that holds a soft cup shaped like a pebble."),
+         fig("oris-c2.jpg", "Concept 2 in 3D: the same double rail band with squarer earcups", "r45", cap="<b>Concept 2</b> The same band and fork with a squarer, flatter cup."))
 _ += row(fig("oris-c3.jpg", "Concept 3 in 3D: a single earcup with a black cushion and a frame wrapping its edge", "r45", cap="<b>Concept 3</b> The cup grows and tilts, and a frame wraps around its edge."),
-         fig("oris-c4.jpg", "Concept 4 in 3D: complete headphones with a black padded band, slim stems and sage-green earcups", "r45", cap="<b>Concept 4</b> A complete pair: padded band, slim stems and fuller cups."))
-_ += row(fig("oris-c5.jpg", "Concept 5 in 3D: headphones with sage-green earcups fitted on a white mannequin head", "r169", cap="<b>Concept 5</b> Tried on a head to check size and proportions."), cls="c1")
+         fig("oris-c4.jpg", "Concept 4 in 3D: complete headphones with a black padded band, slim stems and sage green earcups", "r45", cap="<b>Concept 4</b> A complete pair: padded band, slim stems and fuller cups."))
+_ += row(fig("oris-c5.jpg", "Concept 5 in 3D: headphones with sage green earcups fitted on a white mannequin head", "r169", cap="<b>Concept 5</b> Tried on a head to check size and proportions."), cls="c1")
 h += sec("process", _)
 
 
@@ -510,11 +510,11 @@ h += sec("energy", _)
 
 _ = ""
 _ += '  <div class="fp-band">\n'
-_ += statement("Footprint", 'About 30 % lower climate footprint <span class="mute">than typical over-ear headphones, before they are even switched on.</span>', """
-      <div class="facts-row"><div class="good">&minus;30 %<small>Cradle-to-gate CO&#8322;e</small></div><div>5.25 kg<small>CO&#8322;e per S3</small></div><div class="good">&minus;2.2 kg<small>Per pair produced</small></div></div>""",
+_ += statement("Footprint", 'About 30 % lower climate footprint <span class="mute">than typical over ear headphones, before they are even switched on.</span>', """
+      <div class="facts-row"><div class="good">&minus;30 %<small>Cradle to gate CO&#8322;e</small></div><div>5.25 kg<small>CO&#8322;e per S3</small></div><div class="good">&minus;2.2 kg<small>Per pair produced</small></div></div>""",
     """    <div class="fp-props reveal"><p class="fp-title">Where the footprint comes from, Canur S3</p><div class="fp-stack"><i class="s0" style="width:42%" title="Electronics and solar cell 42 %"></i><i class="s1" style="width:23%" title="Manufacturing &amp; logistics 23 %"></i><i class="s2" style="width:21%" title="Aluminium 21 %"></i><i class="s3" style="width:6%" title="Textile and foam 6 %"></i><i class="s4" style="width:4%" title="Polymers 4 %"></i><i class="s5" style="width:4%" title="Battery 4 %"></i></div><dl><div><dt><span class="sw s0"></span>Electronics and solar cell</dt><dd>42 %</dd></div><div><dt><span class="sw s1"></span>Manufacturing &amp; logistics</dt><dd>23 %</dd></div><div><dt><span class="sw s2"></span>Aluminium</dt><dd>21 %</dd></div><div><dt><span class="sw s3"></span>Textile and foam</dt><dd>6 %</dd></div><div><dt><span class="sw s4"></span>Polymers</dt><dd>4 %</dd></div><div><dt><span class="sw s5"></span>Battery</dt><dd>4 %</dd></div></dl></div>
     <p class="fp-title">Material highlights</p>
-    <div class="fp-cards reveal"><div class="fp-card"><div class="swatch alu"></div><h3>Recycled aluminium</h3><p>Ear cups and stand in recycled aluminium, which takes around 5 % of the energy of new aluminium and can be recycled again and again.</p></div><div class="fp-card"><div class="swatch mesh"></div><h3>Recycled mesh textile</h3><p>Headband and ear cushions in a mesh woven from recycled PET. The cushions are removable, so they can be washed or replaced.</p></div><div class="fp-card"><div class="swatch cell"></div><h3>Printed solar cell</h3><p>Epishine's organic cell is printed in a thin roll-to-roll process and replaces part of the battery the headphones would otherwise need.</p></div></div>
+    <div class="fp-cards reveal"><div class="fp-card"><div class="swatch alu"></div><h3>Recycled aluminium</h3><p>Ear cups and stand in recycled aluminium, which takes around 5 % of the energy of new aluminium and can be recycled again and again.</p></div><div class="fp-card"><div class="swatch mesh"></div><h3>Recycled mesh textile</h3><p>Headband and ear cushions in a mesh woven from recycled PET. The cushions are removable, so they can be washed or replaced.</p></div><div class="fp-card"><div class="swatch cell"></div><h3>Printed solar cell</h3><p>Epishine's organic cell is printed in a thin roll to roll process and replaces part of the battery the headphones would otherwise need.</p></div></div>
 """ + cols([("Use phase", "Light tops up the battery, so the headphones are charged less often, and the battery works through fewer cycles over its life."),
             ("End of life", "Cushions, headband and battery can be replaced instead of the whole product, and the aluminium can be recycled.")]))
 _ += "  </div>\n"
@@ -522,11 +522,11 @@ h += sec("footprint", _)
 
 write("oris.html", h + foot("abacka.html", "Åbacka"))
 
-h = head("Åbacka", "Åbacka, site-specific outdoor furniture by Stångån in Linköping. Linköping University 2024.", "card-abacka.jpg")
+h = head("Åbacka", "Åbacka, outdoor furniture made for its site by Stångån in Linköping. Linköping University 2024.", "card-abacka.jpg")
 h += cover("aba-hero-wide.jpg", "Åbacka deck, slatted loungers and pergola by the river", "50% 60%")
 _ = ""
 _ += intro("Course project · Year 1 · 2024", "Åbacka",
-           "Site-specific outdoor furniture, with form, function and material taken from the place itself.",
+           "Outdoor furniture made for its site, with form, function and material taken from the place itself.",
            [("Year", "2024"), ("Context", "Year 1, Linköping University"),
             ("Location", "Stångån by Drottningbron, Linköping")])
 _ += statement("Introduction", 'Outdoor furniture for one place: <span class="mute">the riverbank along Stångån in Linköping.</span>', """
@@ -540,14 +540,14 @@ _ += page(statement("Problem", 'How could the riverbank along Stångån become a
 h += sec("problem", _)
 
 _ = ""
-_ += statement("Result", 'A tree-like pergola <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "")
+_ += statement("Result", 'A pergola like a tree <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "")
 _ += wide("aba-sheet.jpg", "Åbacka presentation sheet: a map of Stångån by Drottningbron and a render of the deck, the two slatted sofas and the steel pergola by the river", whole=True)
 _ += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
     "",
     side=svgfig("abacka-meeting.svg", "r32 fit"))
 _ += wide("aba-sofa-render.jpg", "Render of an Åbacka sofa: cream slats curving up into a backrest along one side, on a yellow base", whole=True)
-_ += statement("The sofa", 'One profile, two ways to sit. <span class="mute">The backrest sits off-centre, with a short, upright seat on one side and a long, reclined seat on the other.</span>', "",
+_ += statement("The sofa", 'One profile, two ways to sit. <span class="mute">The backrest sits off centre, with a short, upright seat on one side and a long, reclined seat on the other.</span>', "",
     media("dxf-side", dxffig("abacka-side.svg") + '<div class="dxf-keys"><span>Short side: upright</span><span>Long side: reclined</span></div>') +
     media("c2 dxf-pair", dxffig("abacka-front.svg", "3/2"), dxffig("abacka-top.svg", "3/2"), cap="Front view and plan view.") +
     cols([("Short side", "A steep back and a shallow seat for sitting up straight, talking and watching people pass."),
@@ -564,7 +564,7 @@ _ += statement("", 'Repetition as a method: <span class="mute">simple discs and 
       <p class="st-body">Quick models in cardboard and foam explored rhythm, curves and height. Studying the surroundings meant the area was designed for this exact place, making use of what the site itself offers.</p>""",
         media("c2", fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"), fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34"), cap="From loose experiments to cut sections.") +
     media("c2", fig("aba-proc-4.jpg", "Assembling the model base", "r34"), fig("aba-model-1.jpg", "Finished model", "r34"), cap="Assembling the base, and the finished model."),
-    side=fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "r43"))
+    side=fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wavelike forms on the workshop table", "r43"))
 h += sec("process", _)
 
 _ = ""
@@ -574,7 +574,7 @@ _ += """  <section class="mat wrap">
     <p class="mat-body reveal">The form comes from how it is produced: cut slats stacked into seats, and steel leaves forming the pergola. No part is repeated anywhere else, which makes the place unique and built to last.</p>
     <div class="mat-cards reveal">
       <div class="mat-card"><figure class="r32"><img src="../assets/img/aba-mat-quartz.jpg" alt="The sofa's cream slats in quartz composite, stepping down towards the end" loading="lazy"></figure>
-        <h3>Quartz composite slats</h3><p>Stone-hard and non-porous, so it doesn't rot, splinter or soak up water. The seats dry quickly after rain, need no oiling and stand up to sun, frost and the wear of a public place. Each slat is cut to its own profile.</p></div>
+        <h3>Quartz composite slats</h3><p>Hard as stone and nonporous, so it doesn't rot, splinter or soak up water. The seats dry quickly after rain, need no oiling and stand up to sun, frost and the wear of a public place. Each slat is cut to its own profile.</p></div>
       <div class="mat-card"><figure class="r32"><img src="../assets/img/aba-mat-steel.jpg" alt="The pergola's branching steel leaves reaching out over the path" loading="lazy"></figure>
         <h3>Robust steel leaves</h3><p>Steel carries long, slender branches on few supports, so the pergola can reach out over the path like a tree and give shade and shelter. It invites people in from the path and ties it to the social area. Rising straight up at the base, it is hard to climb, making the place safe and social for everyone.</p></div>
     </div>
@@ -597,14 +597,14 @@ ODDS = [
      [("wide", "2/1", [("img", "odd-gluegun-render.jpg", "Render of a white glue gun with a dark blue trigger and cable on a grey background")]),
       ("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
                        ("img", "area-prototyping.jpg", "Hand holding a clay model of a glue gun")])]),
-    ("Tape dispenser", "A new take on the classic tape dispenser, with a silhouette inspired by the peaks of the Karakoram range. A functional design made to be injection moulded in a single mould for large-scale production.",
+    ("Tape dispenser", "A new take on the classic tape dispenser, with a silhouette inspired by the peaks of the Karakoram range. A functional design made to be injection moulded in a single mould for large scale production.",
      [("wide", "3/2", [("k2", "", "The ridge of K2 and its smaller neighbour in the Karakoram, traced as a line that turns into the side profile of the tape dispenser")]),
       ("pair", "4/3", [("img", "odd-tape-1.jpg", "Side view render of the dark blue tape dispenser with its sloping body, amber tape roll and ORIAM logo"),
                        ("img", "odd-tape-2.jpg", "The tape dispenser straight from above, with the tape roll on its axle and the tape running out to the cutter")])]),
-    ("Familjen", "A social app for older people to keep in touch with their family. Messages, photos, calls and the calendar sit in one calm feed, without the clutter and hidden menus of apps like Instagram.",
+    ("Familjen", "A social app for older people to keep in touch with their family. Messages, photos, calls and the calendar sit in one calm feed, without the clutter and hidden menus of today’s social media platforms.",
      [("wide", "2/1", [("img", "odd-app.jpg", "Four screens of the Familjen app: the family feed, a menu for new posts, a menu with map, calendar and settings, and a photo with a comment field")])]),
-    ("Unreal Engine warehouse", "A landscape and warehouse built in Unreal Engine to show the possibilities of self-driving warehouses in the future. Using splines and programming, it became a working system that updates in real time.",
-     [("wide", "16/9", [("img", "odd-unreal.jpg", "Real-time render of a warehouse with trucks in a desert landscape, with a yellow warning sign in the foreground")]),
+    ("Unreal Engine warehouse", "A landscape and warehouse built in Unreal Engine to show the possibilities of self driving warehouses in the future. Using splines and programming, it became a working system that updates in real time.",
+     [("wide", "16/9", [("img", "odd-unreal.jpg", "Real time render of a warehouse with trucks in a desert landscape, with a yellow warning sign in the foreground")]),
       ("wide", "2/1", [("img", "odd-unreal-hall.jpg", "Inside the warehouse: red pallet racks under a steel truss roof, with forklift trucks parked by the wall")]),
       ("pair", "4/3", [("img", "odd-unreal-truck.jpg", "Render of the forklift truck model with a pale mast and forks against a plaster wall"),
                        ("img", "odd-unreal-editor.jpg", "Unreal Engine viewport showing the spline paths the forklifts follow across the warehouse floor")])]),
@@ -666,9 +666,9 @@ def odds_page():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Odds — Filip Johansson</title>
+<title>Odds | Filip Johansson</title>
 <meta name="description" content="Odds: smaller projects, quick studies and side projects by industrial designer Filip Johansson.">
-<meta property="og:title" content="Odds — Filip Johansson">
+<meta property="og:title" content="Odds | Filip Johansson">
 <meta property="og:image" content="assets/img/odd-screwdriver.jpg">
 {ICON}
 <link rel="stylesheet" href="assets/style.css">
