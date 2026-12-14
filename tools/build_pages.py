@@ -290,6 +290,7 @@ h += sec("project", _)
 _ = ""
 _ += page(statement("Problem", 'Beautiful glass, <span class="mute">but not made for light.</span>', """
       <p class="st-body">Reijmyre's saturated colours are the reason people buy the glass, yet the same qualities work against a lamp. Coloured glass tints all the light that passes through it, so a lamp that tries to light a whole room through it ends up casting the room in one colour. Glass is not solid like a shade either: a bulb seen through it glares, so the light source has to be hidden and diffused.</p>
+      <p class="st-body">There is a business side too. Making a glass vase is costly, sales may go down, and handblown pieces whose dimensions are not good enough often end up in the trash. A product that gives these second grade vases a use improves the margins and is better for the environment.</p>
       <p class="st-body">On top of that, every piece is blown by hand and no two are exactly alike in thickness or shape. The challenge was to turn existing <i>Lina</i> vases into a ceiling lamp that lifts the colours of the glass, gives a soft and comfortable light, and can still be assembled and reproduced reliably from pieces that vary.</p>"""))
 h += sec("problem", _)
 
