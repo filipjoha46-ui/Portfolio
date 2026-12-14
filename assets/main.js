@@ -123,3 +123,18 @@
   },{threshold:.5});
   vids.forEach(function(v){v.pause(); io.observe(v);});
 })();
+
+/* svg[data-morph]: SMIL timeline that plays from the start each time it scrolls into view */
+(function(){
+  var els=document.querySelectorAll('svg[data-morph]'); if(!els.length) return;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  els.forEach(function(s){ try{ s.pauseAnimations(); s.setCurrentTime(reduce?20:0); }catch(e){} });
+  if(reduce||!('IntersectionObserver' in window)){ els.forEach(function(s){try{s.setCurrentTime(20);}catch(e){}}); return; }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){var s=en.target;
+      if(en.isIntersecting){ try{s.setCurrentTime(0); s.unpauseAnimations();}catch(e){} }
+      else { try{s.pauseAnimations();}catch(e){} }
+    });
+  },{threshold:.5});
+  els.forEach(function(s){io.observe(s);});
+})();

@@ -597,8 +597,8 @@ ODDS = [
      [("wide", "2/1", [("img", "odd-gluegun-render.jpg", "Render of a white glue gun with a dark blue trigger and cable on a grey background")]),
       ("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
                        ("img", "area-prototyping.jpg", "Hand holding a clay model of a glue gun")])]),
-    ("Tape dispenser", "A new take on the classic tape dispenser: a functional design made to be injection moulded in a single mould for large-scale production.",
-     [("wide", "2/1", [("img", "odd-tape-sketch.jpg", "Line drawing of the tape dispenser from the side: a sloping body, a tape roll and a flat base")]),
+    ("Tape dispenser", "A new take on the classic tape dispenser, with a silhouette inspired by the peaks of the Karakoram range. A functional design made to be injection moulded in a single mould for large-scale production.",
+     [("wide", "3/2", [("k2", "", "The ridge of K2 and its smaller neighbour in the Karakoram, traced as a line that turns into the side profile of the tape dispenser")]),
       ("pair", "4/3", [("img", "odd-tape-1.jpg", "Side view render of the dark blue tape dispenser with its sloping body, amber tape roll and ORIAM logo"),
                        ("img", "odd-tape-2.jpg", "The tape dispenser straight from above, with the tape roll on its axle and the tape running out to the cutter")])]),
     ("Familjen", "A social app for older people to keep in touch with their family. Messages, photos, calls and the calendar sit in one calm feed, without the clutter and hidden menus of apps like Instagram.",
@@ -615,7 +615,39 @@ ODDS = [
 ]
 
 
+# K2 -> tape dispenser: the ridge of the two peaks is drawn on the photo, then the same line
+# morphs into the dispenser's side profile (traced from Filip's Inkscape drawing, scaled 4.3x).
+K2_RIDGE = [(0,240),(62,190),(150,263),(200,258),(275,175),(375,90),(470,12),(560,85),(650,129),(750,192),(860,310),(900,320)]
+_T = lambda x, y: (round(207 + (x - 44.3) * 3.6), round(515 - (169 - y) * 3.6))   # Inkscape mm -> svg units
+K2_TAPE = [_T(44.3,169),_T(44.3,116.7),_T(53.5,116.7),_T(81.6,140.5),_T(110,126.1),_T(140,111),_T(179.1,91.3),_T(179.1,110),_T(179.1,140),_T(179.1,169),_T(110,169),_T(44.3,169)]
+
+def k2_morph(alt):
+    d = lambda pts: "M" + " L".join(f"{x},{y}" for x, y in pts)
+    ridge, tape = d(K2_RIDGE), d(K2_TAPE)
+    a = lambda attr, frm, to, beg, dur, extra="": (f'<animate attributeName="{attr}" from="{frm}" to="{to}" begin="{beg}s" dur="{dur}s" '
+                                                  f'fill="freeze" calcMode="spline" keySplines=".45 0 .2 1" keyTimes="0;1"{extra}/>')
+    det = 'fill="none" stroke="#141414" stroke-width="2.4" opacity="0"'
+    rx, ry = _T(143.0, 116.1); b0, b1 = _T(44.3, 159.2), _T(179.1, 159.2); t0, t1 = _T(44.3, 116.2), _T(113, 116.2)
+    s1, s2 = _T(44.3, 159.2), _T(179.1, 91.3); m = (s2[1] - s1[1]) / (s2[0] - s1[0])
+    cx1, cy1, cx2, cy2 = 0, round(s1[1] - m * s1[0]), 900, round(s1[1] + m * (900 - s1[0]))
+    fade = a("opacity", 0, 1, 4.6, .9)
+    return (f'<figure class="k2"><svg data-morph viewBox="0 0 900 600" role="img" aria-label="{alt}">'
+            f'<defs><clipPath id="k2-above"><polygon points="0,0 900,0 {cx2},{cy2} {cx1},{cy1}"/></clipPath></defs>'
+            '<rect width="900" height="600" fill="#ECEBE7"/>'
+            f'<image href="assets/img/odd-k2.jpg" width="900" height="600" preserveAspectRatio="xMidYMid slice">{a("opacity",1,0,2.6,2.0)}</image>'
+            f'<path d="{ridge}" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">'
+            f'{a("stroke-dashoffset",1,0,.3,2.0)}<set attributeName="stroke-dasharray" to="none" begin="2.4s" fill="freeze"/>{a("d",ridge,tape,2.6,2.0)}{a("stroke","#ffffff","#141414",2.6,2.0)}{a("stroke-width",3,2.4,2.6,2.0)}</path>'
+            f'<g clip-path="url(#k2-above)"><circle cx="{rx}" cy="{ry}" r="108" {det}>{fade}</circle><circle cx="{rx}" cy="{ry}" r="65" {det}>{fade}</circle>'
+            f'<circle cx="{rx}" cy="{ry}" r="47" {det}>{fade}</circle></g>'
+            f'<path d="M{b0[0]},{b0[1]} L{b1[0]},{b1[1]} M{t0[0]},{t0[1]} L{t1[0]},{t1[1]}" {det}>{fade}</path>'
+            f'<text x="36" y="52" class="k2-l" fill="#fff" style="fill:#fff">{a("opacity",1,0,2.6,1.2)}K2, Karakoram</text>'
+            f'<text x="36" y="52" class="k2-l" opacity="0">{fade}Tape dispenser</text>'
+            '</svg></figure>')
+
+
 def odd_item(kind, src, alt):
+    if kind == "k2":
+        return k2_morph(alt)
     if kind == "video":
         poster = src.rsplit(".", 1)[0] + ".jpg"
         return (f'<figure><video data-inview muted loop playsinline preload="metadata" poster="assets/video/{poster}" aria-label="{alt}">'
