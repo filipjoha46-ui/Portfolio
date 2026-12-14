@@ -561,7 +561,7 @@ _ += statement("Process", 'It started on site: <span class="mute">how people mov
     media("c2", fig("aba-site-1.jpg", "The path along Stångån", "r43"), fig("aba-site-2.jpg", "People walking along the riverbank", "r43"), cap="The path along Stångån, and the slope down to the water."),
     side=svgfig("abacka-map.svg", "r45 fit"))
 _ += statement("", 'Repetition as a method: <span class="mute">simple discs and slices, cut and stacked, to find how the riverbank could become a place to sit.</span>', """
-      <p class="st-body">Quick models in cardboard and foam explored rhythm, curves and height. The final model was built the same way as the full-scale furniture: from stacked, individually cut sections.</p>""",
+      <p class="st-body">Quick models in cardboard and foam explored rhythm, curves and height. Studying the surroundings meant the area was designed for this exact place, making use of what the site itself offers.</p>""",
         media("c2", fig("aba-proc-3.jpg", "Cutting sections for the model", "r34"), fig("aba-proc-1.jpg", "Model parts on the workshop table", "r34"), cap="From loose experiments to cut sections.") +
     media("c2", fig("aba-proc-4.jpg", "Assembling the model base", "r34"), fig("aba-model-1.jpg", "Finished model", "r34"), cap="Assembling the base, and the finished model."),
     side=fig("aba-discs.jpg", "Cardboard and foam discs glued into flowing, wave-like forms on the workshop table", "r43"))
