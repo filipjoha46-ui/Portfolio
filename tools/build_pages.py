@@ -541,7 +541,8 @@ _ += page(statement("Problem", 'How could the riverbank along Stångån in Link�
 h += sec("problem", _)
 
 _ = ""
-_ += statement("Result", 'A pergola like a tree <span class="mute">connects the path with the meeting place and gives shade and shelter.</span>', "")
+_ += statement("Result", 'A pergola like a tree <span class="mute">connects the path with the seating area and invites people down to the water.</span>', """
+      <p class="st-body">It gives a new way of enjoying the area, with many different experiences along the riverbank.</p>""")
 _ += wide("aba-sheet.jpg", "Åbacka presentation sheet: a map of Stångån by Drottningbron and a render of the deck, the two slatted sofas and the steel pergola by the river", whole=True)
 _ += statement("Meeting place", 'Two sofas with seats back to back, <span class="mute">so different groups can share the same place.</span>', """
       <p class="st-body">Some sit facing the path and the people walking by, others face the water. A passage between the sofas leads down to the river, where there is room to sit right at the edge of the deck.</p>""",
