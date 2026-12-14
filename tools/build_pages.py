@@ -157,7 +157,7 @@ def sec(label, html):
     if m:
         return html[:m.end()] + f'<p class="label sec-l">{name}</p>' + html[m.end():]
     if 'class="note reveal">' in head_part:
-        return html.replace('class="note reveal">', f'class="note reveal"><p class="label note-l">{name}</p>', 1)
+        return html.replace('<div class="pair-l">', f'<p class="label pair-lab">{name}</p><div class="pair-l">', 1)
     if html.lstrip().startswith('<div class="wrap"><p class="quote'):
         return html.replace('<div class="wrap"><p class="quote', f'<div class="wrap"><p class="label quote-l">{name}</p><p class="quote', 1)
     return f'  <div class="wrap"><p class="label quote-l">{name}</p></div>\n' + html

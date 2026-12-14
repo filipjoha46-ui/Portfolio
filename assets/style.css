@@ -722,3 +722,13 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 .odd-media figure.k2 svg{display:block;width:100%;height:100%}
 .k2-l{font:500 15px var(--font);fill:#141414;letter-spacing:.01em}
 figure video{width:100%;height:100%;object-fit:cover;display:block}
+/* project pages: section labels written vertically in the left margin, like "selected works" on the Work page */
+.chapter-text{position:relative}
+.chapter-text .sec-l{position:absolute;top:0;left:calc(max(var(--pad) / 2, var(--pad) - 22px) - var(--pad));transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:13px;letter-spacing:.02em;color:var(--muted);white-space:nowrap;margin:0}
+.mat > .label{position:absolute;top:calc(clamp(64px,9vw,136px) + 18px);left:max(var(--pad) / 2, var(--pad) - 22px);transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:13px;letter-spacing:.02em;white-space:nowrap;margin:0}
+@media (max-width:720px){.chapter-text .sec-l,.mat > .label{font-size:10px}}
+.pair{position:relative}
+.pair-lab,.calc-band .label{position:absolute;top:0;left:max(var(--pad) / 2, var(--pad) - 22px);transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:13px;letter-spacing:.02em;white-space:nowrap;margin:0}
+.calc-band .label{display:block}
+@media (max-width:720px){.pair-lab,.calc-band .label{font-size:10px}}
+.calc-band .label{top:18px}
