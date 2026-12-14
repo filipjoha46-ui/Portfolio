@@ -599,7 +599,7 @@ ODDS = [
                        ("img", "area-prototyping.jpg", "Hand holding a clay model of a glue gun")])]),
     ("Tape dispenser", "A parametric tape dispenser, designed to be injection moulded in plastic at Linköping University. The dimensions can change to fit other tape rolls without changing the form.",
      [("wide", "2/1", [("img", "odd-tape-sketch.jpg", "Line drawing of the tape dispenser from the side: a sloping body, a tape roll and a flat base")]),
-      ("pair", "4/3", [("img", "odd-tape-1.jpg", "Render of a dark blue tape dispenser with a sloping side and an amber tape roll"),
+      ("pair", "4/3", [("img", "odd-tape-1.jpg", "Side view render of the dark blue tape dispenser with its sloping body, amber tape roll and ORIAM logo"),
                        ("img", "odd-tape-2.jpg", "The tape dispenser straight from above, with the tape roll on its axle and the tape running out to the cutter")])]),
     ("Familjen", "A social app for older people to keep in touch with their family. Messages, photos, calls and the calendar sit in one calm feed, without the clutter and hidden menus of apps like Instagram.",
      [("wide", "2/1", [("img", "odd-app.jpg", "Four screens of the Familjen app: the family feed, a menu for new posts, a menu with map, calendar and settings, and a photo with a comment field")])]),
