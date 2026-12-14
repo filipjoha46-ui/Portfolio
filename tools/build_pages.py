@@ -341,6 +341,9 @@ _ += pair(fig("cel-wiring.jpg", "Fitting the bracket and GX53 holder into the to
           fig("cel-pipe.jpg", "The gravity pipe mounted in the CNC turned aluminium top cap", "r34"))
 _ += row(fig("cel-bracket.jpg", "Bent sheet metal bracket with strain relief mounted on the GX53 holder", "r34", cap="Sheet metal bracket with strain relief on the GX53 holder"),
          fig("cel-lit.jpg", "The assembled lamp lit, with the blue inner glass glowing inside the ribbed outer glass", "r34", cap="The assembled lamp, lit"))
+_ += chapter("", "One bracket, several jobs.",
+          "<p>The mounting bracket was developed to serve several purposes at once and to keep the top part of the lamp as low as possible. Bent from a single sheet of metal, it is easy to produce and can only be fitted in one position. It connects directly to the gravity pipe and then works as the cable stop and holder for the GX53 mount.</p>",
+          side=fig("cel-bracket-cad.jpg", "CAD model of the bent sheet metal mounting bracket with its centre hole for the gravity pipe and the tab for the cable", "r11"))
 
 _ += video_band("celina-exploded.mp4", "celina-exploded.jpg", "Animated exploded view of Celina and its components")
 
