@@ -185,6 +185,10 @@ def fig(src, alt, cls="r45", cap=None):
     return f'<div class="figwrap">{f}<p class="cap">{cap}</p></div>' if cap else f
 
 
+def vfig(src, poster, alt, cls="r169"):
+    return f'<figure class="{cls}"><video data-inview muted loop playsinline preload="metadata" poster="../assets/video/{poster}" aria-label="{alt}"><source src="../assets/video/{src}" type="video/mp4"></video></figure>'
+
+
 def ph(title, text, cls="r45"):
     return f'<div class="ph {cls}"><b>Placeholder · {title}</b>{text}</div>'
 
@@ -431,6 +435,7 @@ _ += chapter("Technical details", "Light, dry and simple to assemble.", specs([
           ("Durable and free of maintenance", "Aluminium modules, powder coated steel clamps with EPDM rubber and covers in solution dyed polyester."),
           ("Flexible and adaptable", "One module, joined with simple clamps, becomes a chair, sofa, table or sun lounger.")], numbered=True) +
     media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a profile of two parts; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
+    media("", vfig("mod-clamp-seq.mp4", "mod-clamp-seq.jpg", "Section view of the clamp: the wing nut turns and pulls the two module tubes together"), cap="One wing nut pulls the two jaws together and locks the modules side by side.") +
     media("", fig("mod-cad.jpg", "CAD model of a single Modulix module with its perforated sheet and tube frame", "r169 fit")),
     side=fig("mod-clamp.jpg", "Clamp joining two modules", "r45"))
 h += sec("technical details", _)
