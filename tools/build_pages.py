@@ -435,7 +435,7 @@ _ += chapter("Technical details", "Light, dry and simple to assemble.", specs([
           ("Durable and free of maintenance", "Aluminium modules, powder coated steel clamps with EPDM rubber and covers in solution dyed polyester."),
           ("Flexible and adaptable", "One module, joined with simple clamps, becomes a chair, sofa, table or sun lounger.")], numbered=True) +
     media("", fig("mod-production.jpg", "Production steps: flat sheet, perforated, bent twice, with bent tube frames in a profile of two parts; and the clamp joining two modules", "fit"), cap="Production from flat sheet to module, and the clamp that joins modules.") +
-    media("", vfig("mod-clamp-seq.mp4", "mod-clamp-seq.jpg", "Section view of the clamp: the wing nut turns on the M12 bolt and pulls the two module tubes together"), cap="A wing nut on an M12 bolt pulls the two jaws together and locks the modules side by side."),
+    media("", vfig("mod-clamp-seq.mp4", "mod-clamp-seq.jpg", "Section view of the clamp: the wing nut turns on the M12 bolt and pulls the two module tubes together"), cap="A clamp pulls the two jaws together and locks the modules side by side with an easy to use handle."),
     side=fig("mod-clamp.jpg", "Clamp joining two modules", "r45"))
 h += sec("technical details", _)
 
