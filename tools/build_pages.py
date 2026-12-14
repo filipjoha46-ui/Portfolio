@@ -537,7 +537,7 @@ _ += statement("Introduction", 'Outdoor furniture for one place: <span class="mu
 h += sec("project", _)
 
 _ = ""
-_ += page(statement("Problem", 'How could the riverbank along Stångån become a place to sit, <span class="mute">not just a path people walk past?</span>', ""))
+_ += page(statement("Problem", 'How could the riverbank along Stångån in Linköping become a place to sit, <span class="mute">not just a path people walk past?</span>', ""))
 h += sec("problem", _)
 
 _ = ""
