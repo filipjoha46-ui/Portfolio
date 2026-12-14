@@ -285,7 +285,7 @@ _ += statement("Introduction", 'Existing glass, new light. <span class="mute">Tw
       <p class="st-body">A bachelor's thesis for Reijmyre Glasbruk: combine glass the glassworks already makes with standard, purchased components into lighting that works technically, can be reproduced and meets today's requirements.</p>""",
     side=fig("cel-intro.jpg", "Ribbed Lina vases from Reijmyre in pink, amber, clear, blue and green glass on white shelves", "r45"))
 
-_ += chapter("Reijmyre Glasbruk", "Handblown glass since 1810.",
+_ += chapter("", "Handblown glass since 1810.",
           "<p>Reijmyre Glasbruk in Östergötland has blown glass by hand since 1810 and is known for its rich, saturated colours. Celina was designed around that heritage: instead of new moulds, it uses glass the glassworks already makes and lets light bring its colours forward.</p>")
 _ += wide("cel-reijmyre.jpg", "Handblown Reijmyre tealight holders in amber, pink, green, clear, blue and turquoise glass with the Reijmyre 1810 Sweden emblem")
 
