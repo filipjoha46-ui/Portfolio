@@ -589,10 +589,10 @@ write("abacka.html", h + foot("celina.html", "Celina"))
 # Add a project by adding an entry to ODDS. media: ("pair", ratio, [item, item]) or ("wide", ratio, [item]);
 # item: ("img" | "video", file, alt). Images live in assets/img, videos (with a .jpg poster of the same name) in assets/video.
 ODDS = [
-    ("Cordless screwdriver", "FILJO127, a compact cordless screwdriver. It started as a vector sketch in Inkscape and was then modelled, rendered and animated as a short product film.",
+    ("Cordless screwdriver", "A compact cordless screwdriver. It started as a vector sketch in Inkscape and was then modelled, rendered and animated as a short product film.",
      [("wide", "16/9", [("video", "odd-screwdriver.mp4", "Animation of two green cordless screwdrivers on a wooden board scattered with screws")]),
       ("pair", "16/9", [("img", "odd-screwdriver-sketch.jpg", "Inkscape sketch of the screwdriver in blue with red details and a grey grip"),
-                        ("img", "odd-screwdriver.jpg", "Side view render of the green and grey FILJO127 cordless screwdriver with a red trigger")])]),
+                        ("img", "odd-screwdriver.jpg", "Side view render of the green and grey cordless screwdriver with a red trigger")])]),
     ("Glue gun", "From a quick digital sketch to a clay model, to test how the grip feels in the hand, and on to a finished render.",
      [("wide", "2/1", [("img", "odd-gluegun-render.jpg", "Render of a white glue gun with a dark blue trigger and cable on a grey background")]),
       ("pair", "1/1", [("img", "area-concept.jpg", "Digital sketch of a glue gun"),
