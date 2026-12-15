@@ -302,7 +302,8 @@ _ = ""
 _ += statement("", 'Glass Reijmyre already makes, <span class="mute">turned into a premium light.</span>', "")
 _ += row(fig("cel-closing-render.jpg", "Celina pendants by a large window over the sea in a timber room with a desk hung on the wall and stools", "r710"),
          fig("cel-family.jpg", "Three Celina lamps with blue, green and amber inner glass against a concrete wall", "r710"))
-_ += wide("cel-dining.jpg", "Celina with blue inner glass above a marble café table in a grey room by a tall window", whole=True)
+_ += row(fig("cel-lit-pendant.jpg", "Celina lit, the blue inner glass glowing inside the ribbed clear outer glass against a warm wall", "r710"),
+         fig("cel-dining-tall.jpg", "Celina with blue inner glass above a marble café table in a grey room", "r710"))
 
 h += sec("result", _)
 
