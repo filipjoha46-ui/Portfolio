@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 140" role="img" aria-label="Åbacka, från generation till generation, sedan 2024">
+  <rect x="0" y="0" width="460" height="140" rx="70" fill="#244B5C"/>
+  <rect x="9" y="9" width="442" height="122" rx="61" fill="none" stroke="#fff" stroke-width="3"/>
+  <g fill="#fff" font-family="Georgia, 'Times New Roman', Times, serif" text-anchor="middle">
+    <text x="230" y="82" font-size="62" letter-spacing="2">ÅBACKA</text>
+    <text x="230" y="104" font-size="17">från generation till generation</text>
+    <text x="230" y="122" font-size="17">sedan 2024</text>
+  </g>
+</svg>

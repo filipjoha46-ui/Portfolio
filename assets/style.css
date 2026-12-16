@@ -724,3 +724,6 @@ main:has(.prevnext) ~ footer.contact .contact-cta:hover{opacity:.55}
 figure video{width:100%;height:100%;object-fit:cover;display:block}
 /* Work page hero: never shorter than the big picture plus the intro line under it, so the text can't sit on the picture in short windows */
 @media (min-width:721px){.hero-red{min-height:max(100svh, calc(clamp(64px,8vw,96px) + min(34vw,560px) * 1.25 + 72px + clamp(28px,4vw,56px)))}}
+/* Åbacka result: the render with the Åbacka logo on top */
+.logo-shot{position:relative}
+.wide-shot.logo-shot img.shot-logo{position:absolute;left:3.5%;top:5%;width:clamp(120px,27%,400px);height:auto;aspect-ratio:460/140;object-fit:contain;background:none}
