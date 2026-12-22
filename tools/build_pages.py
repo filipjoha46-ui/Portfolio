@@ -631,7 +631,7 @@ K2_RIDGE = [(0,240),(62,190),(150,263),(200,258),(275,175),(375,90),(470,12),(56
 _T = lambda x, y: (round(207 + (x - 44.3) * 3.6), round(374 - (169 - y) * 3.6))   # Inkscape mm -> svg units (centred in the 900x450 frame)
 K2_TAPE = [_T(44.3,169),_T(44.3,116.7),_T(53.5,116.7),_T(81.6,140.5),_T(110,126.1),_T(140,111),_T(179.1,91.3),_T(179.1,110),_T(179.1,140),_T(179.1,169),_T(110,169),_T(44.3,169)]
 
-ODDS_BG = "<script>/* a new soft background tone on every visit, never the same twice in a row */(function(){var c=['#F2F1ED','#E9EEF0','#EEEAE2','#E8ECE5','#F1E9E4','#ECE9F0','#F0EDE0'],l=-1;try{l=+sessionStorage.getItem('oddsBg')}catch(e){}var n;do{n=Math.floor(Math.random()*c.length)}while(n===l);try{sessionStorage.setItem('oddsBg',n)}catch(e){}document.documentElement.style.setProperty('--bg',c[n])})();</script>"
+ODDS_BG = "<script>/* a new soft background tone on every visit, never the same twice in a row */(function(){var c=['#DCE8F5','#F5DCDC','#DDEED5','#F6E7C4','#E6DCF4','#F8DCC8','#D3ECE7','#F3D8E9'],l=-1;try{l=+sessionStorage.getItem('oddsBg')}catch(e){}var n;do{n=Math.floor(Math.random()*c.length)}while(n===l);try{sessionStorage.setItem('oddsBg',n)}catch(e){}document.documentElement.style.setProperty('--bg',c[n])})();</script>"
 
 def k2_morph(alt):
     d = lambda pts: "M" + " L".join(f"{x},{y}" for x, y in pts)
