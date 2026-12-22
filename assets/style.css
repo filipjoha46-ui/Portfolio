@@ -727,3 +727,5 @@ figure video{width:100%;height:100%;object-fit:cover;display:block}
 /* Åbacka result: the render with the Åbacka logo on top */
 .logo-shot{position:relative}
 .wide-shot.logo-shot img.shot-logo{position:absolute;left:3.5%;top:5%;width:clamp(120px,27%,400px);height:auto;aspect-ratio:460/140;object-fit:contain;background:none}
+/* Odds: the K2 to tape dispenser drawing never taller than about two thirds of the screen, centred on its own background */
+.odd-media figure.k2{width:100%;justify-self:stretch;max-height:64vh;background:#ECEBE7}
